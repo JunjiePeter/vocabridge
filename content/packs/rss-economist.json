@@ -1,11 +1,52 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-21",
+  "name": "The Economist · Latest · 2026-11-22",
   "type": "passage",
-  "generatedAt": "2026-11-21T08:23:38.340Z",
+  "generatedAt": "2026-11-22T08:15:49.097Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Checks and Balance newsletter: The crowd…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
+      "sentences": [
+        "Checks and Balance newsletter: The crowded field for 2028.",
+        "Charlotte Howard, our US editor, on how presidential hopefuls are trying to stand out"
+      ],
+      "vocab": [
+        {
+          "w": "balance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crowded",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charlotte",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presidential",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hopefuls",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
       "title": "The real tech addicts",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -29,7 +70,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-3",
       "title": "AI may have solved the most important pr…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -66,7 +107,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-4",
       "title": "Andy Burnham’s EU deal is only a start",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -99,7 +140,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-5",
       "title": "How can Democrats build on the midterms?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +169,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-6",
       "title": "Are some salts healthier than others?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +190,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-7",
       "title": "Delayed but not denied: justice for the …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -190,7 +231,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-8",
       "title": "A hustler’s odyssey through America’s wa…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -215,7 +256,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-9",
       "title": "Anthropic soars, but it may soon be back…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -240,7 +281,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-10",
       "title": "Anthropic goes to Wall Street",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -277,7 +318,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-10",
+      "id": "rss-economist-11",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -306,7 +347,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-11",
+      "id": "rss-economist-12",
       "title": "Myanmar’s regime is convicted of genocid…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -344,31 +385,6 @@
         }
       ],
       "link": "https://www.economist.com/asia/2026/11/19/myanmars-regime-is-convicted-of-genocide",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "The best video games of 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/19/the-best-video-games-of-2026",
-      "sentences": [
-        "The best video games of 2026.",
-        "Play as Bond or a crook, a mountaineer or a penguin"
-      ],
-      "vocab": [
-        {
-          "w": "mountaineer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "penguin",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/19/the-best-video-games-of-2026",
       "audio": ""
     }
   ]

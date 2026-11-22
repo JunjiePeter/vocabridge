@@ -1,192 +1,36 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-21",
+  "name": "BBC News · Top Stories · 2026-11-22",
   "type": "passage",
-  "generatedAt": "2026-11-21T08:23:38.178Z",
+  "generatedAt": "2026-11-22T08:15:48.865Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Deal with EU not dependent on tuition fe…",
+      "title": "New draft deal aims to avert collapse of…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Deal with EU not dependent on tuition fees agreement, Miliband says.",
-        "Brussels sources had previously suggested the bloc might not apply the wider deal until fees were lowered for EU students in Britain."
+        "New draft deal aims to avert collapse of talks at COP31 climate summit.",
+        "The UN COP31 meeting in Turkey enters a second day of overtime as countries struggle to reach an agreement."
       ],
       "vocab": [
         {
-          "w": "dependent",
+          "w": "collapse",
           "cn": "（查词典）"
         },
-        {
-          "w": "tuition",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "miliband",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "brussels",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sources",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Tech stock sell-off drags markets down a…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tech stock sell-off drags markets down as Anthropic shares slide.",
-        "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory."
-      ],
-      "vocab": [
-        {
-          "w": "sell-off",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pressures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weighed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industrial",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Zelensky says Putin is a 'killer' after …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Zelensky says Putin is a 'killer' after Trump calls Russian leader a friend.",
-        "Earlier this week, Trump greeted Putin ahead of a meeting in China and said the pair have a \"great relationship\"."
-      ],
-      "vocab": [
-        {
-          "w": "zelensky",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'killer'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "earlier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "greeted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "meeting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxnv4zvmdy0jo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Man convicted of starting Palisades fire…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Man convicted of starting Palisades fire in Los Angeles.",
-        "The 30-year-old LA resident was convicted of arson leading to wildfires that killed 12 people and destroyed more than 6,800 buildings."
-      ],
-      "vocab": [
-        {
-          "w": "convicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "palisades",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "angeles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "-year-old",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resident",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Fight over fossil fuels leaves COP31 cli…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Fight over fossil fuels leaves COP31 climate talks in deadlock.",
-        "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
-      ],
-      "vocab": [
         {
           "w": "climate",
           "cn": "（查词典）"
         },
         {
-          "w": "deadlock",
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overtime",
           "cn": "（查词典）"
         },
         {
@@ -194,258 +38,446 @@
           "cn": "（查词典）"
         },
         {
-          "w": "agreement",
+          "w": "struggle",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Theresa May 'aghast' at Burnham's EU pla…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Theresa May 'aghast' at Burnham's EU plans and says 'Brexit is done'.",
+        "\"Just accept Brexit and move on,\" the former prime minister told BBC's Laura Kuenssberg."
+      ],
+      "vocab": [
+        {
+          "w": "theresa",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'aghast'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'brexit",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "kuenssberg",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "How a teen gamer and his mother helped r…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmq8lyv8lkjwo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How a teen gamer and his mother helped rescue a missing girl.",
+        "When 16-year-old Landon Tresp met a teenage girl in an online game, it led to him and his mother helping the FBI rescue her from kidnapping."
+      ],
+      "vocab": [
+        {
+          "w": "missing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "-year-old",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "teenage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "helping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "kidnapping",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmq8lyv8lkjwo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Verstappen wins extraordinary Las Vegas …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Verstappen wins extraordinary Las Vegas Grand Prix as Ferraris collide.",
+        "Red Bull's Max Verstappen wins an extraordinary Las Vegas Grand Prix that featured 34 lead changes and another collision between the Ferraris."
+      ],
+      "vocab": [
+        {
+          "w": "verstappen",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extraordinary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ferraris",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collide",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "featured",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Catherine talks openly about how cancer …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c85y14zvexz9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Catherine talks openly about how cancer changed her in documentary on BBC.",
+        "\"There is a much, much deeper part to what a cancer diagnosis shifts in you,\" says Catherine in the documentary."
+      ],
+      "vocab": [
+        {
+          "w": "catherine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "documentary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diagnosis",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c85y14zvexz9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Who will be Robert Pattinson's 'Bond gir…",
+      "title": "BBC apologises for 'any offence caused' …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr4g1l7x52jno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8e0p5dexy6o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Who will be Robert Pattinson's 'Bond girl' - and does the role need to change?.",
-        "Speculation is rife as to who will play the new 007's leading lady, with commentators saying she will need a \"very strong identity\"."
+        "BBC apologises for 'any offence caused' by Strictly noise disruption.",
+        "Lancashire police says a mobile phone has been seized and it is assessing whether any criminal offences may have taken place."
       ],
       "vocab": [
         {
-          "w": "pattinson's",
+          "w": "apologises",
           "cn": "（查词典）"
         },
         {
-          "w": "speculation",
+          "w": "offence",
           "cn": "（查词典）"
         },
         {
-          "w": "leading",
+          "w": "caused'",
           "cn": "（查词典）"
         },
         {
-          "w": "commentators",
+          "w": "strictly",
           "cn": "（查词典）"
         },
         {
-          "w": "identity",
+          "w": "disruption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lancashire",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr4g1l7x52jno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e0p5dexy6o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Miami or Vice City? Tour the real-world …",
+      "title": "Employers are being asked to give interv…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c8wy5d43zp9qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Tour the real-world inspiration for GTA 6.",
-        "BBC News Mundo’s Rafael Rojas visits the real-life Miami locations that inspired Vice City, GTA 6’s fictionalised setting."
+        "People say they often hear nothing back after applying for jobs.",
+        "But could employers be forced to respond to every applicant?"
       ],
       "vocab": [
         {
-          "w": "real-world",
+          "w": "applicant",
+          "cn": "申请人"
+        },
+        {
+          "w": "nothing",
           "cn": "（查词典）"
         },
         {
-          "w": "inspiration",
+          "w": "applying",
           "cn": "（查词典）"
         },
         {
-          "w": "real-life",
+          "w": "employers",
           "cn": "（查词典）"
         },
         {
-          "w": "locations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inspired",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fictionalised",
+          "w": "respond",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/c8wy5d43zp9qo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Phoebe Bridgers banned phones at her gig…",
+      "title": "The real people finding their work copie…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq7821d0pv49o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7527kp4qrpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Phoebe Bridgers banned phones at her gigs, so fans are using art to remember them.",
-        "The American singer has brought in a no-phone policy for the shows, inspiring fans to explore their artistic talent."
+        "The real people finding their work copied and stolen by AI characters.",
+        "Musicians, comedians and dancers are among those finding their videos cloned with AI generated characters."
       ],
       "vocab": [
         {
-          "w": "bridgers",
+          "w": "finding",
           "cn": "（查词典）"
         },
         {
-          "w": "remember",
+          "w": "characters",
           "cn": "（查词典）"
         },
         {
-          "w": "american",
+          "w": "musicians",
           "cn": "（查词典）"
         },
         {
-          "w": "brought",
+          "w": "comedians",
           "cn": "（查词典）"
         },
         {
-          "w": "no-phone",
+          "w": "dancers",
           "cn": "（查词典）"
         },
         {
-          "w": "inspiring",
+          "w": "generated",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq7821d0pv49o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm7527kp4qrpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Can AI really help spot Black Friday dea…",
+      "title": "Kate's 'road to recovery' and 'Brave pri…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c81dvrqe1zv0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Can AI really help spot Black Friday deals?",
-        "We put it to the test.",
-        "We put four AI models to the test to see if they could save us money on a new TV."
+        "Kate's 'road to recovery' and 'Brave princess'.",
+        "Catherine, Princess of Wales is pictured on several front pages following news of her new documentary."
       ],
-      "vocab": [],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+      "vocab": [
+        {
+          "w": "recovery'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "princess'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catherine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "princess",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pictured",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "several",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c81dvrqe1zv0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "These dead pets were meant to be cremate…",
+      "title": "Why Nicola Coughlan's new drama might le…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn502ek17yvo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj4gn7x05yygo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "These dead pets were meant to be cremated - then their bodies appeared on a livestream.",
-        "Grieving Filipinos confront a distressing reality: their dogs and cats may not have received the send-off they paid for."
+        "Why Nicola Coughlan's new drama might leave viewers uncomfortable.",
+        "I Am Helen is a must-watch according to critics, but the cast don't want viewers sitting comfortably."
       ],
       "vocab": [
         {
-          "w": "cremated",
+          "w": "coughlan's",
           "cn": "（查词典）"
         },
         {
-          "w": "appeared",
+          "w": "viewers",
           "cn": "（查词典）"
         },
         {
-          "w": "livestream",
+          "w": "uncomfortable",
           "cn": "（查词典）"
         },
         {
-          "w": "grieving",
+          "w": "must-watch",
           "cn": "（查词典）"
         },
         {
-          "w": "filipinos",
+          "w": "critics",
           "cn": "（查词典）"
         },
         {
-          "w": "confront",
+          "w": "sitting",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmn502ek17yvo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cj4gn7x05yygo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "What is the EU-UK youth experience schem…",
+      "title": "From pit-stops to go-to destinations: Th…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqx5rylp9elo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "What is the EU-UK youth experience scheme and when will it start?.",
-        "The agreement will allow young people between 18 and 31 year-olds to travel, work or study in the EU for up to three years."
+        "From pit-stops to go-to destinations: The transformation of service stations.",
+        "Once a quick pause on a long trip, service stations are becoming destinations in their own right."
       ],
       "vocab": [
         {
-          "w": "experience",
+          "w": "pit-stops",
           "cn": "（查词典）"
         },
         {
-          "w": "agreement",
+          "w": "destinations",
           "cn": "（查词典）"
         },
         {
-          "w": "year-olds",
+          "w": "transformation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5rylp9elo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "They were fined $811m for conning detain…",
+      "title": "Russia-bound ship attacked in Gulf of Fi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm0zlkgrm2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "They were fined $811m for conning detained migrants, but the scams didn't stop.",
-        "How convicted fraudsters made millions from detained immigrants, evaded efforts to shut down their bail business and left migrants behind bars."
+        "Russia-bound ship attacked in Gulf of Finland.",
+        "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel."
       ],
       "vocab": [
         {
-          "w": "conning",
+          "w": "russia-bound",
           "cn": "（查词典）"
         },
         {
-          "w": "detained",
+          "w": "attacked",
           "cn": "（查词典）"
         },
         {
-          "w": "migrants",
+          "w": "finland",
           "cn": "（查词典）"
         },
         {
-          "w": "convicted",
+          "w": "finnish",
           "cn": "（查词典）"
         },
         {
-          "w": "fraudsters",
+          "w": "defence",
           "cn": "（查词典）"
         },
         {
-          "w": "millions",
+          "w": "ukraine",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqgm0zlkgrm2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

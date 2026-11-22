@@ -1,11 +1,65 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-11-21",
+  "name": "BBC News · Business · 2026-11-22",
   "type": "passage",
-  "generatedAt": "2026-11-21T08:23:38.213Z",
+  "generatedAt": "2026-11-22T08:15:48.941Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Employers are being asked to give interv…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "People say they often hear nothing back after applying for jobs.",
+        "But could employers be forced to respond to every applicant?"
+      ],
+      "vocab": [
+        {
+          "w": "applicant",
+          "cn": "申请人"
+        },
+        {
+          "w": "nothing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "applying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "respond",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Can AI really help spot Black Friday dea…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Can AI really help spot Black Friday deals?",
+        "We put it to the test.",
+        "We put four AI models to the test to see if they could save us money on a new TV."
+      ],
+      "vocab": [],
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
       "title": "Tech stock sell-off drags markets down a…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,48 +100,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "UK to explore even closer ties with EU a…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK to explore even closer ties with EU after agreeing deal, says Burnham.",
-        "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
-      ],
-      "vocab": [
-        {
-          "w": "explore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreeing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "british",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emissions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-4",
       "title": "Faisal Islam: This cost-cutting UK-EU de…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -128,85 +141,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
-      "title": "Trump threatens ban on US firms building…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump threatens ban on US firms building AI data centres overseas.",
-        "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "threatens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "building",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overseas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
       "id": "rss-bbc-biz-5",
-      "title": "GTA 6 sales hit $3.8bn in a single day -…",
+      "title": "Italian jeweller and businessman Paolo B…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history.",
-        "The mammoth figure surpasses every video game launch and single-day film box office record."
+        "Italian jeweller and businessman Paolo Bulgari dies aged 89.",
+        "In a statement to Italian media, his family remember him as \"the greatest jeweller of our time\"."
       ],
       "vocab": [
         {
-          "w": "biggest",
+          "w": "italian",
           "cn": "（查词典）"
         },
         {
-          "w": "entertainment",
+          "w": "jeweller",
           "cn": "（查词典）"
         },
         {
-          "w": "history",
+          "w": "businessman",
           "cn": "（查词典）"
         },
         {
-          "w": "mammoth",
+          "w": "bulgari",
           "cn": "（查词典）"
         },
         {
-          "w": "surpasses",
+          "w": "statement",
           "cn": "（查词典）"
         },
         {
-          "w": "single-day",
+          "w": "remember",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -248,6 +220,170 @@
     },
     {
       "id": "rss-bbc-biz-7",
+      "title": "MP criticises Guernsey and Jersey compan…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "MP criticises Guernsey and Jersey company ownership register plans.",
+        "Sir Andrew Mitchell says access should be easier for people tackling financial crime."
+      ],
+      "vocab": [
+        {
+          "w": "ownership",
+          "cn": "主人翁意识"
+        },
+        {
+          "w": "criticises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guernsey",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "register",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mitchell",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "UK to explore even closer ties with EU a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK to explore even closer ties with EU after agreeing deal, says Burnham.",
+        "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
+      ],
+      "vocab": [
+        {
+          "w": "explore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "agreeing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emissions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Trump threatens ban on US firms building…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump threatens ban on US firms building AI data centres overseas.",
+        "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "threatens",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "building",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "centres",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overseas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "GTA 6 sales hit $3.8bn in a single day -…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history.",
+        "The mammoth figure surpasses every video game launch and single-day film box office record."
+      ],
+      "vocab": [
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "entertainment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mammoth",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "surpasses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "single-day",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
       "title": "Tinned food and long-life milk boost ret…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -284,7 +420,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-12",
       "title": "Fish and eggs al desko? The dos and don'…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -298,162 +434,6 @@
       ],
       "vocab": [],
       "link": "https://www.bbc.co.uk/news/articles/cwp8g4092zglo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Airbnb's divisive new house rules come i…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx278n2genyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Airbnb's divisive new house rules come into force.",
-        "New rules on what Airbnb hosts can reasonably ask guests to do could mean fewer chores but higher costs for customers."
-      ],
-      "vocab": [
-        {
-          "w": "airbnb's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "divisive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reasonably",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmx278n2genyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Mouldy, infested housing for vulnerable …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6evre8j12vno?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Mouldy, infested housing for vulnerable people sold as ethical investments abroad.",
-        "The properties are marketed at premium prices with claims of “government-backed” returns, the BBC finds."
-      ],
-      "vocab": [
-        {
-          "w": "vulnerable",
-          "cn": "脆弱的"
-        },
-        {
-          "w": "infested",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "housing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ethical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "properties",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6evre8j12vno?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Tens of thousands of UK fridges secured …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tens of thousands of UK fridges secured from hackers in secret nationwide operation.",
-        "Supermarkets, warehouses, restaurants and stadiums have been scrambling to make their devices safe."
-      ],
-      "vocab": [
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fridges",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hackers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nationwide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "operation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Anthropic becomes one of world's most va…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic becomes one of world's most valuable public companies in stock market debut.",
-        "Anthropic is the first purely AI company to be publicly listed, creating a test for the entire industry."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "valuable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

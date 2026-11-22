@@ -1,11 +1,96 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-21",
+  "name": "TED Talks · Daily · 2026-11-22",
   "type": "passage",
-  "generatedAt": "2026-11-21T08:23:39.061Z",
+  "generatedAt": "2026-11-22T08:15:49.688Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Sunday Pick: Romance is dead, long live …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "The proliferation of dating apps have people thinking romance is dead.",
+        "But is that what romance really is?",
+        "She interviews Professor Carrie Jenkins to understand the biological and social foundations of romantic love, the core cultural narratives we construct about romance, and whether romance itself is exclusive to relationships.",
+        "Find more episodes of Corner Piece here: https://link.mgln.ai/u4mZ9C Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "proliferation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thinking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "romance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interviews",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "professor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jenkins",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "Why intuition is the heart of music | Fa…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/FabiolaReyna",
+      "sentences": [
+        "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "guitarist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fabiola",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foremost",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "connecting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ourselves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ancestors",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/FabiolaReyna",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "Who should profit when AI comes to town?…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "A letter to the end of time | Lau Noah",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +175,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aff1debc1a867006b449928/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "The “godfather of AI” on the risks that …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +218,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afc7f5d22c8b5ded545df81/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "My search for proof aliens exist | Avi L…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -174,92 +259,6 @@
       ],
       "link": "http://go.ted.com/AviLoeb",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afb5767f1fb73f380bc6633/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "What you hear when you stop talking | Jo…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/JohnLloyd",
-      "sentences": [
-        "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can’t find anyone who has counted how many sounds we can hear.",
-        "Drawing on a legendary career in radio, film and TV, he makes a funny case for paying closer attention to sound — and for listening more than you talk.",
-        "(Plus: find out why almost every frog noise you hear in movies sounds the same.) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "scientists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "estimated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "director",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "counted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drawing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "legendary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/JohnLloyd",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af7358772c084b0516a29b5/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Sunday Pick: How to challenge your self-…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "Your beliefs about yourself and the world have a big impact on your mental health, relationships, and success.",
-        "In this episode, Shawn and Adam dive into the surprising connections between happiness and success, and discuss the science of optimism and pessimism.",
-        "Learn more about ReThinking at https://link.mgln.ai/qiLcC3 Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "beliefs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "yourself",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relationships",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "success",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episode",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprising",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aee1ada1ad1a30ae5d0bb39/media.mp3"
     }
   ]
 }
