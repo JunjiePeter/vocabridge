@@ -1,11 +1,217 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-22",
+  "name": "The Economist · Latest · 2026-11-23",
   "type": "passage",
-  "generatedAt": "2026-11-22T08:15:49.097Z",
+  "generatedAt": "2026-11-23T09:15:23.820Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "The messy breakdown of the UN’s latest c…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-latest-climate-conference",
+      "sentences": [
+        "The messy breakdown of the UN’s latest climate conference.",
+        "The parties could not even agree on whether to mention fossil fuels in the summary text"
+      ],
+      "vocab": [
+        {
+          "w": "breakdown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "climate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conference",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "parties",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whether",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mention",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-latest-climate-conference",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "How much more air can come out of the AI…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+      "sentences": [
+        "How much more air can come out of the AI trade?.",
+        "Markets are troubled—for good reason"
+      ],
+      "vocab": [
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "troubled",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Democrats will struggle with a state-lev…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/11/22/democrats-will-struggle-with-a-state-level-revolution",
+      "sentences": [
+        "Democrats will struggle with a state-level revolution.",
+        "Reversing Republican policies is harder than it looks"
+      ],
+      "vocab": [
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "state-level",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revolution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reversing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "republican",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/11/22/democrats-will-struggle-with-a-state-level-revolution",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "The Gandhi dynasty suffers for India",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/11/22/the-gandhi-dynasty-suffers-for-india",
+      "sentences": [
+        "The Gandhi dynasty suffers for India.",
+        "And India suffers the Gandhi dynasty"
+      ],
+      "vocab": [
+        {
+          "w": "dynasty",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suffers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/11/22/the-gandhi-dynasty-suffers-for-india",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Spain’s election will be a referendum on…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/11/22/spains-election-will-be-a-referendum-on-pedro-sanchez",
+      "sentences": [
+        "Spain’s election will be a referendum on Pedro Sánchez.",
+        "Despite a booming economy Spaniards are feeling discontented"
+      ],
+      "vocab": [
+        {
+          "w": "election",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "referendum",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "booming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spaniards",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/11/22/spains-election-will-be-a-referendum-on-pedro-sanchez",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Saudi Arabia’s $1trn wealth pot suffers …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
+      "sentences": [
+        "Saudi Arabia’s $1trn wealth pot suffers an identity crisis.",
+        "The Public Investment Fund is distracted, and not just by war"
+      ],
+      "vocab": [
+        {
+          "w": "suffers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "identity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "distracted",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
       "title": "Checks and Balance newsletter: The crowd…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +252,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-8",
       "title": "The real tech addicts",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -70,16 +276,16 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
-      "title": "AI may have solved the most important pr…",
+      "id": "rss-economist-9",
+      "title": "AI has conquered mathematics’ greatest c…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/20/ai-may-have-solved-the-most-important-problem-in-mathematics",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
       "sentences": [
-        "AI may have solved the most important problem in mathematics.",
-        "Humans spent 167 years trying to prove the Riemann hypothesis"
+        "The Riemann hypothesis has fallen.",
+        "Where does mathematics, and AI, go from here?"
       ],
       "vocab": [
         {
@@ -87,27 +293,19 @@
           "cn": "假设"
         },
         {
-          "w": "important",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problem",
+          "w": "riemann",
           "cn": "（查词典）"
         },
         {
           "w": "mathematics",
           "cn": "（查词典）"
-        },
-        {
-          "w": "riemann",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/20/ai-may-have-solved-the-most-important-problem-in-mathematics",
+      "link": "https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-10",
       "title": "Andy Burnham’s EU deal is only a start",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -140,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-11",
       "title": "How can Democrats build on the midterms?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +367,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-12",
       "title": "Are some salts healthier than others?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -187,204 +385,6 @@
         }
       ],
       "link": "https://www.economist.com/science-and-technology/2026/11/20/are-some-salts-healthier-than-others",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Delayed but not denied: justice for the …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/20/delayed-but-not-denied-justice-for-the-rohingyas",
-      "sentences": [
-        "Delayed but not denied: justice for the Rohingyas.",
-        "Also on the daily podcast: AI’s cyber-security opportunity and the man who helped create Novichok"
-      ],
-      "vocab": [
-        {
-          "w": "delayed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rohingyas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "opportunity",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/20/delayed-but-not-denied-justice-for-the-rohingyas",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "A hustler’s odyssey through America’s wa…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/1843/2026/11/20/a-hustlers-odyssey-through-americas-wars-in-the-middle-east",
-      "sentences": [
-        "He made a packet in Afghanistan.",
-        "Now he’s marooned in Qatar"
-      ],
-      "vocab": [
-        {
-          "w": "afghanistan",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "marooned",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/1843/2026/11/20/a-hustlers-odyssey-through-americas-wars-in-the-middle-east",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Anthropic soars, but it may soon be back…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/19/anthropic-soars-but-it-may-soon-be-back-cap-in-hand",
-      "sentences": [
-        "Anthropic soars, but it may soon be back, cap in hand.",
-        "The biggest IPO of all time is just a start"
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/19/anthropic-soars-but-it-may-soon-be-back-cap-in-hand",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Anthropic goes to Wall Street",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/19/anthropic-goes-to-wall-street",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, the largest-ever IPO"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "largest-ever",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/19/anthropic-goes-to-wall-street",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/19/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Dictators, spies and shootings feature on our list"
-      ],
-      "vocab": [
-        {
-          "w": "dictators",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shootings",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feature",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/19/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Myanmar’s regime is convicted of genocid…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/19/myanmars-regime-is-convicted-of-genocide",
-      "sentences": [
-        "Myanmar’s regime is convicted of genocide.",
-        "The International Court of Justice rules that Myanmar set out to destroy the Rohingyas"
-      ],
-      "vocab": [
-        {
-          "w": "myanmar",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "convicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "genocide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "international",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "destroy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/19/myanmars-regime-is-convicted-of-genocide",
       "audio": ""
     }
   ]

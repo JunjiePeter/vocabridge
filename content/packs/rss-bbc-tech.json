@@ -1,11 +1,52 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-22",
+  "name": "BBC News · Technology · 2026-11-23",
   "type": "passage",
-  "generatedAt": "2026-11-22T08:15:48.898Z",
+  "generatedAt": "2026-11-23T09:15:23.772Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "San Francisco is enjoying an AI boom, bu…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "San Francisco is enjoying an AI boom, but worries about a crash are growing.",
+        "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated."
+      ],
+      "vocab": [
+        {
+          "w": "francisco",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "enjoying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "worries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employees",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
       "title": "Can AI really help spot Black Friday dea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -22,7 +63,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-3",
       "title": "In a year of AI solving maths problems, …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -63,7 +104,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-4",
       "title": "GTA 6 sales hit $3.8bn in a single day -…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -104,7 +145,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-5",
       "title": "Tech stock sell-off drags markets down a…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -145,7 +186,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-6",
       "title": "Trump threatens ban on US firms building…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-7",
       "title": "White House removes cyber-security chief…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -227,7 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-8",
       "title": "Should AI be judging our credit worthine…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -264,7 +305,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-9",
       "title": "Tens of thousands of UK fridges secured …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -305,7 +346,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-10",
       "title": "Anthropic becomes one of world's most va…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -346,7 +387,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-11",
       "title": "Dutch watchdog tells people not to buy A…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -387,7 +428,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-11",
+      "id": "rss-bbc-tech-12",
       "title": "Anthropic raises $81bn in record-breakin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -421,47 +462,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "UK joins in GTA 6 frenzy as game becomes…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6z74ep2n17zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK joins in GTA 6 frenzy as game becomes available worldwide.",
-        "The game, which was in development for 13 years, is set become one of the world's most popular entertainment products ever."
-      ],
-      "vocab": [
-        {
-          "w": "becomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "available",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worldwide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "development",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "popular",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6z74ep2n17zo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

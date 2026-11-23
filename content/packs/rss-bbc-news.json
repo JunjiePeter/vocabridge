@@ -1,24 +1,106 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-22",
+  "name": "BBC News · Top Stories · 2026-11-23",
   "type": "passage",
-  "generatedAt": "2026-11-22T08:15:48.865Z",
+  "generatedAt": "2026-11-23T09:15:23.766Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "New draft deal aims to avert collapse of…",
+      "title": "Manchester's Co-op Live evacuated after …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9e851dn8516o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New draft deal aims to avert collapse of talks at COP31 climate summit.",
-        "The UN COP31 meeting in Turkey enters a second day of overtime as countries struggle to reach an agreement."
+        "Manchester's Co-op Live evacuated after 'unknown substance' let off in crowd.",
+        "One person was taken to hospital after a major incident was declared during a performance by US rapper Don Toliver."
       ],
       "vocab": [
         {
-          "w": "collapse",
+          "w": "manchester's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evacuated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'unknown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "substance'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hospital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incident",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9e851dn8516o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "NHS launches world's largest AI breast c…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "NHS launches world's largest AI breast cancer screening trial.",
+        "Researchers will test the technology in breast cancer screening which could ease pressure on the NHS."
+      ],
+      "vocab": [
+        {
+          "w": "screening",
+          "cn": "筛选"
+        },
+        {
+          "w": "launches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Five takeaways from the failed climate t…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Five takeaways from the failed climate talks COP31.",
+        "The COP31 summit in Antalya was the longest-running climate talks in UN history."
+      ],
+      "vocab": [
+        {
+          "w": "takeaways",
           "cn": "（查词典）"
         },
         {
@@ -26,52 +108,204 @@
           "cn": "（查词典）"
         },
         {
-          "w": "meeting",
+          "w": "antalya",
           "cn": "（查词典）"
         },
         {
-          "w": "overtime",
+          "w": "longest-running",
           "cn": "（查词典）"
         },
         {
-          "w": "countries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
+          "w": "history",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq7827z2841zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-2",
-      "title": "Theresa May 'aghast' at Burnham's EU pla…",
+      "id": "rss-bbc-news-4",
+      "title": "What's next after no deal at COP31 clima…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Theresa May 'aghast' at Burnham's EU plans and says 'Brexit is done'.",
-        "\"Just accept Brexit and move on,\" the former prime minister told BBC's Laura Kuenssberg."
+        "What's next after no deal at COP31 climate talks?.",
+        "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end."
       ],
       "vocab": [
         {
-          "w": "theresa",
+          "w": "climate",
           "cn": "（查词典）"
         },
         {
-          "w": "'aghast'",
+          "w": "longest-running",
           "cn": "（查词典）"
         },
         {
-          "w": "burnham's",
+          "w": "summit's",
           "cn": "（查词典）"
         },
         {
-          "w": "'brexit",
+          "w": "history",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "negotiations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breaking",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Burnham to tell MPs 'landmark' EU deal c…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1dy82lepo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Burnham to tell MPs 'landmark' EU deal could make next decade 'much better'.",
+        "The prime minister will tell MPs the deal agreed on Friday is a \"choice between a broken status quo or change\"."
+      ],
+      "vocab": [
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'landmark'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "better'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmde1dy82lepo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Russian ships hit by Ukrainian drones of…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Russian ships hit by Ukrainian drones off Libya coast, Zelensky says.",
+        "Libya's eastern government says a sunken warship had stopped for fuel and supplies on its way back to Russia."
+      ],
+      "vocab": [
+        {
+          "w": "russian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "zelensky",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "libya's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eastern",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "'I want to destroy capitalism, not Franc…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'I want to destroy capitalism, not France': On the streets with the French ultra left.",
+        "The BBC meets the far-left protesters French President Emmanuel Macron says are trying to bring down the Republic."
+      ],
+      "vocab": [
+        {
+          "w": "destroy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capitalism",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "france'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "far-left",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protesters",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Pip assessments need 'fundamental overha…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvlyj3rn201xo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Pip assessments need 'fundamental overhaul', report to say.",
+        "Disability Minister Sir Stephen Timms says he will recommend major reforms to the personal independence payment."
+      ],
+      "vocab": [
+        {
+          "w": "assessments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'fundamental",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overhaul'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disability",
           "cn": "（查词典）"
         },
         {
@@ -79,405 +313,163 @@
           "cn": "（查词典）"
         },
         {
-          "w": "kuenssberg",
+          "w": "stephen",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "How a teen gamer and his mother helped r…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmq8lyv8lkjwo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "How a teen gamer and his mother helped rescue a missing girl.",
-        "When 16-year-old Landon Tresp met a teenage girl in an online game, it led to him and his mother helping the FBI rescue her from kidnapping."
-      ],
-      "vocab": [
-        {
-          "w": "missing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "-year-old",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "teenage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "helping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "kidnapping",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmq8lyv8lkjwo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Verstappen wins extraordinary Las Vegas …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Verstappen wins extraordinary Las Vegas Grand Prix as Ferraris collide.",
-        "Red Bull's Max Verstappen wins an extraordinary Las Vegas Grand Prix that featured 34 lead changes and another collision between the Ferraris."
-      ],
-      "vocab": [
-        {
-          "w": "verstappen",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extraordinary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ferraris",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "featured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changes",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqx2ex25pvn9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Catherine talks openly about how cancer …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c85y14zvexz9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Catherine talks openly about how cancer changed her in documentary on BBC.",
-        "\"There is a much, much deeper part to what a cancer diagnosis shifts in you,\" says Catherine in the documentary."
-      ],
-      "vocab": [
-        {
-          "w": "catherine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "documentary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diagnosis",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c85y14zvexz9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "BBC apologises for 'any offence caused' …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8e0p5dexy6o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "BBC apologises for 'any offence caused' by Strictly noise disruption.",
-        "Lancashire police says a mobile phone has been seized and it is assessing whether any criminal offences may have taken place."
-      ],
-      "vocab": [
-        {
-          "w": "apologises",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "offence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "caused'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "strictly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disruption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lancashire",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8e0p5dexy6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Employers are being asked to give interv…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "People say they often hear nothing back after applying for jobs.",
-        "But could employers be forced to respond to every applicant?"
-      ],
-      "vocab": [
-        {
-          "w": "applicant",
-          "cn": "申请人"
-        },
-        {
-          "w": "nothing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "applying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "respond",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "The real people finding their work copie…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7527kp4qrpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The real people finding their work copied and stolen by AI characters.",
-        "Musicians, comedians and dancers are among those finding their videos cloned with AI generated characters."
-      ],
-      "vocab": [
-        {
-          "w": "finding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "characters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "musicians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comedians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dancers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generated",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm7527kp4qrpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyj3rn201xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Kate's 'road to recovery' and 'Brave pri…",
+      "title": "Mild Atlantic air collides with cold air…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c81dvrqe1zv0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/c5dj1l21w9pmo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Kate's 'road to recovery' and 'Brave princess'.",
-        "Catherine, Princess of Wales is pictured on several front pages following news of her new documentary."
+        "Mild Atlantic air collides with cold air across the UK, a recipe for some snow.",
+        "A battle ground is becoming established across the UK, milder air across the southwest and cold arctic air elsewhere"
       ],
       "vocab": [
         {
-          "w": "recovery'",
+          "w": "atlantic",
           "cn": "（查词典）"
         },
         {
-          "w": "princess'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catherine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "princess",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pictured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "several",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c81dvrqe1zv0o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Why Nicola Coughlan's new drama might le…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj4gn7x05yygo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why Nicola Coughlan's new drama might leave viewers uncomfortable.",
-        "I Am Helen is a must-watch according to critics, but the cast don't want viewers sitting comfortably."
-      ],
-      "vocab": [
-        {
-          "w": "coughlan's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "viewers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "uncomfortable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "must-watch",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "critics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sitting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cj4gn7x05yygo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "From pit-stops to go-to destinations: Th…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqx5rylp9elo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "From pit-stops to go-to destinations: The transformation of service stations.",
-        "Once a quick pause on a long trip, service stations are becoming destinations in their own right."
-      ],
-      "vocab": [
-        {
-          "w": "pit-stops",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "destinations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "transformation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "service",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stations",
+          "w": "collides",
           "cn": "（查词典）"
         },
         {
           "w": "becoming",
           "cn": "（查词典）"
+        },
+        {
+          "w": "established",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "southwest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "elsewhere",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5rylp9elo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/c5dj1l21w9pmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-12",
-      "title": "Russia-bound ship attacked in Gulf of Fi…",
+      "id": "rss-bbc-news-10",
+      "title": "Boy, 7, pulled alive from rubble hours a…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Russia-bound ship attacked in Gulf of Finland.",
-        "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel."
+        "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say.",
+        "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building."
       ],
       "vocab": [
         {
-          "w": "russia-bound",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finnish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defence",
+          "w": "russian",
           "cn": "（查词典）"
         },
         {
           "w": "ukraine",
           "cn": "（查词典）"
+        },
+        {
+          "w": "rescuers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "efforts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ongoing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "missing",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "Democrats win largest House majority sin…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Democrats win largest House majority since 1992 after flipping North Carolina seat.",
+        "Democrats have now won at least 258 seats in the midterms compared to Republicans, who hold at least 173 seats."
+      ],
+      "vocab": [
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "majority",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "flipping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "carolina",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "midterms",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Energy bills will soar - here's how you …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Energy bills will soar - here's how you can ease the pain.",
+        "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+      ],
+      "vocab": [
+        {
+          "w": "expenditure",
+          "cn": "支出"
+        },
+        {
+          "w": "household",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increase",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
