@@ -1,390 +1,466 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-23",
+  "name": "The Economist · Latest · 2026-11-24",
   "type": "passage",
-  "generatedAt": "2026-11-23T09:15:23.820Z",
+  "generatedAt": "2026-11-24T11:09:23.877Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "The messy breakdown of the UN’s latest c…",
+      "title": "Why some African deserts are turning gre…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-latest-climate-conference",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/24/why-some-african-deserts-are-turning-green",
       "sentences": [
-        "The messy breakdown of the UN’s latest climate conference.",
-        "The parties could not even agree on whether to mention fossil fuels in the summary text"
+        "Why some African deserts are turning green.",
+        "A handpicked article read aloud from the latest issue of The Economist"
       ],
       "vocab": [
         {
-          "w": "breakdown",
+          "w": "african",
           "cn": "（查词典）"
         },
         {
-          "w": "climate",
+          "w": "deserts",
           "cn": "（查词典）"
         },
         {
-          "w": "conference",
+          "w": "turning",
           "cn": "（查词典）"
         },
         {
-          "w": "parties",
+          "w": "handpicked",
           "cn": "（查词典）"
         },
         {
-          "w": "whether",
+          "w": "article",
           "cn": "（查词典）"
         },
         {
-          "w": "mention",
+          "w": "economist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/international/2026/11/22/the-messy-breakdown-of-the-uns-latest-climate-conference",
+      "link": "https://www.economist.com/podcasts/2026/11/24/why-some-african-deserts-are-turning-green",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "How much more air can come out of the AI…",
+      "title": "The War Room newsletter: Is it a drone o…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+      "intro": "原文：https://www.economist.com/international/2026/11/24/the-war-room-newsletter-is-it-a-drone-or-a-missile",
       "sentences": [
-        "How much more air can come out of the AI trade?.",
-        "Markets are troubled—for good reason"
+        "The War Room newsletter: Is it a drone or a missile?.",
+        "Alex Turner, our defence editor, explores how weapon technologies are converging"
       ],
       "vocab": [
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "troubled",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "Democrats will struggle with a state-lev…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/11/22/democrats-will-struggle-with-a-state-level-revolution",
-      "sentences": [
-        "Democrats will struggle with a state-level revolution.",
-        "Reversing Republican policies is harder than it looks"
-      ],
-      "vocab": [
-        {
-          "w": "democrats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "state-level",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revolution",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reversing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "republican",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/11/22/democrats-will-struggle-with-a-state-level-revolution",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "The Gandhi dynasty suffers for India",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/22/the-gandhi-dynasty-suffers-for-india",
-      "sentences": [
-        "The Gandhi dynasty suffers for India.",
-        "And India suffers the Gandhi dynasty"
-      ],
-      "vocab": [
-        {
-          "w": "dynasty",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suffers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/22/the-gandhi-dynasty-suffers-for-india",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Spain’s election will be a referendum on…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/11/22/spains-election-will-be-a-referendum-on-pedro-sanchez",
-      "sentences": [
-        "Spain’s election will be a referendum on Pedro Sánchez.",
-        "Despite a booming economy Spaniards are feeling discontented"
-      ],
-      "vocab": [
-        {
-          "w": "election",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "referendum",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "booming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "spaniards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/11/22/spains-election-will-be-a-referendum-on-pedro-sanchez",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Saudi Arabia’s $1trn wealth pot suffers …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
-      "sentences": [
-        "Saudi Arabia’s $1trn wealth pot suffers an identity crisis.",
-        "The Public Investment Fund is distracted, and not just by war"
-      ],
-      "vocab": [
-        {
-          "w": "suffers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "identity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "distracted",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Checks and Balance newsletter: The crowd…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
-      "sentences": [
-        "Checks and Balance newsletter: The crowded field for 2028.",
-        "Charlotte Howard, our US editor, on how presidential hopefuls are trying to stand out"
-      ],
-      "vocab": [
-        {
-          "w": "balance",
-          "cn": "（查词典）"
-        },
         {
           "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "crowded",
+          "w": "missile",
           "cn": "（查词典）"
         },
         {
-          "w": "charlotte",
+          "w": "defence",
           "cn": "（查词典）"
         },
         {
-          "w": "presidential",
+          "w": "explores",
           "cn": "（查词典）"
         },
         {
-          "w": "hopefuls",
+          "w": "technologies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "converging",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/11/21/checks-and-balance-newsletter-the-crowded-field-for-2028",
+      "link": "https://www.economist.com/international/2026/11/24/the-war-room-newsletter-is-it-a-drone-or-a-missile",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "How the manosphere could swing Spain’s e…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/11/23/how-the-manosphere-could-swing-spains-election",
+      "sentences": [
+        "How the manosphere could swing Spain’s election.",
+        "Our data show angry young men could tip the result"
+      ],
+      "vocab": [
+        {
+          "w": "manosphere",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "election",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/11/23/how-the-manosphere-could-swing-spains-election",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "How the manosphere cashes in on male ins…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/11/23/how-the-manosphere-cashes-in-on-male-insecurity",
+      "sentences": [
+        "How the manosphere cashes in on male insecurity.",
+        "Behind the controversial influencers lies a web of troubling sponsorship deals"
+      ],
+      "vocab": [
+        {
+          "w": "controversial",
+          "cn": "有争议的"
+        },
+        {
+          "w": "sponsorship",
+          "cn": "签证担保"
+        },
+        {
+          "w": "manosphere",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "insecurity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "influencers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "troubling",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/11/23/how-the-manosphere-cashes-in-on-male-insecurity",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "The world’s back office aims to become a…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
+      "sentences": [
+        "The world’s back office aims to become a “deep-tech” powerhouse.",
+        "Why Bangalore’s next reincarnation depends on the government in Delhi"
+      ],
+      "vocab": [
+        {
+          "w": "deep-tech",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "powerhouse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bangalore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reincarnation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "depends",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Does a crummy economy threaten China’s s…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/11/23/does-a-crummy-economy-threaten-chinas-social-contract",
+      "sentences": [
+        "Does a crummy economy threaten China’s social contract?.",
+        "The Communist Party’s quest for legitimacy is about much more than growth"
+      ],
+      "vocab": [
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threaten",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contract",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "communist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "legitimacy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/11/23/does-a-crummy-economy-threaten-chinas-social-contract",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "The unlikely winner from war in the Gulf",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/23/the-unlikely-winner-from-war-in-the-gulf",
+      "sentences": [
+        "The unlikely winner from war in the Gulf.",
+        "Amid the conflict, one Middle Eastern country is enjoying a fragile economic boom"
+      ],
+      "vocab": [
+        {
+          "w": "unlikely",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conflict",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eastern",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "enjoying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fragile",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/11/23/the-unlikely-winner-from-war-in-the-gulf",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "The real tech addicts",
+      "title": "Jensen Huang returns. But Nvidia will ne…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/21/the-real-tech-addicts",
+      "intro": "原文：https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
       "sentences": [
-        "Why some people are falling down the digital rabbit hole"
+        "But Nvidia will never be the same.",
+        "He now faces a hostile Congress, rattled employees and wary business partners"
       ],
       "vocab": [
         {
-          "w": "falling",
+          "w": "hostile",
           "cn": "（查词典）"
         },
         {
-          "w": "digital",
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rattled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employees",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "partners",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/21/the-real-tech-addicts",
+      "link": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "AI has conquered mathematics’ greatest c…",
+      "title": "Johnny Depp is back as Scrooge, patron s…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
+      "intro": "原文：https://www.economist.com/culture/2026/11/23/johnny-depp-is-back-as-scrooge-patron-saint-of-second-chances",
       "sentences": [
-        "The Riemann hypothesis has fallen.",
-        "Where does mathematics, and AI, go from here?"
+        "Johnny Depp is back as Scrooge, patron saint of second chances.",
+        "The churlish, cherished miser is the ghost of Christmas past, present and future"
       ],
       "vocab": [
         {
-          "w": "hypothesis",
-          "cn": "假设"
-        },
-        {
-          "w": "riemann",
+          "w": "scrooge",
           "cn": "（查词典）"
         },
         {
-          "w": "mathematics",
+          "w": "chances",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "churlish",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cherished",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "present",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
+      "link": "https://www.economist.com/culture/2026/11/23/johnny-depp-is-back-as-scrooge-patron-saint-of-second-chances",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "Andy Burnham’s EU deal is only a start",
+      "title": "Bartleby newsletter: Valley mentality",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/11/20/andy-burnhams-eu-deal-is-only-a-start",
+      "intro": "原文：https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
       "sentences": [
-        "Andy Burnham’s EU deal is only a start.",
-        "That is a problem—because expanding it will be difficult"
+        "Andrew Palmer, Bartleby columnist, asks why people who think that AI might have terrible outcomes persist in developing it"
       ],
       "vocab": [
         {
-          "w": "burnham",
+          "w": "bartleby",
           "cn": "（查词典）"
         },
         {
-          "w": "problem",
+          "w": "columnist",
           "cn": "（查词典）"
         },
         {
-          "w": "expanding",
+          "w": "terrible",
           "cn": "（查词典）"
         },
         {
-          "w": "difficult",
+          "w": "outcomes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "persist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "developing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/britain/2026/11/20/andy-burnhams-eu-deal-is-only-a-start",
+      "link": "https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "How can Democrats build on the midterms?",
+      "title": "Cover Story newsletter: Axis of malice",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/20/how-can-democrats-build-on-the-midterms",
+      "intro": "原文：https://www.economist.com/the-world-this-week/2026/11/23/cover-story-newsletter-axis-of-malice",
       "sentences": [
-        "Our weekly podcast on America.",
-        "This week, the party starts to prepare for 2028"
+        "Cover Story newsletter: Axis of malice.",
+        "An exclusive look at how we designed our cover"
       ],
       "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exclusive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-world-this-week/2026/11/23/cover-story-newsletter-axis-of-malice",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "In the life of prime: AI’s latest maths …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/23/in-the-life-of-prime-ais-latest-maths-triumph",
+      "sentences": [
+        "In the life of prime: AI’s latest maths triumph.",
+        "Also on the daily podcast: Japan’s new disaster agency has its work cut out and why American renters are in deep trouble"
+      ],
+      "vocab": [
+        {
+          "w": "triumph",
+          "cn": "（查词典）"
+        },
         {
           "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
+          "w": "disaster",
           "cn": "（查词典）"
         },
         {
-          "w": "prepare",
+          "w": "american",
           "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/20/how-can-democrats-build-on-the-midterms",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Are some salts healthier than others?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/20/are-some-salts-healthier-than-others",
-      "sentences": [
-        "Are some salts healthier than others?.",
-        "The claim has more than a grain of truth"
-      ],
-      "vocab": [
+        },
         {
-          "w": "healthier",
+          "w": "renters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trouble",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/20/are-some-salts-healthier-than-others",
+      "link": "https://www.economist.com/podcasts/2026/11/23/in-the-life-of-prime-ais-latest-maths-triumph",
       "audio": ""
     }
   ]

@@ -1,11 +1,430 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-11-23",
+  "name": "BBC News · Business · 2026-11-24",
   "type": "passage",
-  "generatedAt": "2026-11-23T09:15:23.777Z",
+  "generatedAt": "2026-11-24T11:09:23.740Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "The shake-up facing renters as a new kin…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The shake-up facing renters as a new kind of landlord emerges.",
+        "Companies building flats that they then rent out could usher in big changes for renters."
+      ],
+      "vocab": [
+        {
+          "w": "shake-up",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "renters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "landlord",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emerges",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "building",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "BBC secret filming shows dog breeder sel…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "BBC secret filming shows dog breeder selling sick puppies for £2k each.",
+        "The breeder's rating was downgraded but he continued to advertise as five-star, investigation finds."
+      ],
+      "vocab": [
+        {
+          "w": "filming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breeder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "selling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "puppies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breeder's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "downgraded",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Trump faces backlash after saying he 'co…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang.",
+        "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value."
+      ],
+      "vocab": [
+        {
+          "w": "backlash",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'convinced'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reinstate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pressure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reappoint",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Faisal Islam: Why Jensen Huang proved to…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckr5g8edl94eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Faisal Islam: Why Jensen Huang proved too big to fire.",
+        "Huang's role at the centre of his company's journey to lynchpin of AI proved crucial."
+      ],
+      "vocab": [
+        {
+          "w": "crucial",
+          "cn": "至关重要的"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "journey",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lynchpin",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "I pay £250 a month for someone else to d…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "I pay £250 a month for someone else to do my life admin - it's worth it.",
+        "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists."
+      ],
+      "vocab": [
+        {
+          "w": "someone",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mothers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "atlantic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Nvidia value climbs by almost $1tn and t…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns.",
+        "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%."
+      ],
+      "vocab": [
+        {
+          "w": "returns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tech-heavy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "How important are Nvidia and Jensen Huan…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How important are Nvidia and Jensen Huang to the US economy?.",
+        "The Nvidia chief executive has been at the centre of the artificial intelligence boom."
+      ],
+      "vocab": [
+        {
+          "w": "important",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artificial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intelligence",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "The rise and fall and rise again of Jens…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The rise and fall and rise again of Jensen Huang.",
+        "Days after resigning while mired in scandal of extra-marital affairs, Nvidia's Jensen Huang is making a remarkable return."
+      ],
+      "vocab": [
+        {
+          "w": "resigning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extra-marital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "affairs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "remarkable",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Capita shares plunge 70% as boss quits a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Capita shares plunge 70% as boss quits after civil service pensions failure.",
+        "Public sector workers have been hit by delays to pension payments, in a scheme overseen by Capita since last year."
+      ],
+      "vocab": [
+        {
+          "w": "pension",
+          "cn": "养老金"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pensions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "failure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "workers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "payments",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "Next data accessed in cyber breach",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqj3kjr7ez3vo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Next data accessed in cyber breach.",
+        "The fashion retailer says there is no evidence customers' personal data was compromised."
+      ],
+      "vocab": [
+        {
+          "w": "accessed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fashion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evidence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqj3kjr7ez3vo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
+      "title": "Catering giant to switch main share list…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckz74098jq5po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Catering giant to switch main share listing to US in further blow to UK.",
+        "A growing number of firms have been leaving the UK to list shares in the US in recent years."
+      ],
+      "vocab": [
+        {
+          "w": "catering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "listing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "further",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leaving",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckz74098jq5po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "Energy bills will soar - here's how you …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -31,421 +450,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-2",
-      "title": "Poundland is facing collapse - what's go…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Poundland is facing collapse - what's gone wrong?.",
-        "Poundland has a matter of days to find a buyer or face collapsing into administration."
-      ],
-      "vocab": [
-        {
-          "w": "poundland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collapse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collapsing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "Pip assessments need 'fundamental overha…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvlyj3rn201xo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pip assessments need 'fundamental overhaul', report to say.",
-        "Disability Minister Sir Stephen Timms says he will recommend major reforms to the personal independence payment."
-      ],
-      "vocab": [
-        {
-          "w": "assessments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'fundamental",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overhaul'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disability",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stephen",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cvlyj3rn201xo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Centrica boss says he is 'hugely concern…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills.",
-        "Chris O'Shea says the number of people unable or unwilling to pay their energy bills will increase when prices jump in the new year."
-      ],
-      "vocab": [
-        {
-          "w": "centrica",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'hugely",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerned'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soaring",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unwilling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increase",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jre7gpdw13o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "Employers are being asked to give interv…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "People say they often hear nothing back after applying for jobs.",
-        "But could employers be forced to respond to every applicant?"
-      ],
-      "vocab": [
-        {
-          "w": "applicant",
-          "cn": "申请人"
-        },
-        {
-          "w": "nothing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "applying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "respond",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "San Francisco is enjoying an AI boom, bu…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "San Francisco is enjoying an AI boom, but worries about a crash are growing.",
-        "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated."
-      ],
-      "vocab": [
-        {
-          "w": "francisco",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enjoying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Can AI really help spot Black Friday dea…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Can AI really help spot Black Friday deals?",
-        "We put it to the test.",
-        "We put four AI models to the test to see if they could save us money on a new TV."
-      ],
-      "vocab": [],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Italian jeweller and businessman Paolo B…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Italian jeweller and businessman Paolo Bulgari dies aged 89.",
-        "In a statement to Italian media, his family remember him as \"the greatest jeweller of our time\"."
-      ],
-      "vocab": [
-        {
-          "w": "italian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jeweller",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "businessman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bulgari",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "statement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "remember",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8e39qk5vrpdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Faisal Islam: This cost-cutting UK-EU de…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow.",
-        "The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements."
-      ],
-      "vocab": [
-        {
-          "w": "cost-cutting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "doesn't",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unlikely",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "post-brexit",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "MP criticises Guernsey and Jersey compan…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "MP criticises Guernsey and Jersey company ownership register plans.",
-        "Sir Andrew Mitchell says access should be easier for people tackling financial crime."
-      ],
-      "vocab": [
-        {
-          "w": "ownership",
-          "cn": "主人翁意识"
-        },
-        {
-          "w": "criticises",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "guernsey",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "register",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mitchell",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "UK to explore even closer ties with EU a…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK to explore even closer ties with EU after agreeing deal, says Burnham.",
-        "The UK-EU deal agreed on Friday covers British food exports, emissions trading and a youth experience scheme."
-      ],
-      "vocab": [
-        {
-          "w": "explore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreeing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "british",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emissions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Trump threatens ban on US firms building…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump threatens ban on US firms building AI data centres overseas.",
-        "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "threatens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "building",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overseas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

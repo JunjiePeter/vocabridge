@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-23",
+  "name": "TED Talks · Daily · 2026-11-24",
   "type": "passage",
-  "generatedAt": "2026-11-23T09:15:24.110Z",
+  "generatedAt": "2026-11-24T11:09:24.485Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Why government is slow — and how to fix …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/LiHongyi",
+      "sentences": [
+        "Government is slow at solving problems — and technologist Li Hongyi wants to fix that.",
+        "In a quick talk, he introduces his experimental team in the Singaporean government, which visits schools, hospitals, fire stations and communities with one goal: to find problems and prototype solutions.",
+        "Check out some real-world examples that prove government can be faster, cheaper and more effective.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "solving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technologist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "introduces",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experimental",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/LiHongyi",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b045e0af068e148d201778b/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Sunday Pick: Romance is dead, long live …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +92,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Why intuition is the heart of music | Fa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Who should profit when AI comes to town?…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +176,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "A letter to the end of time | Lau Noah",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -175,7 +218,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aff1debc1a867006b449928/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "The “godfather of AI” on the risks that …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -216,49 +259,6 @@
       ],
       "link": "http://go.ted.com/GeoffreyHinton",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afc7f5d22c8b5ded545df81/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "My search for proof aliens exist | Avi L…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/AviLoeb",
-      "sentences": [
-        "Why have we not yet found proof of alien life?",
-        "According to astrophysicist Avi Loeb, we simply haven't dedicated the proper resources.",
-        "Diving into unidentified phenomena such as the Oumuamua asteroid, he explores his scientific search for extraterrestrial technology, envisioning a future where a higher interstellar intelligence helps us improve life here on Earth.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "astrophysicist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "haven't",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dedicated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resources",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unidentified",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "phenomena",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/AviLoeb",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afb5767f1fb73f380bc6633/media.mp3"
     }
   ]
 }

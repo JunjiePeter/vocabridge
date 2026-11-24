@@ -1,11 +1,237 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-23",
+  "name": "BBC News · Technology · 2026-11-24",
   "type": "passage",
-  "generatedAt": "2026-11-23T09:15:23.772Z",
+  "generatedAt": "2026-11-24T11:09:23.514Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Helpful but awkward: My week with Meta's…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Helpful but awkward: My week with Meta's Muse ahead of its UK launch.",
+        "Meta wants Muse to do for AI what WhatsApp did for messaging - here's what the BBC's technology editor found when she used it."
+      ],
+      "vocab": [
+        {
+          "w": "helpful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "awkward",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whatsapp",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "messaging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "US to blacklist Asian AI firm Megaspeed …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US to blacklist Asian AI firm Megaspeed after Nvidia scandal.",
+        "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public."
+      ],
+      "vocab": [
+        {
+          "w": "blacklist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "megaspeed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accused",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "funneling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Nvidia value climbs by almost $1tn and t…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns.",
+        "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%."
+      ],
+      "vocab": [
+        {
+          "w": "returns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tech-heavy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "How important are Nvidia and Jensen Huan…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How important are Nvidia and Jensen Huang to the US economy?.",
+        "The Nvidia chief executive has been at the centre of the artificial intelligence boom."
+      ],
+      "vocab": [
+        {
+          "w": "important",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artificial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intelligence",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "The rise and fall and rise again of Jens…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The rise and fall and rise again of Jensen Huang.",
+        "Days after resigning while mired in scandal of extra-marital affairs, Nvidia's Jensen Huang is making a remarkable return."
+      ],
+      "vocab": [
+        {
+          "w": "resigning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extra-marital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "affairs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "remarkable",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "GTA 6 hacker released on licence with wa…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "GTA 6 hacker released on licence with warning 'don't let this happen again'.",
+        "21-year-old Arion Kurtaj pleaded guilty to the Rockstar Games hack and others he carried out when he was a teenager."
+      ],
+      "vocab": [
+        {
+          "w": "released",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "licence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "-year-old",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pleaded",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rockstar",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
       "title": "San Francisco is enjoying an AI boom, bu…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +272,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-8",
       "title": "Can AI really help spot Black Friday dea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -63,7 +289,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-9",
       "title": "In a year of AI solving maths problems, …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -104,7 +330,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-10",
       "title": "GTA 6 sales hit $3.8bn in a single day -…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -145,7 +371,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-11",
       "title": "Tech stock sell-off drags markets down a…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +412,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-12",
       "title": "Trump threatens ban on US firms building…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -224,244 +450,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "White House removes cyber-security chief…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "White House removes cyber-security chief after series of tech outages.",
-        "He has been fired after losing the confidence of new White House chief of staff Stephen Miller, according to reports."
-      ],
-      "vocab": [
-        {
-          "w": "removes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outages",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confidence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stephen",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reports",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Should AI be judging our credit worthine…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Should AI be judging our credit worthiness?.",
-        "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?"
-      ],
-      "vocab": [
-        {
-          "w": "judging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worthiness",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mortgage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "contract",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Tens of thousands of UK fridges secured …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tens of thousands of UK fridges secured from hackers in secret nationwide operation.",
-        "Supermarkets, warehouses, restaurants and stadiums have been scrambling to make their devices safe."
-      ],
-      "vocab": [
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fridges",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hackers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nationwide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "operation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Anthropic becomes one of world's most va…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic becomes one of world's most valuable public companies in stock market debut.",
-        "Anthropic is the first purely AI company to be publicly listed, creating a test for the entire industry."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "valuable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Dutch watchdog tells people not to buy A…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Dutch watchdog tells people not to buy AI smart glasses.",
-        "Tests of glasses showed some misread medicine instructions or pretended to have called an ambulance"
-      ],
-      "vocab": [
-        {
-          "w": "watchdog",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "glasses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "misread",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "medicine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instructions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pretended",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Anthropic raises $81bn in record-breakin…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic raises $81bn in record-breaking stock market debut.",
-        "The company behind the Claude chatbot will become one of the most valuable firms in the world."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "record-breaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chatbot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "valuable",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
