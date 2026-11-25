@@ -1,11 +1,86 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-24",
+  "name": "TED Talks · Daily · 2026-11-25",
   "type": "passage",
-  "generatedAt": "2026-11-24T11:09:24.485Z",
+  "generatedAt": "2026-11-25T09:56:30.291Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Can AI show us how language works? | Jen…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/JenniferHu",
+      "sentences": [
+        "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "language",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "central",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "surprisingly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/JenniferHu",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b04888bf5587e011de1fed1/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "The skilled workers that the economy is …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/TonyaHicks",
+      "sentences": [
+        "Union electrician Tonya Hicks is one of very few women in her trade, and for years she had to fight people’s assumptions just to do her job.",
+        "Then one day at a steel mill, her crew put their own work on the line for her.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "electrician",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assumptions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/TonyaHicks",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0461613ec60db8fc5cfeba/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "Why government is slow — and how to fix …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +123,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b045e0af068e148d201778b/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "Sunday Pick: Romance is dead, long live …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -92,7 +167,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "Why intuition is the heart of music | Fa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +208,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "Who should profit when AI comes to town?…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -174,91 +249,6 @@
       ],
       "link": "http://go.ted.com/BrianJanous",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "A letter to the end of time | Lau Noah",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/launoah",
-      "sentences": [
-        "You’ve likely never met composer Lau Noah, but she has a wish for you: that someday you’ll look back on your life and feel at peace.",
-        "In a soulful performance that’s part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "composer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "someday",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soulful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "performance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concert",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "together",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/launoah",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aff1debc1a867006b449928/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The “godfather of AI” on the risks that …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/GeoffreyHinton",
-      "sentences": [
-        "Geoffrey Hinton helped create the neural networks behind today’s AI, won a Nobel Prize for it — and has spent the years since warning about where it’s headed.",
-        "In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he’s worried about, sketches out a best-case future for the technology and explores whether or not chatbots have subjective experience.",
-        "Plus: hear his thoughts on the one rule we must give superintelligent AI.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "geoffrey",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "networks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conversation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "journalist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nicholas",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/GeoffreyHinton",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afc7f5d22c8b5ded545df81/media.mp3"
     }
   ]
 }

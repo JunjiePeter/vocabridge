@@ -1,114 +1,57 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-24",
+  "name": "BBC News · Top Stories · 2026-11-25",
   "type": "passage",
-  "generatedAt": "2026-11-24T11:09:23.231Z",
+  "generatedAt": "2026-11-25T09:56:29.584Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Cheers and applause as Jensen Huang retu…",
+      "title": "Energy bills to rise by 26% from January…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cheers and applause as Jensen Huang returns to Nvidia office.",
-        "BBC's Lily Jamali reports from Nvidia's headquarters, where she gauges the reaction to Huang's return after Trump says he brokered a deal."
+        "Energy bills to rise by 26% from January after gas prices surge.",
+        "A household using a typical amount of energy would see its annual bill rise from £1,723 to £2,166 if this level was sustained for a year."
       ],
       "vocab": [
         {
-          "w": "applause",
+          "w": "january",
           "cn": "（查词典）"
         },
         {
-          "w": "returns",
+          "w": "household",
           "cn": "（查词典）"
         },
         {
-          "w": "reports",
+          "w": "typical",
           "cn": "（查词典）"
         },
         {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "headquarters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reaction",
+          "w": "sustained",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Pip benefits review to suggest quicker p…",
+      "title": "Three reasons why your energy bill is so…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cn8n5vnmjlzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Pip benefits review to suggest quicker payment for some disabled people.",
-        "The Timms review will recommend those with severe conditions will not need to be reassessed to receive Pip."
+        "Three reasons why your energy bill is so high.",
+        "Ofgem has announced a 26% rise in the energy price cap - here's why Britons pay more for power than many other European nations."
       ],
       "vocab": [
         {
-          "w": "benefits",
-          "cn": "福利"
-        },
-        {
-          "w": "suggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "quicker",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "payment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disabled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recommend",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Afghan women with UK university offers '…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg25e1v17wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Afghan women with UK university offers 'heartbroken' after visas stopped.",
-        "In March this year, the UK Home Office announced an \"emergency visa brake\" on study visas for applicants from Afghanistan."
-      ],
-      "vocab": [
-        {
-          "w": "university",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'heartbroken'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stopped",
+          "w": "reasons",
           "cn": "（查词典）"
         },
         {
@@ -116,237 +59,110 @@
           "cn": "（查词典）"
         },
         {
-          "w": "emergency",
+          "w": "britons",
           "cn": "（查词典）"
         },
         {
-          "w": "applicants",
+          "w": "european",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nations",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6vg25e1v17wo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cn8n5vnmjlzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-4",
-      "title": "Gisèle Pelicot 'humiliated' after nude p…",
+      "id": "rss-bbc-news-3",
+      "title": "Men charged with trespass at Prince and …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cx5y1987dyp6o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book.",
-        "The publisher of an essay on coercive control apologises for \"an unfortunate and inappropriate communication\"."
+        "Men charged with trespass at Prince and Princess of Wales's home.",
+        "The charges come after police were called to reports of suspicious activity on the Sandringham estate."
       ],
       "vocab": [
         {
-          "w": "promote",
-          "cn": "促进；提拔"
-        },
-        {
-          "w": "pelicot",
+          "w": "charged",
           "cn": "（查词典）"
         },
         {
-          "w": "'humiliated'",
+          "w": "trespass",
           "cn": "（查词典）"
         },
         {
-          "w": "publisher",
+          "w": "princess",
           "cn": "（查词典）"
         },
         {
-          "w": "coercive",
+          "w": "wales's",
           "cn": "（查词典）"
         },
         {
-          "w": "control",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Inquiry expected into Birmingham housing…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0rk19kl52do?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Inquiry expected into Birmingham housing scheme 'exploitation' after BBC investigation.",
-        "Birmingham has more than 34,000 people living in Supported Exempt Accommodation."
-      ],
-      "vocab": [
-        {
-          "w": "inquiry",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "birmingham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "housing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'exploitation'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0rk19kl52do?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Zoe Kleinman: My week with Meta's AI age…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Zoe Kleinman: My week with Meta's AI agent Muse ahead of its UK launch.",
-        "Meta wants Muse to do for AI what WhatsApp did for messaging - here's what the BBC's technology editor found when she used it."
-      ],
-      "vocab": [
-        {
-          "w": "kleinman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whatsapp",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "messaging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "BBC secret filming shows dog breeder sel…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "BBC secret filming shows dog breeder selling sick puppies for £2k each.",
-        "The breeder's rating was downgraded but he continued to advertise as five-star, investigation finds."
-      ],
-      "vocab": [
-        {
-          "w": "filming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breeder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "selling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "puppies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breeder's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "downgraded",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Nato chief vows defence against space th…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nato chief vows defence against space threat after Russian nuclear satellite reports.",
-        "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks."
-      ],
-      "vocab": [
-        {
-          "w": "defence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nuclear",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satellite",
+          "w": "charges",
           "cn": "（查词典）"
         },
         {
           "w": "reports",
           "cn": "（查词典）"
-        },
-        {
-          "w": "planned",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cx5y1987dyp6o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-9",
-      "title": "State failing to keep public safe, warns…",
+      "id": "rss-bbc-news-4",
+      "title": "Third of young Brits have never had sex,…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0jx7dw234jo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0737zzn50mo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "State failing to keep public safe, warns victims' commissioner.",
-        "Claire Waxman tells the BBC Andy Burnham needs to put justice in his 10-year plan for government."
+        "Third of young Brits have never had sex, but many are sexting and watching porn.",
+        "More young people in Britain have never had sex, but many are sexting and watching porn."
       ],
       "vocab": [
         {
-          "w": "failing",
+          "w": "sexting",
           "cn": "（查词典）"
         },
         {
-          "w": "victims'",
+          "w": "watching",
           "cn": "（查词典）"
         },
         {
-          "w": "commissioner",
+          "w": "britain",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw0737zzn50mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Nuclear test veterans will get full trut…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6808k8dxvgko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nuclear test veterans will get full truth, says Burnham, as he confirms independent panel.",
+        "The prime minister says a Hillsborough-style independent panel will examine the health legacy of Britain's Cold War-era atomic programme."
+      ],
+      "vocab": [
+        {
+          "w": "nuclear",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "veterans",
           "cn": "（查词典）"
         },
         {
@@ -354,138 +170,303 @@
           "cn": "（查词典）"
         },
         {
-          "w": "justice",
+          "w": "confirms",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "independent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr0jx7dw234jo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6808k8dxvgko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Nuclear test veterans speak to BBC about…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c6jrel8e50w9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nuclear test veterans speak to BBC about 'search for justice'.",
+        "Andy Burnham says veterans will get 'the full truth' as he confirmed plans for an investigation into the health legacy of Britain's Cold War-era atomic programme."
+      ],
+      "vocab": [
+        {
+          "w": "nuclear",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "veterans",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'search",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justice'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confirmed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/c6jrel8e50w9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "Four years after huge asteroid crash, a …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage.",
+        "The mission is studying an asteroid deliberately knocked off course by a colliding spacecraft."
+      ],
+      "vocab": [
+        {
+          "w": "asteroid",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spacecraft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "returned",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mission",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "studying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deliberately",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Racism, misogyny and homophobia remain i…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvwy0rg343j7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Racism, misogyny and homophobia remain in Met force, report finds.",
+        "A new report has found institutional racism, misogyny and homophobia still exist in the Metropolitan Police, three years after a damning review."
+      ],
+      "vocab": [
+        {
+          "w": "misogyny",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "homophobia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "institutional",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "metropolitan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "damning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0rg343j7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Russia's own figures show it has lost al…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Russia's own figures show it has lost almost 500,000 people in Ukraine war.",
+        "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia."
+      ],
+      "vocab": [
+        {
+          "w": "russia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "figures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "full-scale",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "invasion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fundamentally",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Why I don't always tell potential employ…",
+      "title": "Ministers ask public for views on changi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl31kmnddo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Why I don't always tell potential employers I'm dyslexic.",
-        "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests."
+        "Ministers ask public for views on changing age of consent.",
+        "Some campaigners have argued that different limits should apply, depending on the age gap between the people involved."
       ],
       "vocab": [
         {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "employers",
+          "w": "ministers",
           "cn": "（查词典）"
         },
         {
-          "w": "dyslexic",
+          "w": "changing",
           "cn": "（查词典）"
         },
         {
-          "w": "confidence",
+          "w": "consent",
           "cn": "（查词典）"
         },
         {
-          "w": "experiences",
+          "w": "campaigners",
           "cn": "（查词典）"
         },
         {
-          "w": "workplace",
+          "w": "different",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "depending",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl31kmnddo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "First Children's Booker prize reveals sh…",
+      "title": "Festive market cancels bookings after ba…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y18gl23gko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0qjglj3ejlo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "First Children's Booker prize reveals shortlist - and its child judges.",
-        "The eight books in contention include War by Artemis Fowl author Eoin Colfer and Andrew Donkin."
+        "Festive market cancels bookings after backlash over misleading AI images.",
+        "Visitors and stallholders say the event did not match the promotional AI pictures."
       ],
       "vocab": [
         {
-          "w": "shortlist",
-          "cn": "入围名单"
-        },
-        {
-          "w": "children's",
+          "w": "festive",
           "cn": "（查词典）"
         },
         {
-          "w": "reveals",
+          "w": "cancels",
           "cn": "（查词典）"
         },
         {
-          "w": "contention",
+          "w": "bookings",
           "cn": "（查词典）"
         },
         {
-          "w": "include",
+          "w": "backlash",
           "cn": "（查词典）"
         },
         {
-          "w": "artemis",
+          "w": "misleading",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "visitors",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y18gl23gko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qjglj3ejlo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "The shake-up facing renters as a new kin…",
+      "title": "My family died in Ukraine. My mum blamed…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw24e17v9e51o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The shake-up facing renters as a new kind of landlord emerges.",
-        "Companies building flats that they then rent out could usher in big changes for renters."
+        "My family died in Ukraine.",
+        "My mum blamed Zelensky's troops - the truth is complicated.",
+        "BBC journalist Anastasiya Gribanova investigates who killed her father and grandparents in the war."
       ],
       "vocab": [
         {
-          "w": "shake-up",
+          "w": "ukraine",
           "cn": "（查词典）"
         },
         {
-          "w": "renters",
+          "w": "zelensky's",
           "cn": "（查词典）"
         },
         {
-          "w": "landlord",
+          "w": "complicated",
           "cn": "（查词典）"
         },
         {
-          "w": "emerges",
+          "w": "journalist",
           "cn": "（查词典）"
         },
         {
-          "w": "companies",
+          "w": "anastasiya",
           "cn": "（查词典）"
         },
         {
-          "w": "building",
+          "w": "gribanova",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw24e17v9e51o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

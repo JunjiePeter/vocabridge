@@ -1,11 +1,155 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-24",
+  "name": "BBC News · Technology · 2026-11-25",
   "type": "passage",
-  "generatedAt": "2026-11-24T11:09:23.514Z",
+  "generatedAt": "2026-11-25T09:56:29.605Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "US attorney general dodges questions abo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US attorney general dodges questions about Nvidia investigation.",
+        "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
+      ],
+      "vocab": [
+        {
+          "w": "attorney",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "general",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investigation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Huawei found guilty of stealing US trade…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Huawei found guilty of stealing US trade secrets but acquitted of racketeering.",
+        "The verdict follows a months-long trial in New York."
+      ],
+      "vocab": [
+        {
+          "w": "stealing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secrets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "acquitted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "racketeering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "verdict",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "follows",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Why tiny cars are taking off across Euro…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why tiny cars are taking off across Europe.",
+        "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic."
+      ],
+      "vocab": [
+        {
+          "w": "elderly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "embraced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "younger",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "demographic",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Faisal Islam: Fears over the AI boom hav…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Faisal Islam: Fears over the AI boom haven't gone away.",
+        "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it"
+      ],
+      "vocab": [
+        {
+          "w": "haven't",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "legitimate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
       "title": "Helpful but awkward: My week with Meta's…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +186,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-6",
       "title": "US to blacklist Asian AI firm Megaspeed …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-7",
       "title": "Nvidia value climbs by almost $1tn and t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -112,7 +256,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-8",
       "title": "How important are Nvidia and Jensen Huan…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +293,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-9",
       "title": "The rise and fall and rise again of Jens…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -190,7 +334,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-10",
       "title": "GTA 6 hacker released on licence with wa…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -231,7 +375,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-11",
       "title": "San Francisco is enjoying an AI boom, bu…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -272,7 +416,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-12",
       "title": "Can AI really help spot Black Friday dea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -286,170 +430,6 @@
       ],
       "vocab": [],
       "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "In a year of AI solving maths problems, …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest.",
-        "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time."
-      ],
-      "vocab": [
-        {
-          "w": "hypothesis",
-          "cn": "假设"
-        },
-        {
-          "w": "solving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cracked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "GTA 6 sales hit $3.8bn in a single day -…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history.",
-        "The mammoth figure surpasses every video game launch and single-day film box office record."
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "entertainment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "history",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mammoth",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surpasses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "single-day",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Tech stock sell-off drags markets down a…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tech stock sell-off drags markets down as Anthropic shares slide.",
-        "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory."
-      ],
-      "vocab": [
-        {
-          "w": "sell-off",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pressures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weighed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industrial",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Trump threatens ban on US firms building…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump threatens ban on US firms building AI data centres overseas.",
-        "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "threatens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "building",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overseas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

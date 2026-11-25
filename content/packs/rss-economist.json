@@ -1,250 +1,58 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-24",
+  "name": "The Economist · Latest · 2026-11-25",
   "type": "passage",
-  "generatedAt": "2026-11-24T11:09:23.877Z",
+  "generatedAt": "2026-11-25T09:56:29.779Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Why some African deserts are turning gre…",
+      "title": "The rich world’s sexual recession is get…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/24/why-some-african-deserts-are-turning-green",
+      "intro": "原文：https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
       "sentences": [
-        "Why some African deserts are turning green.",
-        "A handpicked article read aloud from the latest issue of The Economist"
+        "The rich world’s sexual recession is getting worse.",
+        "Exhaustion is just one of the culprits"
       ],
       "vocab": [
         {
-          "w": "african",
+          "w": "recession",
           "cn": "（查词典）"
         },
         {
-          "w": "deserts",
+          "w": "getting",
           "cn": "（查词典）"
         },
         {
-          "w": "turning",
+          "w": "exhaustion",
           "cn": "（查词典）"
         },
         {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
+          "w": "culprits",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/24/why-some-african-deserts-are-turning-green",
+      "link": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "The War Room newsletter: Is it a drone o…",
+      "title": "The Gulf survived a short, hot war. A lo…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/11/24/the-war-room-newsletter-is-it-a-drone-or-a-missile",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/24/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder",
       "sentences": [
-        "The War Room newsletter: Is it a drone or a missile?.",
-        "Alex Turner, our defence editor, explores how weapon technologies are converging"
+        "The Gulf survived a short, hot war.",
+        "A long, cold one will be harder.",
+        "Conflict could continue until 2029"
       ],
       "vocab": [
         {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "missile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explores",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technologies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "converging",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/11/24/the-war-room-newsletter-is-it-a-drone-or-a-missile",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "How the manosphere could swing Spain’s e…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/graphic-detail/2026/11/23/how-the-manosphere-could-swing-spains-election",
-      "sentences": [
-        "How the manosphere could swing Spain’s election.",
-        "Our data show angry young men could tip the result"
-      ],
-      "vocab": [
-        {
-          "w": "manosphere",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "election",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/graphic-detail/2026/11/23/how-the-manosphere-could-swing-spains-election",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "How the manosphere cashes in on male ins…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/23/how-the-manosphere-cashes-in-on-male-insecurity",
-      "sentences": [
-        "How the manosphere cashes in on male insecurity.",
-        "Behind the controversial influencers lies a web of troubling sponsorship deals"
-      ],
-      "vocab": [
-        {
-          "w": "controversial",
-          "cn": "有争议的"
-        },
-        {
-          "w": "sponsorship",
-          "cn": "签证担保"
-        },
-        {
-          "w": "manosphere",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "insecurity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "influencers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "troubling",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/23/how-the-manosphere-cashes-in-on-male-insecurity",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "The world’s back office aims to become a…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
-      "sentences": [
-        "The world’s back office aims to become a “deep-tech” powerhouse.",
-        "Why Bangalore’s next reincarnation depends on the government in Delhi"
-      ],
-      "vocab": [
-        {
-          "w": "deep-tech",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "powerhouse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bangalore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reincarnation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "depends",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Does a crummy economy threaten China’s s…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/23/does-a-crummy-economy-threaten-chinas-social-contract",
-      "sentences": [
-        "Does a crummy economy threaten China’s social contract?.",
-        "The Communist Party’s quest for legitimacy is about much more than growth"
-      ],
-      "vocab": [
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threaten",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "contract",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "communist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "legitimacy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/23/does-a-crummy-economy-threaten-chinas-social-contract",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The unlikely winner from war in the Gulf",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/23/the-unlikely-winner-from-war-in-the-gulf",
-      "sentences": [
-        "The unlikely winner from war in the Gulf.",
-        "Amid the conflict, one Middle Eastern country is enjoying a fragile economic boom"
-      ],
-      "vocab": [
-        {
-          "w": "unlikely",
+          "w": "survived",
           "cn": "（查词典）"
         },
         {
@@ -252,215 +60,357 @@
           "cn": "（查词典）"
         },
         {
-          "w": "eastern",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enjoying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fragile",
+          "w": "continue",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/11/23/the-unlikely-winner-from-war-in-the-gulf",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/11/24/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Are America’s supply chains really more …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+      "sentences": [
+        "Are America’s supply chains really more vulnerable than China’s?.",
+        "Mapping the vulnerabilities in global commerce"
+      ],
+      "vocab": [
+        {
+          "w": "vulnerable",
+          "cn": "脆弱的"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mapping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vulnerabilities",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commerce",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Doomsday predictions have value, even if…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/24/doomsday-predictions-have-value-even-if-theyre-wrong",
+      "sentences": [
+        "Doomsday predictions have value, even if they’re wrong.",
+        "And other takeaways from a conference on the end of the world"
+      ],
+      "vocab": [
+        {
+          "w": "doomsday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "predictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "takeaways",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conference",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/11/24/doomsday-predictions-have-value-even-if-theyre-wrong",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Shanghai’s boss is purged from Xi Jinpin…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team",
+      "sentences": [
+        "Shanghai’s boss is purged from Xi Jinping’s top team.",
+        "Chen Jining is the latest in a string of high-profile removals"
+      ],
+      "vocab": [
+        {
+          "w": "shanghai",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jinping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "high-profile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "removals",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Ten years after Colombia’s peace deal, v…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/11/24/ten-years-after-colombias-peace-deal-violence-is-rising-again",
+      "sentences": [
+        "The accord ended six decades of war.",
+        "Can peace still be assured?"
+      ],
+      "vocab": [
+        {
+          "w": "decades",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assured",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/11/24/ten-years-after-colombias-peace-deal-violence-is-rising-again",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Copper shows how AI is messing with mark…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+      "sentences": [
+        "Copper shows how AI is messing with markets.",
+        "The pitfalls of being a proxy bet for a technological revolution"
+      ],
+      "vocab": [
+        {
+          "w": "messing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pitfalls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technological",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revolution",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "Jensen Huang returns. But Nvidia will ne…",
+      "title": "Jensen Huang and the age of impunity",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
+      "intro": "原文：https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
       "sentences": [
-        "But Nvidia will never be the same.",
-        "He now faces a hostile Congress, rattled employees and wary business partners"
+        "Jensen Huang and the age of impunity.",
+        "Silicon Valley and Donald Trump share a disturbing view of power"
       ],
       "vocab": [
         {
-          "w": "hostile",
+          "w": "impunity",
           "cn": "（查词典）"
         },
         {
-          "w": "congress",
+          "w": "silicon",
           "cn": "（查词典）"
         },
         {
-          "w": "rattled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "partners",
+          "w": "disturbing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
+      "link": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "Johnny Depp is back as Scrooge, patron s…",
+      "title": "Good news for Chinese football fans",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/23/johnny-depp-is-back-as-scrooge-patron-saint-of-second-chances",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/24/good-news-for-chinese-football-fans",
       "sentences": [
-        "Johnny Depp is back as Scrooge, patron saint of second chances.",
-        "The churlish, cherished miser is the ghost of Christmas past, present and future"
+        "Our weekly podcast on China.",
+        "This week, we join 30,000 fans at a provincial league football match and ask whether China’s football woes may be over"
       ],
       "vocab": [
-        {
-          "w": "scrooge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "churlish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cherished",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "present",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/23/johnny-depp-is-back-as-scrooge-patron-saint-of-second-chances",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Bartleby newsletter: Valley mentality",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
-      "sentences": [
-        "Andrew Palmer, Bartleby columnist, asks why people who think that AI might have terrible outcomes persist in developing it"
-      ],
-      "vocab": [
-        {
-          "w": "bartleby",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "columnist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "terrible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outcomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "persist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "developing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Cover Story newsletter: Axis of malice",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-world-this-week/2026/11/23/cover-story-newsletter-axis-of-malice",
-      "sentences": [
-        "Cover Story newsletter: Axis of malice.",
-        "An exclusive look at how we designed our cover"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exclusive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-world-this-week/2026/11/23/cover-story-newsletter-axis-of-malice",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "In the life of prime: AI’s latest maths …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/23/in-the-life-of-prime-ais-latest-maths-triumph",
-      "sentences": [
-        "In the life of prime: AI’s latest maths triumph.",
-        "Also on the daily podcast: Japan’s new disaster agency has its work cut out and why American renters are in deep trouble"
-      ],
-      "vocab": [
-        {
-          "w": "triumph",
-          "cn": "（查词典）"
-        },
         {
           "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "disaster",
+          "w": "provincial",
           "cn": "（查词典）"
         },
         {
-          "w": "american",
+          "w": "football",
           "cn": "（查词典）"
         },
         {
-          "w": "renters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trouble",
+          "w": "whether",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/23/in-the-life-of-prime-ais-latest-maths-triumph",
+      "link": "https://www.economist.com/podcasts/2026/11/24/good-news-for-chinese-football-fans",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
+      "title": "Blighty newsletter: Reform UK is shaking…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/11/24/blighty-newsletter-reform-uk-is-shaking-up-welsh-politics",
+      "sentences": [
+        "Blighty newsletter: Reform UK is shaking up Welsh politics.",
+        "Hugo Gye, our Britain political correspondent, takes a trip to the Senedd"
+      ],
+      "vocab": [
+        {
+          "w": "blighty",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shaking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "political",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/11/24/blighty-newsletter-reform-uk-is-shaking-up-welsh-politics",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-11",
+      "title": "Elon Musk shifts the blame for throttlin…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/11/24/elon-musk-shifts-the-blame-for-throttling-starshield-in-ukraine",
+      "sentences": [
+        "Elon Musk shifts the blame for throttling Starshield in Ukraine.",
+        "But it strains belief that anyone else could limit Ukrainian drones"
+      ],
+      "vocab": [
+        {
+          "w": "throttling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starshield",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "strains",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainian",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/11/24/elon-musk-shifts-the-blame-for-throttling-starshield-in-ukraine",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "AI will inspire a golden age of mathemat…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/by-invitation/2026/11/24/ai-will-inspire-a-golden-age-of-mathematics",
+      "sentences": [
+        "Robot assistance is transforming the oldest of sciences.",
+        "Mathematicians should welcome the upheaval, writes Jon Keating"
+      ],
+      "vocab": [
+        {
+          "w": "assistance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "transforming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sciences",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mathematicians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "welcome",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "upheaval",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/by-invitation/2026/11/24/ai-will-inspire-a-golden-age-of-mathematics",
       "audio": ""
     }
   ]
