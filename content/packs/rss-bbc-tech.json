@@ -1,48 +1,48 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-25",
+  "name": "BBC News · Technology · 2026-11-26",
   "type": "passage",
-  "generatedAt": "2026-11-25T09:56:29.605Z",
+  "generatedAt": "2026-11-26T09:41:26.359Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "US attorney general dodges questions abo…",
+      "title": "Musk's plan to send a million SpaceX dat…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US attorney general dodges questions about Nvidia investigation.",
-        "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
+        "Musk's plan to send a million SpaceX data satellites into space approved.",
+        "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
       ],
       "vocab": [
         {
-          "w": "attorney",
+          "w": "million",
           "cn": "（查词典）"
         },
         {
-          "w": "general",
+          "w": "satellites",
           "cn": "（查词典）"
         },
         {
-          "w": "questions",
+          "w": "approved",
           "cn": "（查词典）"
         },
         {
-          "w": "investigation",
+          "w": "starmind",
           "cn": "（查词典）"
         },
         {
-          "w": "nvidia's",
+          "w": "constellation",
           "cn": "（查词典）"
         },
         {
-          "w": "lawmakers",
+          "w": "energy-efficient",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -88,6 +88,117 @@
     },
     {
       "id": "rss-bbc-tech-3",
+      "title": "EA adds AI-generated John Motson to FC 2…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "EA adds AI-generated John Motson to FC 27 video game.",
+        "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife."
+      ],
+      "vocab": [
+        {
+          "w": "ai-generated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "november",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consent",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Zoe Kleinman: Nobody is irreplaceable - …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang.",
+        "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire."
+      ],
+      "vocab": [
+        {
+          "w": "kleinman",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "irreplaceable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "himself",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impossible",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "US attorney general dodges questions abo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US attorney general dodges questions about Nvidia investigation.",
+        "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
+      ],
+      "vocab": [
+        {
+          "w": "attorney",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "general",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investigation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
       "title": "Why tiny cars are taking off across Euro…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +231,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-7",
       "title": "Faisal Islam: Fears over the AI boom hav…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +260,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-8",
       "title": "Helpful but awkward: My week with Meta's…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +297,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-9",
       "title": "US to blacklist Asian AI firm Megaspeed …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -227,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-10",
       "title": "Nvidia value climbs by almost $1tn and t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -256,7 +367,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-11",
       "title": "How important are Nvidia and Jensen Huan…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -293,7 +404,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-12",
       "title": "The rise and fall and rise again of Jens…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -331,105 +442,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "GTA 6 hacker released on licence with wa…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "GTA 6 hacker released on licence with warning 'don't let this happen again'.",
-        "21-year-old Arion Kurtaj pleaded guilty to the Rockstar Games hack and others he carried out when he was a teenager."
-      ],
-      "vocab": [
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "licence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "-year-old",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pleaded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rockstar",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9kr7pxmro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "San Francisco is enjoying an AI boom, bu…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "San Francisco is enjoying an AI boom, but worries about a crash are growing.",
-        "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated."
-      ],
-      "vocab": [
-        {
-          "w": "francisco",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enjoying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Can AI really help spot Black Friday dea…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Can AI really help spot Black Friday deals?",
-        "We put it to the test.",
-        "We put four AI models to the test to see if they could save us money on a new TV."
-      ],
-      "vocab": [],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

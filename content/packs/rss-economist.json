@@ -1,277 +1,235 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-25",
+  "name": "The Economist · Latest · 2026-11-26",
   "type": "passage",
-  "generatedAt": "2026-11-25T09:56:29.779Z",
+  "generatedAt": "2026-11-26T09:41:26.626Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "The rich world’s sexual recession is get…",
+      "title": "Can America’s government afford “afforda…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
       "sentences": [
-        "The rich world’s sexual recession is getting worse.",
-        "Exhaustion is just one of the culprits"
+        "Can America’s government afford “affordability”?.",
+        "Making things cheap is expensive"
       ],
       "vocab": [
-        {
-          "w": "recession",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exhaustion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culprits",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-2",
-      "title": "The Gulf survived a short, hot war. A lo…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/24/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder",
-      "sentences": [
-        "The Gulf survived a short, hot war.",
-        "A long, cold one will be harder.",
-        "Conflict could continue until 2029"
-      ],
-      "vocab": [
-        {
-          "w": "survived",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conflict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continue",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/11/24/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "Are America’s supply chains really more …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
-      "sentences": [
-        "Are America’s supply chains really more vulnerable than China’s?.",
-        "Mapping the vulnerabilities in global commerce"
-      ],
-      "vocab": [
-        {
-          "w": "vulnerable",
-          "cn": "脆弱的"
-        },
         {
           "w": "america",
           "cn": "（查词典）"
         },
         {
-          "w": "mapping",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "vulnerabilities",
+          "w": "affordability",
           "cn": "（查词典）"
         },
         {
-          "w": "commerce",
+          "w": "expensive",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+      "link": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Jensen Huang’s bail-out will not be the …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+      "sentences": [
+        "Jensen Huang’s bail-out will not be the AI boom’s last.",
+        "His return has done little to quell Wall Street’s terror"
+      ],
+      "vocab": [
+        {
+          "w": "bail-out",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Tourists are starting to return to Syria",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/25/tourists-are-starting-to-return-to-syria",
+      "sentences": [
+        "Tourists are starting to return to Syria.",
+        "The government risks putting them off"
+      ],
+      "vocab": [
+        {
+          "w": "tourists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "putting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/11/25/tourists-are-starting-to-return-to-syria",
       "audio": ""
     },
     {
       "id": "rss-economist-4",
-      "title": "Doomsday predictions have value, even if…",
+      "title": "Nuclear-arms control is on hold until Ch…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/24/doomsday-predictions-have-value-even-if-theyre-wrong",
+      "intro": "原文：https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
       "sentences": [
-        "Doomsday predictions have value, even if they’re wrong.",
-        "And other takeaways from a conference on the end of the world"
+        "Nuclear-arms control is on hold until China catches up.",
+        "Donald Trump’s hopes of progress in Shenzhen were always delusional"
       ],
       "vocab": [
         {
-          "w": "doomsday",
+          "w": "nuclear-arms",
           "cn": "（查词典）"
         },
         {
-          "w": "predictions",
+          "w": "control",
           "cn": "（查词典）"
         },
         {
-          "w": "takeaways",
+          "w": "catches",
           "cn": "（查词典）"
         },
         {
-          "w": "conference",
+          "w": "progress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shenzhen",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "delusional",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/24/doomsday-predictions-have-value-even-if-theyre-wrong",
+      "link": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
       "audio": ""
     },
     {
       "id": "rss-economist-5",
-      "title": "Shanghai’s boss is purged from Xi Jinpin…",
+      "title": "Do Americans have a right to own assault…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team",
+      "intro": "原文：https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
       "sentences": [
-        "Shanghai’s boss is purged from Xi Jinping’s top team.",
-        "Chen Jining is the latest in a string of high-profile removals"
+        "Do Americans have a right to own assault rifles?.",
+        "The Supreme Court is poised to rule on state bans"
       ],
       "vocab": [
         {
-          "w": "shanghai",
+          "w": "americans",
           "cn": "（查词典）"
         },
         {
-          "w": "jinping",
+          "w": "assault",
           "cn": "（查词典）"
         },
         {
-          "w": "high-profile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "removals",
+          "w": "supreme",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/china/2026/11/24/shanghais-boss-is-purged-from-xi-jinpings-top-team",
+      "link": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
       "audio": ""
     },
     {
       "id": "rss-economist-6",
-      "title": "Ten years after Colombia’s peace deal, v…",
+      "title": "For most mothers, mental health improves…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/11/24/ten-years-after-colombias-peace-deal-violence-is-rising-again",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/25/for-most-mothers-mental-health-improves-after-birth",
       "sentences": [
-        "The accord ended six decades of war.",
-        "Can peace still be assured?"
+        "For most mothers, mental health improves after birth.",
+        "Many are told to expect the worst"
       ],
       "vocab": [
         {
-          "w": "decades",
+          "w": "mothers",
           "cn": "（查词典）"
         },
         {
-          "w": "assured",
+          "w": "improves",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/the-americas/2026/11/24/ten-years-after-colombias-peace-deal-violence-is-rising-again",
+      "link": "https://www.economist.com/science-and-technology/2026/11/25/for-most-mothers-mental-health-improves-after-birth",
       "audio": ""
     },
     {
       "id": "rss-economist-7",
-      "title": "Copper shows how AI is messing with mark…",
+      "title": "Why mathematicians must rely on machines…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/25/why-mathematicians-must-rely-on-machines-to-check-new-results",
       "sentences": [
-        "Copper shows how AI is messing with markets.",
-        "The pitfalls of being a proxy bet for a technological revolution"
+        "Why mathematicians must rely on machines to check new results.",
+        "Many AI-powered proofs are too big for humans to digest"
       ],
       "vocab": [
         {
-          "w": "messing",
+          "w": "mathematicians",
           "cn": "（查词典）"
         },
         {
-          "w": "markets",
+          "w": "machines",
           "cn": "（查词典）"
         },
         {
-          "w": "pitfalls",
+          "w": "results",
           "cn": "（查词典）"
         },
         {
-          "w": "technological",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revolution",
+          "w": "ai-powered",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+      "link": "https://www.economist.com/science-and-technology/2026/11/25/why-mathematicians-must-rely-on-machines-to-check-new-results",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "Jensen Huang and the age of impunity",
+      "title": "Why Darwinism is misunderstood",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/why-darwinism-is-misunderstood",
       "sentences": [
-        "Jensen Huang and the age of impunity.",
-        "Silicon Valley and Donald Trump share a disturbing view of power"
-      ],
-      "vocab": [
-        {
-          "w": "impunity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "silicon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disturbing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Good news for Chinese football fans",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/24/good-news-for-chinese-football-fans",
-      "sentences": [
-        "Our weekly podcast on China.",
-        "This week, we join 30,000 fans at a provincial league football match and ask whether China’s football woes may be over"
+        "Our podcast on science and technology.",
+        "This week, biologist and author Rowan Hooper on the under-appreciated role of co-operation in evolution"
       ],
       "vocab": [
         {
@@ -279,138 +237,187 @@
           "cn": "（查词典）"
         },
         {
-          "w": "provincial",
+          "w": "science",
           "cn": "（查词典）"
         },
         {
-          "w": "football",
+          "w": "technology",
           "cn": "（查词典）"
         },
         {
-          "w": "whether",
+          "w": "biologist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "under-appreciated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "co-operation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/24/good-news-for-chinese-football-fans",
+      "link": "https://www.economist.com/podcasts/2026/11/25/why-darwinism-is-misunderstood",
       "audio": ""
     },
     {
-      "id": "rss-economist-10",
-      "title": "Blighty newsletter: Reform UK is shaking…",
+      "id": "rss-economist-9",
+      "title": "Britain needs to cut its mental-health b…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/11/24/blighty-newsletter-reform-uk-is-shaking-up-welsh-politics",
+      "intro": "原文：https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
       "sentences": [
-        "Blighty newsletter: Reform UK is shaking up Welsh politics.",
-        "Hugo Gye, our Britain political correspondent, takes a trip to the Senedd"
+        "Britain needs to cut its mental-health benefits bill.",
+        "Too many people are getting cash intended for the most disabled"
       ],
       "vocab": [
         {
-          "w": "blighty",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
+          "w": "benefits",
+          "cn": "福利"
         },
         {
           "w": "britain",
           "cn": "（查词典）"
         },
         {
-          "w": "political",
+          "w": "mental-health",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intended",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disabled",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/britain/2026/11/24/blighty-newsletter-reform-uk-is-shaking-up-welsh-politics",
+      "link": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
+      "title": "Strait draw: Iran’s hot war cools",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/strait-draw-irans-hot-war-cools",
+      "sentences": [
+        "Strait draw: Iran’s hot war cools.",
+        "Also on the daily podcast: how Bangladesh stopped being a development success and AIs caught muttering obscenities"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bangladesh",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stopped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "development",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "success",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "muttering",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/11/25/strait-draw-irans-hot-war-cools",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Elon Musk shifts the blame for throttlin…",
+      "title": "Nvidia was right to bring back Jensen Hu…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/11/24/elon-musk-shifts-the-blame-for-throttling-starshield-in-ukraine",
+      "intro": "原文：https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
       "sentences": [
-        "Elon Musk shifts the blame for throttling Starshield in Ukraine.",
-        "But it strains belief that anyone else could limit Ukrainian drones"
+        "Nvidia was right to bring back Jensen Huang, writes Sarah Guo.",
+        "He is the key to stopping AI from becoming the preserve of a few, argues the venture capitalist"
       ],
       "vocab": [
         {
-          "w": "throttling",
+          "w": "stopping",
           "cn": "（查词典）"
         },
         {
-          "w": "starshield",
+          "w": "becoming",
           "cn": "（查词典）"
         },
         {
-          "w": "ukraine",
+          "w": "preserve",
           "cn": "（查词典）"
         },
         {
-          "w": "strains",
+          "w": "venture",
           "cn": "（查词典）"
         },
         {
-          "w": "ukrainian",
+          "w": "capitalist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/11/24/elon-musk-shifts-the-blame-for-throttling-starshield-in-ukraine",
+      "link": "https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "AI will inspire a golden age of mathemat…",
+      "title": "How Britain sells America to Americans",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/by-invitation/2026/11/24/ai-will-inspire-a-golden-age-of-mathematics",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/how-britain-sells-america-to-americans",
       "sentences": [
-        "Robot assistance is transforming the oldest of sciences.",
-        "Mathematicians should welcome the upheaval, writes Jon Keating"
+        "How Britain sells America to Americans.",
+        "A handpicked article read aloud from the latest issue of The Economist"
       ],
       "vocab": [
         {
-          "w": "assistance",
+          "w": "britain",
           "cn": "（查词典）"
         },
         {
-          "w": "transforming",
+          "w": "america",
           "cn": "（查词典）"
         },
         {
-          "w": "sciences",
+          "w": "americans",
           "cn": "（查词典）"
         },
         {
-          "w": "mathematicians",
+          "w": "handpicked",
           "cn": "（查词典）"
         },
         {
-          "w": "welcome",
+          "w": "article",
           "cn": "（查词典）"
         },
         {
-          "w": "upheaval",
+          "w": "economist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/by-invitation/2026/11/24/ai-will-inspire-a-golden-age-of-mathematics",
+      "link": "https://www.economist.com/podcasts/2026/11/25/how-britain-sells-america-to-americans",
       "audio": ""
     }
   ]

@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-25",
+  "name": "TED Talks · Daily · 2026-11-26",
   "type": "passage",
-  "generatedAt": "2026-11-25T09:56:30.291Z",
+  "generatedAt": "2026-11-26T09:41:27.182Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Why you should share a recipe with a str…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/AnujGupta",
+      "sentences": [
+        "Can we eat our way to a stronger democracy?",
+        "Civic leader Anuj Gupta believes that food is one of our last common denominators.",
+        "Drawing on a decade spent bringing together strangers for shared meals, he explains how the stories and memories behind our recipes can bridge divides that seem insurmountable.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "stronger",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democracy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "denominators",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "drawing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bringing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/AnujGupta",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Can AI show us how language works? | Jen…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -46,7 +89,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b04888bf5587e011de1fed1/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "The skilled workers that the economy is …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -80,7 +123,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0461613ec60db8fc5cfeba/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Why government is slow — and how to fix …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -123,7 +166,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b045e0af068e148d201778b/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "Sunday Pick: Romance is dead, long live …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -167,7 +210,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Why intuition is the heart of music | Fa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -206,49 +249,6 @@
       ],
       "link": "http://go.ted.com/FabiolaReyna",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Who should profit when AI comes to town?…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/BrianJanous",
-      "sentences": [
-        "AI data centers are popping up across the US — and the people living next to them are increasingly upset.",
-        "Brian Janous, whose company finds land for some of the biggest data centers, hears those objections firsthand.",
-        "He proposes a solution that would change who benefits from the AI boom, putting a bigger share of the wealth directly into the hands of local communities.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "benefits",
-          "cn": "福利"
-        },
-        {
-          "w": "centers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "popping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increasingly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/BrianJanous",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3"
     }
   ]
 }

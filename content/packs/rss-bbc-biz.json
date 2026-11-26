@@ -1,11 +1,307 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-11-25",
+  "name": "BBC News · Business · 2026-11-26",
   "type": "passage",
-  "generatedAt": "2026-11-25T09:56:29.638Z",
+  "generatedAt": "2026-11-26T09:41:26.508Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "New UK-EU treaty has 10-year termination…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "New UK-EU treaty has 10-year termination clause, BBC understands.",
+        "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "termination",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "understands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "treaties",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "published",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "afternoon",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "UK signs £8bn deal to ensure submarines …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK signs £8bn deal to ensure submarines are 'warfighting ready'.",
+        "The deal will allow \"work around the clock to get our submarines back out to sea\" , Wes Streeting says."
+      ],
+      "vocab": [
+        {
+          "w": "submarines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'warfighting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streeting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Poundland collapses putting 11,000 jobs …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Poundland collapses putting 11,000 jobs at risk.",
+        "The discount chain has fallen into administration after its owners failed to find a buyer."
+      ],
+      "vocab": [
+        {
+          "w": "poundland",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "putting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discount",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "What's gone wrong at Poundland?",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "What's gone wrong at Poundland?.",
+        "Poundland has collapse into administration."
+      ],
+      "vocab": [
+        {
+          "w": "poundland",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "US announces new tariffs on host of coun…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US announces new tariffs on host of countries including China.",
+        "The new levies would hit many of America's biggest trading partners, including China and the EU."
+      ],
+      "vocab": [
+        {
+          "w": "announces",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tariffs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "countries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trading",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Guitar wars - the transatlantic battle o…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Guitar wars - the transatlantic battle over the Stratocaster.",
+        "US company Fender is in dispute with a German firm that makes generic versions of its key model."
+      ],
+      "vocab": [
+        {
+          "w": "transatlantic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stratocaster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dispute",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "versions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Musk's plan to send a million SpaceX dat…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Musk's plan to send a million SpaceX data satellites into space approved.",
+        "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
+      ],
+      "vocab": [
+        {
+          "w": "million",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "satellites",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starmind",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "constellation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "energy-efficient",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "US stocks fall further as fears over AI …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US stocks fall further as fears over AI intensify.",
+        "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%."
+      ],
+      "vocab": [
+        {
+          "w": "further",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intensify",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "indexes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trading",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tech-dominated",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Energy bills to rise by 26% from January…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -38,98 +334,16 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "US preparing to unveil plan for new tari…",
+      "id": "rss-bbc-biz-10",
+      "title": "Trump's accounts traded Nvidia shares 44…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US preparing to unveil plan for new tariffs on global trading partners.",
-        "The new levies would hit many of America's biggest trading partners, including China and the EU."
-      ],
-      "vocab": [
-        {
-          "w": "preparing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tariffs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trading",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "partners",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "What will the energy cap changes mean fo…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "What will the energy cap changes mean for my bills?.",
-        "Regulator Ofgem is raising the cap affecting the energy bills of millions of households."
-      ],
-      "vocab": [
-        {
-          "w": "changes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "raising",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "affecting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "households",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cdd29v8mp9jo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Trump's rescue of Nvidia's Huang brings …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump's rescue of Nvidia's Huang brings political risks.",
-        "The US president's intercession to reinstate CEO Jensen Huang has inextricably linked their fates."
+        "Trump's accounts traded Nvidia shares 44 times this year, records show.",
+        "A review of the US president's financial disclosures shows Donald Trump's investment portfolios have regularly traded shares in the tech giant."
       ],
       "vocab": [
         {
@@ -137,11 +351,11 @@
           "cn": "（查词典）"
         },
         {
-          "w": "nvidia's",
+          "w": "accounts",
           "cn": "（查词典）"
         },
         {
-          "w": "political",
+          "w": "records",
           "cn": "（查词典）"
         },
         {
@@ -149,19 +363,48 @@
           "cn": "（查词典）"
         },
         {
-          "w": "intercession",
+          "w": "financial",
           "cn": "（查词典）"
         },
         {
-          "w": "reinstate",
+          "w": "disclosures",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-11",
+      "title": "Energy bills will soar - here's how you …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Energy bills will soar - here's how you can ease the pain.",
+        "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+      ],
+      "vocab": [
+        {
+          "w": "expenditure",
+          "cn": "支出"
+        },
+        {
+          "w": "household",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increase",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "'I only use the washing machine on a Sun…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -195,261 +438,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c820qnznkrn4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Why tiny cars are taking off across Euro…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why tiny cars are taking off across Europe.",
-        "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic."
-      ],
-      "vocab": [
-        {
-          "w": "elderly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "embraced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "younger",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "demographic",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Faisal Islam: Fears over the AI boom hav…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Faisal Islam: Fears over the AI boom haven't gone away.",
-        "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it"
-      ],
-      "vocab": [
-        {
-          "w": "haven't",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "legitimate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "US attorney general dodges questions abo…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US attorney general dodges questions about Nvidia investigation.",
-        "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
-      ],
-      "vocab": [
-        {
-          "w": "attorney",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "general",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Huawei found guilty of stealing US trade…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huawei found guilty of stealing US trade secrets but acquitted of racketeering.",
-        "The verdict follows a months-long trial in New York."
-      ],
-      "vocab": [
-        {
-          "w": "stealing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secrets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "acquitted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "racketeering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "verdict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "follows",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Will I get the £100 energy payment and w…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Will I get the £100 energy payment and when will I receive it?.",
-        "Here is what you need to know about the payment that millions will receive from January."
-      ],
-      "vocab": [
-        {
-          "w": "payment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "receive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Trump faces backlash after saying he 'co…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang.",
-        "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value."
-      ],
-      "vocab": [
-        {
-          "w": "backlash",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'convinced'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reinstate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pressure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reappoint",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "World Cup drove profits surge, says Mars…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7523pyk75lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "World Cup drove profits surge, says Marston's.",
-        "The company says an \"excellent World Cup\" helped drive strong trading as annual profits rose by 18%."
-      ],
-      "vocab": [
-        {
-          "w": "profits",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "marston's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "excellent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trading",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm7523pyk75lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
