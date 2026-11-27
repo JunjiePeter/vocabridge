@@ -1,160 +1,24 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-11-26",
+  "name": "BBC News · Business · 2026-11-27",
   "type": "passage",
-  "generatedAt": "2026-11-26T09:41:26.508Z",
+  "generatedAt": "2026-11-27T09:46:25.168Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "New UK-EU treaty has 10-year termination…",
+      "title": "Faisal Islam: Why Trump's new tariffs ar…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New UK-EU treaty has 10-year termination clause, BBC understands.",
-        "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal."
+        "Faisal Islam: Why Trump's new tariffs are less of a threat.",
+        "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure."
       ],
       "vocab": [
         {
-          "w": "legislation",
-          "cn": "法规"
-        },
-        {
-          "w": "termination",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "understands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "treaties",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "published",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "afternoon",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-2",
-      "title": "UK signs £8bn deal to ensure submarines …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK signs £8bn deal to ensure submarines are 'warfighting ready'.",
-        "The deal will allow \"work around the clock to get our submarines back out to sea\" , Wes Streeting says."
-      ],
-      "vocab": [
-        {
-          "w": "submarines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'warfighting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "streeting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "Poundland collapses putting 11,000 jobs …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Poundland collapses putting 11,000 jobs at risk.",
-        "The discount chain has fallen into administration after its owners failed to find a buyer."
-      ],
-      "vocab": [
-        {
-          "w": "poundland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collapses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "putting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discount",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "What's gone wrong at Poundland?",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "What's gone wrong at Poundland?.",
-        "Poundland has collapse into administration."
-      ],
-      "vocab": [
-        {
-          "w": "poundland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collapse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4g10p2r0g9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "US announces new tariffs on host of coun…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US announces new tariffs on host of countries including China.",
-        "The new levies would hit many of America's biggest trading partners, including China and the EU."
-      ],
-      "vocab": [
-        {
-          "w": "announces",
+          "w": "trump's",
           "cn": "（查词典）"
         },
         {
@@ -166,40 +30,311 @@
           "cn": "（查词典）"
         },
         {
-          "w": "america's",
+          "w": "rerouted",
           "cn": "（查词典）"
         },
         {
-          "w": "biggest",
+          "w": "response",
           "cn": "（查词典）"
         },
         {
-          "w": "trading",
+          "w": "looking",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Guitar wars - the transatlantic battle o…",
+      "id": "rss-bbc-biz-2",
+      "title": "From £250 job to £9,000 bill: Inside the…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Guitar wars - the transatlantic battle over the Stratocaster.",
-        "US company Fender is in dispute with a German firm that makes generic versions of its key model."
+        "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale.",
+        "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals."
       ],
       "vocab": [
         {
-          "w": "transatlantic",
+          "w": "networks",
           "cn": "（查词典）"
         },
         {
-          "w": "stratocaster",
+          "w": "scamming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "plumbers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "electricians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reveals",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "UK to pay 'participation' fee to deliver…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK to pay 'participation' fee to deliver EU deals.",
+        "Details of the contribution towards EU running costs have been revealed in new legal documents."
+      ],
+      "vocab": [
+        {
+          "w": "'participation'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deliver",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contribution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "running",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Asia made a big AI bet on Nvidia. What h…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Asia made a big AI bet on Nvidia.",
+        "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
+      ],
+      "vocab": [
+        {
+          "w": "rollercoaster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "My self-care ritual is a meal at a fancy…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "My self-care ritual is a meal at a fancy restaurant - on my own.",
+        "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
+      ],
+      "vocab": [
+        {
+          "w": "self-care",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restaurant",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "solo-dining",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "embraced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reshaping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Why is there a shortage of 'wizard' elev…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why is there a shortage of 'wizard' elevator mechanics?.",
+        "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
+      ],
+      "vocab": [
+        {
+          "w": "shortage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'wizard'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "elevator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mechanics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "there's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Simon Jack: Is Poundland's US owner to b…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Simon Jack: Is Poundland's US owner to blame for its collapse?.",
+        "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year."
+      ],
+      "vocab": [
+        {
+          "w": "poundland's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "management",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "brothers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapsed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Millions of people to see average monthl…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Millions of people to see average monthly mortgage payments rise by £100.",
+        "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated."
+      ],
+      "vocab": [
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "average",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "monthly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mortgage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "payments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "repayments",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "New boss appointed to lead Travelodge",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "New boss appointed to lead Travelodge.",
+        "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation."
+      ],
+      "vocab": [
+        {
+          "w": "appointed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "travelodge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thame-based",
           "cn": "（查词典）"
         },
         {
@@ -207,237 +342,122 @@
           "cn": "（查词典）"
         },
         {
-          "w": "dispute",
+          "w": "december",
           "cn": "（查词典）"
         },
         {
-          "w": "generic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "versions",
+          "w": "following",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Musk's plan to send a million SpaceX dat…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Musk's plan to send a million SpaceX data satellites into space approved.",
-        "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
-      ],
-      "vocab": [
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satellites",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starmind",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "constellation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "energy-efficient",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "US stocks fall further as fears over AI …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US stocks fall further as fears over AI intensify.",
-        "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%."
-      ],
-      "vocab": [
-        {
-          "w": "further",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intensify",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "indexes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trading",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tech-dominated",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Energy bills to rise by 26% from January…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Energy bills to rise by 26% from January after gas prices surge.",
-        "A household using a typical amount of energy would see its annual bill rise from £1,723 to £2,166 if this level was sustained for a year."
-      ],
-      "vocab": [
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "household",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "typical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sustained",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-10",
-      "title": "Trump's accounts traded Nvidia shares 44…",
+      "title": "When will Poundland shops close? Five ke…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump's accounts traded Nvidia shares 44 times this year, records show.",
-        "A review of the US president's financial disclosures shows Donald Trump's investment portfolios have regularly traded shares in the tech giant."
+        "When will Poundland shops close?",
+        "Why is Poundland closing down, and what will happen to staff and suppliers?"
       ],
       "vocab": [
         {
-          "w": "trump's",
+          "w": "poundland",
           "cn": "（查词典）"
         },
         {
-          "w": "accounts",
+          "w": "closing",
           "cn": "（查词典）"
         },
         {
-          "w": "records",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disclosures",
+          "w": "suppliers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-11",
-      "title": "Energy bills will soar - here's how you …",
+      "title": "Norse Atlantic suspends all flights as i…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Energy bills will soar - here's how you can ease the pain.",
-        "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+        "Norse Atlantic suspends all flights as it faces potential collapse.",
+        "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline."
       ],
       "vocab": [
         {
-          "w": "expenditure",
-          "cn": "支出"
+          "w": "potential",
+          "cn": "潜在的；潜力"
         },
         {
-          "w": "household",
+          "w": "atlantic",
           "cn": "（查词典）"
         },
         {
-          "w": "increase",
+          "w": "suspends",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "flights",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "carrier",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "'I only use the washing machine on a Sun…",
+      "title": "Drivers over 70 face eye tests every thr…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c820qnznkrn4o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'I only use the washing machine on a Sunday' - how we're keeping our energy bills down.",
-        "The BBC speaks to three people about steps they take to keep their energy bills under control."
+        "Drivers over 70 face eye tests every three years under new plans.",
+        "The changes could see drivers over 70 stripped of licences if they do not meet standards."
       ],
       "vocab": [
         {
-          "w": "washing",
+          "w": "drivers",
           "cn": "（查词典）"
         },
         {
-          "w": "machine",
+          "w": "changes",
           "cn": "（查词典）"
         },
         {
-          "w": "sunday'",
+          "w": "stripped",
           "cn": "（查词典）"
         },
         {
-          "w": "keeping",
+          "w": "licences",
           "cn": "（查词典）"
         },
         {
-          "w": "control",
+          "w": "standards",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c820qnznkrn4o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

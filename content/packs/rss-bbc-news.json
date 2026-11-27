@@ -1,192 +1,311 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-26",
+  "name": "BBC News · Top Stories · 2026-11-27",
   "type": "passage",
-  "generatedAt": "2026-11-26T09:41:26.181Z",
+  "generatedAt": "2026-11-27T09:46:25.042Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "German boat dealer suspected of supplyin…",
+      "title": "Zelensky criticises 'strange' Trump-Puti…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds.",
-        "Nearly a third of crossings in early 2026 allegedly involved boats or engines from the German man's firm."
+        "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview.",
+        "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
       ],
       "vocab": [
         {
-          "w": "suspected",
+          "w": "zelensky",
           "cn": "（查词典）"
         },
         {
-          "w": "supplying",
+          "w": "criticises",
           "cn": "（查词典）"
         },
         {
-          "w": "channel",
+          "w": "'strange'",
           "cn": "（查词典）"
         },
         {
-          "w": "smuggling",
+          "w": "trump-putin",
           "cn": "（查词典）"
         },
         {
-          "w": "crossings",
+          "w": "friendship",
           "cn": "（查词典）"
         },
         {
-          "w": "allegedly",
+          "w": "interview",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Watch: BBC confronts German man suspecte…",
+      "title": "Watch: Zelensky on Trump and Putin",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats.",
-        "Nearly a third of crossings in early 2026 allegedly involved boats or engines from Marvin Reuter's firm."
+        "Watch: Zelensky on Trump and Putin.",
+        "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend."
       ],
       "vocab": [
         {
-          "w": "confronts",
+          "w": "zelensky",
           "cn": "（查词典）"
         },
         {
-          "w": "suspected",
+          "w": "ukrainian",
           "cn": "（查词典）"
         },
         {
-          "w": "supplying",
+          "w": "president",
           "cn": "（查词典）"
         },
         {
-          "w": "migrant",
+          "w": "russia's",
           "cn": "（查词典）"
         },
         {
-          "w": "crossings",
+          "w": "vladimir",
           "cn": "（查词典）"
         },
         {
-          "w": "allegedly",
+          "w": "treated",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "New UK-EU treaty has 10-year termination…",
+      "title": "'I wouldn't be here today without you': …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck792lq4xrero?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New UK-EU treaty has 10-year termination clause, BBC understands.",
-        "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal."
+        "'I wouldn't be here today without you': Student's praise for man who stopped train attacker.",
+        "Astrid credits Stephen Crean with saving her life during the Huntingdon train attack last year."
       ],
       "vocab": [
         {
-          "w": "legislation",
-          "cn": "法规"
-        },
-        {
-          "w": "termination",
+          "w": "wouldn't",
           "cn": "（查词典）"
         },
         {
-          "w": "understands",
+          "w": "student's",
           "cn": "（查词典）"
         },
         {
-          "w": "treaties",
+          "w": "stopped",
           "cn": "（查词典）"
         },
         {
-          "w": "published",
+          "w": "attacker",
           "cn": "（查词典）"
         },
         {
-          "w": "afternoon",
+          "w": "credits",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stephen",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck792lq4xrero?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Expect fewer frosts and more hot days as…",
+      "title": "Watch: Student describes moment passenge…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/weather/articles/cr3eg1py3gv5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqzr566llz4no?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Expect fewer frosts and more hot days as UK seasons shift, says Met Office.",
-        "Changing seasons are affecting wildlife and leading some farmers to grow different crops."
+        "Watch: Student describes moment passenger 'threw himself' at train attacker and saved her life.",
+        "The BBC's Lucy Manning spoke to Astrid and Stephen after the verdicts, as they met for the first time since the attack."
       ],
       "vocab": [
         {
-          "w": "seasons",
+          "w": "student",
           "cn": "（查词典）"
         },
         {
-          "w": "changing",
+          "w": "describes",
           "cn": "（查词典）"
         },
         {
-          "w": "affecting",
+          "w": "passenger",
           "cn": "（查词典）"
         },
         {
-          "w": "wildlife",
+          "w": "himself'",
           "cn": "（查词典）"
         },
         {
-          "w": "leading",
+          "w": "attacker",
           "cn": "（查词典）"
         },
         {
-          "w": "farmers",
+          "w": "manning",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/weather/articles/cr3eg1py3gv5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cqzr566llz4no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "BBC launches partnership with Met Office…",
+      "title": "Met Police ruined my life, says Kenyan m…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckjrel5vdj9zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "BBC launches partnership with Met Office for weather coverage.",
-        "The corporation says the deal will deliver more regional, digital and 10-day forecasts to audiences."
+        "Met Police ruined my life, says Kenyan man wrongly convicted over attack on UK couple.",
+        "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu."
       ],
       "vocab": [
         {
-          "w": "launches",
+          "w": "wrongly",
           "cn": "（查词典）"
         },
         {
-          "w": "partnership",
+          "w": "convicted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evidence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convict",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "UK to pay 'participation' fee to deliver…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK to pay 'participation' fee to deliver EU deals.",
+        "Details of the contribution towards EU running costs have been revealed in new legal documents."
+      ],
+      "vocab": [
+        {
+          "w": "'participation'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deliver",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contribution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "running",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "NHS boss warns of 'horrible spike' in fl…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "NHS boss warns of 'horrible spike' in flu as hospital admissions surge.",
+        "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible."
+      ],
+      "vocab": [
+        {
+          "w": "'horrible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hospital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "admissions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officials",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vaccinated",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Roofs torn off and streets under water a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Roofs torn off and streets under water as severe weather hits US on Thanksgiving.",
+        "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins."
+      ],
+      "vocab": [
+        {
+          "w": "streets",
           "cn": "（查词典）"
         },
         {
@@ -194,278 +313,187 @@
           "cn": "（查词典）"
         },
         {
-          "w": "coverage",
+          "w": "thanksgiving",
           "cn": "（查词典）"
         },
         {
-          "w": "corporation",
+          "w": "hundreds",
           "cn": "（查词典）"
         },
         {
-          "w": "deliver",
+          "w": "thousands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "affected",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckjrel5vdj9zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-6",
-      "title": "Duran Duran guitarist Andy Taylor dies a…",
+      "id": "rss-bbc-news-9",
+      "title": "Leaders clash in final Spain election de…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmp3vk6vr44po?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Duran Duran guitarist Andy Taylor dies aged 65.",
-        "The musician, who co-wrote some of the band's biggest hits, had been treated for prostate cancer."
+        "Leaders clash in final Spain election debate as housing dominates run-in.",
+        "The struggle many face in buying a home has been the biggest issue of a bitter campaign."
       ],
       "vocab": [
         {
-          "w": "guitarist",
+          "w": "leaders",
           "cn": "（查词典）"
         },
         {
-          "w": "musician",
+          "w": "election",
           "cn": "（查词典）"
         },
         {
-          "w": "co-wrote",
+          "w": "housing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dominates",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
           "cn": "（查词典）"
         },
         {
           "w": "biggest",
           "cn": "（查词典）"
-        },
-        {
-          "w": "treated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prostate",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vk6vr44po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Desperate appeals from women on death ro…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Desperate appeals from women on death row in Iran after protests.",
-        "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says."
-      ],
-      "vocab": [
-        {
-          "w": "desperate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appeals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protests",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protesters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dissidents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentenced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "UK signs £8bn deal to ensure submarines …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK signs £8bn deal to ensure submarines are 'warfighting ready'.",
-        "The deal will allow \"work around the clock to get our submarines back out to sea\" , Wes Streeting says."
-      ],
-      "vocab": [
-        {
-          "w": "submarines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'warfighting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "streeting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Government preparing to publish more Man…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj5yl7vj2xo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Government preparing to publish more Mandelson papers.",
-        "The peer was sacked as UK ambassador to the US due to his links with the late convicted sex offender Jeffrey Epstein."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "preparing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "publish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mandelson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ambassador",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "convicted",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3qj5yl7vj2xo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Myanmar refuses to comply with 'inapprop…",
+      "title": "'It's impossible': Spain's young people …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Myanmar refuses to comply with 'inappropriate' parts of genocide ruling.",
-        "A landmark ruling by the International Court of Justice (ICJ) convicted Myanmar of genocide against its Rohingya minority."
+        "'It's impossible': Spain's young people on housing ahead of Sunday's election.",
+        "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia."
       ],
       "vocab": [
         {
-          "w": "myanmar",
+          "w": "impossible'",
           "cn": "（查词典）"
         },
         {
-          "w": "refuses",
+          "w": "spain's",
           "cn": "（查词典）"
         },
         {
-          "w": "'inappropriate'",
+          "w": "housing",
           "cn": "（查词典）"
         },
         {
-          "w": "genocide",
+          "w": "sunday's",
           "cn": "（查词典）"
         },
         {
-          "w": "landmark",
+          "w": "election",
           "cn": "（查词典）"
         },
         {
-          "w": "international",
+          "w": "correspondent",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Angelina Jolie and Brad Pitt settle lega…",
+      "title": "Man City owners should be forced to sell…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg2989wv74o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/cwp809d7yp4go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Angelina Jolie and Brad Pitt settle legal battle over French winery.",
-        "The Hollywood A-listers' legal battle focused on the vineyard they bought in 2008 and where they wed six years later."
+        "Man City owners should be forced to sell, say clubs.",
+        "Manchester City's owners must be forced to sell the club as punishment for breaking financial rules, senior figures at some Premier League clubs tell BBC Sport."
       ],
       "vocab": [
         {
-          "w": "angelina",
+          "w": "manchester",
           "cn": "（查词典）"
         },
         {
-          "w": "hollywood",
+          "w": "punishment",
           "cn": "（查词典）"
         },
         {
-          "w": "a-listers'",
+          "w": "breaking",
           "cn": "（查词典）"
         },
         {
-          "w": "focused",
+          "w": "financial",
           "cn": "（查词典）"
         },
         {
-          "w": "vineyard",
+          "w": "figures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "premier",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2989wv74o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwp809d7yp4go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Has global jihadism failed, or is it sim…",
+      "title": "The young hikers finding friendship and …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c32l50v7x2v1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Jihadist groups appear to be focusing on local issues rather than global terror.",
-        "Does it signify a real change?"
+        "The young hikers finding friendship and fresh air offline.",
+        "From hiking in the Peak District hills to the city parks of Leicester - we talk to several young people who've embraced walking groups and feel better for it."
       ],
       "vocab": [
         {
-          "w": "jihadist",
+          "w": "finding",
           "cn": "（查词典）"
         },
         {
-          "w": "focusing",
+          "w": "friendship",
           "cn": "（查词典）"
         },
         {
-          "w": "signify",
+          "w": "offline",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "district",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leicester",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "several",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c32l50v7x2v1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

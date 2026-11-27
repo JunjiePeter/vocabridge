@@ -1,11 +1,73 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-26",
+  "name": "BBC News · Technology · 2026-11-27",
   "type": "passage",
-  "generatedAt": "2026-11-26T09:41:26.359Z",
+  "generatedAt": "2026-11-27T09:46:25.145Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Why is there a shortage of 'wizard' elev…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why is there a shortage of 'wizard' elevator mechanics?.",
+        "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
+      ],
+      "vocab": [
+        {
+          "w": "shortage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'wizard'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "elevator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mechanics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "there's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Asia made a big AI bet on Nvidia. What h…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Asia made a big AI bet on Nvidia.",
+        "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
+      ],
+      "vocab": [
+        {
+          "w": "rollercoaster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
       "title": "Musk's plan to send a million SpaceX dat…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +108,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-4",
       "title": "Huawei found guilty of stealing US trade…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +149,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-5",
       "title": "EA adds AI-generated John Motson to FC 2…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +178,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Zoe Kleinman: Nobody is irreplaceable - …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -157,7 +219,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "US attorney general dodges questions abo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -198,7 +260,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Why tiny cars are taking off across Euro…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -231,7 +293,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "Faisal Islam: Fears over the AI boom hav…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -260,7 +322,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "Helpful but awkward: My week with Meta's…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -297,7 +359,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "US to blacklist Asian AI firm Megaspeed …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -338,7 +400,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "Nvidia value climbs by almost $1tn and t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -364,84 +426,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "How important are Nvidia and Jensen Huan…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "How important are Nvidia and Jensen Huang to the US economy?.",
-        "The Nvidia chief executive has been at the centre of the artificial intelligence boom."
-      ],
-      "vocab": [
-        {
-          "w": "important",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "artificial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intelligence",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "The rise and fall and rise again of Jens…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The rise and fall and rise again of Jensen Huang.",
-        "Days after resigning while mired in scandal of extra-marital affairs, Nvidia's Jensen Huang is making a remarkable return."
-      ],
-      "vocab": [
-        {
-          "w": "resigning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extra-marital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "affairs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "remarkable",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

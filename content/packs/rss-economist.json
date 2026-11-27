@@ -1,395 +1,358 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-26",
+  "name": "The Economist · Latest · 2026-11-27",
   "type": "passage",
-  "generatedAt": "2026-11-26T09:41:26.626Z",
+  "generatedAt": "2026-11-27T09:46:25.275Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Can America’s government afford “afforda…",
+      "title": "Jensen Huang’s China problem",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/26/jensen-huangs-china-problem",
       "sentences": [
-        "Can America’s government afford “affordability”?.",
-        "Making things cheap is expensive"
+        "Our podcast on markets, the economy and business.",
+        "This week, smuggling, poaching and remote access"
       ],
       "vocab": [
         {
-          "w": "america",
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "markets",
           "cn": "（查词典）"
         },
         {
-          "w": "affordability",
+          "w": "economy",
           "cn": "（查词典）"
         },
         {
-          "w": "expensive",
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "smuggling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "poaching",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+      "link": "https://www.economist.com/podcasts/2026/11/26/jensen-huangs-china-problem",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "Jensen Huang’s bail-out will not be the …",
+      "title": "Annette Green transformed Americans’ att…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+      "intro": "原文：https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume",
       "sentences": [
-        "Jensen Huang’s bail-out will not be the AI boom’s last.",
-        "His return has done little to quell Wall Street’s terror"
+        "Annette Green transformed Americans’ attitude to perfume.",
+        "The tireless campaigner for a sweet-smelling world died on October 8th, aged 102"
       ],
       "vocab": [
         {
-          "w": "bail-out",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "Tourists are starting to return to Syria",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/25/tourists-are-starting-to-return-to-syria",
-      "sentences": [
-        "Tourists are starting to return to Syria.",
-        "The government risks putting them off"
-      ],
-      "vocab": [
-        {
-          "w": "tourists",
+          "w": "annette",
           "cn": "（查词典）"
         },
         {
-          "w": "starting",
+          "w": "transformed",
           "cn": "（查词典）"
         },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "putting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/11/25/tourists-are-starting-to-return-to-syria",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Nuclear-arms control is on hold until Ch…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
-      "sentences": [
-        "Nuclear-arms control is on hold until China catches up.",
-        "Donald Trump’s hopes of progress in Shenzhen were always delusional"
-      ],
-      "vocab": [
-        {
-          "w": "nuclear-arms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "control",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catches",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "progress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shenzhen",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "delusional",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Do Americans have a right to own assault…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
-      "sentences": [
-        "Do Americans have a right to own assault rifles?.",
-        "The Supreme Court is poised to rule on state bans"
-      ],
-      "vocab": [
         {
           "w": "americans",
           "cn": "（查词典）"
         },
         {
-          "w": "assault",
+          "w": "attitude",
           "cn": "（查词典）"
         },
         {
-          "w": "supreme",
+          "w": "perfume",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tireless",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
+      "link": "https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The best books of 2026, as chosen by The…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/11/26/the-best-books-of-2026-as-chosen-by-the-economist",
+      "sentences": [
+        "The best books of 2026, as chosen by The Economist.",
+        "They offered new perspectives on the world—and escapes from it"
+      ],
+      "vocab": [
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "perspectives",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "escapes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/11/26/the-best-books-of-2026-as-chosen-by-the-economist",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "The strange satisfaction of eating on a …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
+      "sentences": [
+        "The strange satisfaction of eating on a plane.",
+        "Crackers and vacuum-packed cheese, sir?"
+      ],
+      "vocab": [
+        {
+          "w": "strange",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "satisfaction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crackers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vacuum-packed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Chinese cities want to become “token fac…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
+      "sentences": [
+        "Chinese cities want to become “token factories” for the world.",
+        "It is not going well"
+      ],
+      "vocab": [
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "factories",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
       "audio": ""
     },
     {
       "id": "rss-economist-6",
-      "title": "For most mothers, mental health improves…",
+      "title": "How will Anthropic’s cashed-up employees…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/25/for-most-mothers-mental-health-improves-after-birth",
+      "intro": "原文：https://www.economist.com/business/2026/11/26/how-will-anthropics-cashed-up-employees-spend-their-riches",
       "sentences": [
-        "For most mothers, mental health improves after birth.",
-        "Many are told to expect the worst"
+        "How will Anthropic’s cashed-up employees spend their riches?.",
+        "Charities are headed for a windfall"
       ],
       "vocab": [
         {
-          "w": "mothers",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "improves",
+          "w": "cashed-up",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employees",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charities",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "windfall",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/25/for-most-mothers-mental-health-improves-after-birth",
+      "link": "https://www.economist.com/business/2026/11/26/how-will-anthropics-cashed-up-employees-spend-their-riches",
       "audio": ""
     },
     {
       "id": "rss-economist-7",
-      "title": "Why mathematicians must rely on machines…",
+      "title": "The maker of M&Ms is earning big money k…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/25/why-mathematicians-must-rely-on-machines-to-check-new-results",
+      "intro": "原文：https://www.economist.com/business/2026/11/26/the-maker-of-mandms-is-earning-big-money-keeping-pets-healthy",
       "sentences": [
-        "Why mathematicians must rely on machines to check new results.",
-        "Many AI-powered proofs are too big for humans to digest"
+        "The maker of M&Ms is earning big money keeping pets healthy.",
+        "Mars, the world’s biggest vet operator, is reinventing health care for animals"
       ],
       "vocab": [
         {
-          "w": "mathematicians",
+          "w": "earning",
           "cn": "（查词典）"
         },
         {
-          "w": "machines",
+          "w": "keeping",
           "cn": "（查词典）"
         },
         {
-          "w": "results",
+          "w": "healthy",
           "cn": "（查词典）"
         },
         {
-          "w": "ai-powered",
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "operator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reinventing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/25/why-mathematicians-must-rely-on-machines-to-check-new-results",
+      "link": "https://www.economist.com/business/2026/11/26/the-maker-of-mandms-is-earning-big-money-keeping-pets-healthy",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "Why Darwinism is misunderstood",
+      "title": "China releases the first-ever AI-generat…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/why-darwinism-is-misunderstood",
+      "intro": "原文：https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
       "sentences": [
-        "Our podcast on science and technology.",
-        "This week, biologist and author Rowan Hooper on the under-appreciated role of co-operation in evolution"
+        "China releases the first-ever AI-generated movie.",
+        "It has bombed at the box office"
       ],
       "vocab": [
         {
-          "w": "podcast",
+          "w": "releases",
           "cn": "（查词典）"
         },
         {
-          "w": "science",
+          "w": "first-ever",
           "cn": "（查词典）"
         },
         {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biologist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "under-appreciated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-operation",
+          "w": "ai-generated",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/25/why-darwinism-is-misunderstood",
+      "link": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "Britain needs to cut its mental-health b…",
+      "title": "Hong Kongers commemorate the Tai Po fire",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
+      "intro": "原文：https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
       "sentences": [
-        "Britain needs to cut its mental-health benefits bill.",
-        "Too many people are getting cash intended for the most disabled"
+        "Hong Kongers commemorate the Tai Po fire.",
+        "They can mourn the dead, but only on the government’s terms"
       ],
       "vocab": [
         {
-          "w": "benefits",
-          "cn": "福利"
-        },
-        {
-          "w": "britain",
+          "w": "kongers",
           "cn": "（查词典）"
         },
         {
-          "w": "mental-health",
+          "w": "commemorate",
           "cn": "（查词典）"
         },
         {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intended",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disabled",
+          "w": "government",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
+      "link": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "Strait draw: Iran’s hot war cools",
+      "title": "Laos is no longer a least-developed coun…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/strait-draw-irans-hot-war-cools",
+      "intro": "原文：https://www.economist.com/asia/2026/11/26/laos-is-no-longer-a-least-developed-country",
       "sentences": [
-        "Strait draw: Iran’s hot war cools.",
-        "Also on the daily podcast: how Bangladesh stopped being a development success and AIs caught muttering obscenities"
+        "Laos is no longer a least-developed country.",
+        "Though Bangladesh and Nepal hang on to the status"
       ],
       "vocab": [
         {
-          "w": "podcast",
+          "w": "least-developed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
           "cn": "（查词典）"
         },
         {
           "w": "bangladesh",
           "cn": "（查词典）"
-        },
-        {
-          "w": "stopped",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "development",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "success",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "muttering",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/25/strait-draw-irans-hot-war-cools",
+      "link": "https://www.economist.com/asia/2026/11/26/laos-is-no-longer-a-least-developed-country",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Nvidia was right to bring back Jensen Hu…",
+      "title": "Is a court about to rule against Britain…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
+      "intro": "原文：https://www.economist.com/the-americas/2026/11/26/is-a-court-about-to-rule-against-britain-on-the-falklands",
       "sentences": [
-        "Nvidia was right to bring back Jensen Huang, writes Sarah Guo.",
-        "He is the key to stopping AI from becoming the preserve of a few, argues the venture capitalist"
-      ],
-      "vocab": [
-        {
-          "w": "stopping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "preserve",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "venture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "capitalist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "How Britain sells America to Americans",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/25/how-britain-sells-america-to-americans",
-      "sentences": [
-        "How Britain sells America to Americans.",
-        "A handpicked article read aloud from the latest issue of The Economist"
+        "Is a court about to rule against Britain on the Falklands?.",
+        "The islands’ economic future is at risk"
       ],
       "vocab": [
         {
@@ -397,27 +360,56 @@
           "cn": "（查词典）"
         },
         {
-          "w": "america",
+          "w": "falklands",
           "cn": "（查词典）"
         },
         {
-          "w": "americans",
+          "w": "islands",
           "cn": "（查词典）"
         },
         {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
+          "w": "economic",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/25/how-britain-sells-america-to-americans",
+      "link": "https://www.economist.com/the-americas/2026/11/26/is-a-court-about-to-rule-against-britain-on-the-falklands",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "After a kingpin’s arrest, Sinaloa’s drug…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/11/26/after-a-kingpins-arrest-sinaloas-drug-war-could-get-worse",
+      "sentences": [
+        "After a kingpin’s arrest, Sinaloa’s drug war could get worse.",
+        "Drone-delivered bombs and landmines add to the slaughter"
+      ],
+      "vocab": [
+        {
+          "w": "kingpin",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sinaloa",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "drone-delivered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "landmines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "slaughter",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/11/26/after-a-kingpins-arrest-sinaloas-drug-war-could-get-worse",
       "audio": ""
     }
   ]

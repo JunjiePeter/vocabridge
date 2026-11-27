@@ -1,11 +1,215 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-26",
+  "name": "TED Talks · Daily · 2026-11-27",
   "type": "passage",
-  "generatedAt": "2026-11-26T09:41:27.182Z",
+  "generatedAt": "2026-11-27T09:46:25.678Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Want to be happy? Be grateful | David St…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "The one thing all humans have in common is that each of us wants to be happy, says Brother David Steindl-Rast, a monk and interfaith scholar.",
+        "And happiness, he suggests, is born from gratitude.",
+        "An inspiring lesson in slowing down, looking where you're going, and above all, being grateful.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "brother",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "steindl-rast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interfaith",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scholar",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happiness",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suggests",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "Why thinking about death helps you live …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "As a death doula, or someone who supports dying people and their loved ones, Alua Arthur spends a lot of time thinking about the end of life.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "someone",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thinking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
+      "title": "How gratitude rewires your brain | Chris…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice?",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "psychologist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "studies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "well-being",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happens",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "research",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "practice",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d60657045eccfdcd6ecb/media.mp3"
+    },
+    {
+      "id": "rss-ted-4",
+      "title": "How acts of kindness sparked a global mo…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "\"We underestimate the power of our own generous actions,\" says Asha Curran, CEO of the global generosity movement GivingTuesday.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "underestimate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "actions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generosity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "movement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "givingtuesday",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d776ee05a70a1cd339f8/media.mp3"
+    },
+    {
+      "id": "rss-ted-5",
+      "title": "The profound power of gratitude and \"liv…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "Why do we often wait so long to recognize each other's gifts?",
+        "Why are the truest compliments for the people we love often said only after they're no longer around to hear and savor them?",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "recognize",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "other's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "compliments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "they're",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b06093572d1cc0de1586165/media.mp3"
+    },
+    {
+      "id": "rss-ted-6",
       "title": "Why you should share a recipe with a str…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -46,209 +250,6 @@
       ],
       "link": "http://go.ted.com/AnujGupta",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3"
-    },
-    {
-      "id": "rss-ted-2",
-      "title": "Can AI show us how language works? | Jen…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/JenniferHu",
-      "sentences": [
-        "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "language",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "central",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprisingly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/JenniferHu",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b04888bf5587e011de1fed1/media.mp3"
-    },
-    {
-      "id": "rss-ted-3",
-      "title": "The skilled workers that the economy is …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/TonyaHicks",
-      "sentences": [
-        "Union electrician Tonya Hicks is one of very few women in her trade, and for years she had to fight people’s assumptions just to do her job.",
-        "Then one day at a steel mill, her crew put their own work on the line for her.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "electrician",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "assumptions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/TonyaHicks",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0461613ec60db8fc5cfeba/media.mp3"
-    },
-    {
-      "id": "rss-ted-4",
-      "title": "Why government is slow — and how to fix …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/LiHongyi",
-      "sentences": [
-        "Government is slow at solving problems — and technologist Li Hongyi wants to fix that.",
-        "In a quick talk, he introduces his experimental team in the Singaporean government, which visits schools, hospitals, fire stations and communities with one goal: to find problems and prototype solutions.",
-        "Check out some real-world examples that prove government can be faster, cheaper and more effective.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "solving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technologist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "introduces",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experimental",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/LiHongyi",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b045e0af068e148d201778b/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "Sunday Pick: Romance is dead, long live …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "The proliferation of dating apps have people thinking romance is dead.",
-        "But is that what romance really is?",
-        "She interviews Professor Carrie Jenkins to understand the biological and social foundations of romantic love, the core cultural narratives we construct about romance, and whether romance itself is exclusive to relationships.",
-        "Find more episodes of Corner Piece here: https://link.mgln.ai/u4mZ9C Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "proliferation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thinking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "romance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interviews",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "professor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jenkins",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Why intuition is the heart of music | Fa…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/FabiolaReyna",
-      "sentences": [
-        "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "guitarist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fabiola",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "foremost",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "connecting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ourselves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ancestors",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/FabiolaReyna",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3"
     }
   ]
 }
