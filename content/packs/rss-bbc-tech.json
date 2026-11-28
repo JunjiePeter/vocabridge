@@ -1,11 +1,89 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-27",
+  "name": "BBC News · Technology · 2026-11-28",
   "type": "passage",
-  "generatedAt": "2026-11-27T09:46:25.145Z",
+  "generatedAt": "2026-11-28T08:58:42.771Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Pensions and benefits services still dow…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Pensions and benefits services still down after 'cyber incident'.",
+        "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
+      ],
+      "vocab": [
+        {
+          "w": "benefits",
+          "cn": "福利"
+        },
+        {
+          "w": "pensions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incident'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officer",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "How gamers are using AI and leaked files…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How gamers are using AI and leaked files to clone Grand Theft Auto 6.",
+        "With an official PC version potentially still months away, fans are getting impatient."
+      ],
+      "vocab": [
+        {
+          "w": "official",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "version",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "potentially",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impatient",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
       "title": "Why is there a shortage of 'wizard' elev…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +120,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-4",
       "title": "Asia made a big AI bet on Nvidia. What h…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -67,7 +145,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-5",
       "title": "Musk's plan to send a million SpaceX dat…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -108,7 +186,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Huawei found guilty of stealing US trade…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "EA adds AI-generated John Motson to FC 2…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -178,7 +256,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Zoe Kleinman: Nobody is irreplaceable - …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -219,7 +297,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "US attorney general dodges questions abo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -260,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "Why tiny cars are taking off across Euro…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -293,7 +371,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "Faisal Islam: Fears over the AI boom hav…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -322,7 +400,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "Helpful but awkward: My week with Meta's…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -356,76 +434,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "US to blacklist Asian AI firm Megaspeed …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US to blacklist Asian AI firm Megaspeed after Nvidia scandal.",
-        "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public."
-      ],
-      "vocab": [
-        {
-          "w": "blacklist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "megaspeed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accused",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "funneling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Nvidia value climbs by almost $1tn and t…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns.",
-        "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%."
-      ],
-      "vocab": [
-        {
-          "w": "returns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tech-heavy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

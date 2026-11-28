@@ -1,11 +1,298 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-27",
+  "name": "The Economist · Latest · 2026-11-28",
   "type": "passage",
-  "generatedAt": "2026-11-27T09:46:25.275Z",
+  "generatedAt": "2026-11-28T08:58:42.971Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "The War Room newsletter: The best armies…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
+      "sentences": [
+        "The War Room newsletter: The best armies in history.",
+        "Richard Cockett, one of our senior editors, makes a short list of the best fighting forces in history"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "richard",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cockett",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "editors",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fighting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "How much cardio exercise is too much?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
+      "sentences": [
+        "How much cardio exercise is too much?.",
+        "Overdoing it can affect your heart, but doesn’t seem to kill you"
+      ],
+      "vocab": [
+        {
+          "w": "exercise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overdoing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The state of American conservatism",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
+      "sentences": [
+        "Our weekly podcast on America.",
+        "This week, a conversation with conservative thinker Yuval Levin"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conversation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conservative",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thinker",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "What to watch this week",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/11/27/what-to-watch-this-week",
+      "sentences": [
+        "What to watch this week.",
+        "Our list offers alluring protagonists, from stuntmen to satirists"
+      ],
+      "vocab": [
+        {
+          "w": "alluring",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protagonists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stuntmen",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "satirists",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/11/27/what-to-watch-this-week",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "The Economist is hiring a Senior Produce…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
+      "sentences": [
+        "The Economist is hiring a Senior Producer, Narrative Podcasts."
+      ],
+      "vocab": [
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "producer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "narrative",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcasts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Social-insecurity numbers: the money beh…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/27/social-insecurity-numbers-the-money-behind-the-manosphere",
+      "sentences": [
+        "Social-insecurity numbers: the money behind the manosphere.",
+        "Also on the daily podcast: China goes mad for grassroots football and a tribute to a legendary fragrance maven"
+      ],
+      "vocab": [
+        {
+          "w": "social-insecurity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "numbers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "manosphere",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grassroots",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "football",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/11/27/social-insecurity-numbers-the-money-behind-the-manosphere",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Can the world’s biggest snack firm survi…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/1843/2026/11/27/can-the-worlds-biggest-snack-firm-survive-the-ozempic-revolution",
+      "sentences": [
+        "Weight-loss drugs and health fads are changing how we eat.",
+        "Mars is looking for new ways to satisfy our appetites"
+      ],
+      "vocab": [
+        {
+          "w": "weight-loss",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "looking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "satisfy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appetites",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/1843/2026/11/27/can-the-worlds-biggest-snack-firm-survive-the-ozempic-revolution",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "Why museums are lending out precious art…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
+      "sentences": [
+        "Why museums are lending out precious artefacts.",
+        "Is loan diplomacy an alternative to restitution?"
+      ],
+      "vocab": [
+        {
+          "w": "museums",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lending",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "precious",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artefacts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diplomacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alternative",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
       "title": "Jensen Huang’s China problem",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +333,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-10",
       "title": "Annette Green transformed Americans’ att…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +374,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-11",
       "title": "The best books of 2026, as chosen by The…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +407,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-12",
       "title": "The strange satisfaction of eating on a …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -150,266 +437,6 @@
         }
       ],
       "link": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Chinese cities want to become “token fac…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
-      "sentences": [
-        "Chinese cities want to become “token factories” for the world.",
-        "It is not going well"
-      ],
-      "vocab": [
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "factories",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "How will Anthropic’s cashed-up employees…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/26/how-will-anthropics-cashed-up-employees-spend-their-riches",
-      "sentences": [
-        "How will Anthropic’s cashed-up employees spend their riches?.",
-        "Charities are headed for a windfall"
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cashed-up",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charities",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "windfall",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/26/how-will-anthropics-cashed-up-employees-spend-their-riches",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The maker of M&Ms is earning big money k…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/26/the-maker-of-mandms-is-earning-big-money-keeping-pets-healthy",
-      "sentences": [
-        "The maker of M&Ms is earning big money keeping pets healthy.",
-        "Mars, the world’s biggest vet operator, is reinventing health care for animals"
-      ],
-      "vocab": [
-        {
-          "w": "earning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "keeping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "healthy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "operator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reinventing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/26/the-maker-of-mandms-is-earning-big-money-keeping-pets-healthy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "China releases the first-ever AI-generat…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
-      "sentences": [
-        "China releases the first-ever AI-generated movie.",
-        "It has bombed at the box office"
-      ],
-      "vocab": [
-        {
-          "w": "releases",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "first-ever",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ai-generated",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Hong Kongers commemorate the Tai Po fire",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-      "sentences": [
-        "Hong Kongers commemorate the Tai Po fire.",
-        "They can mourn the dead, but only on the government’s terms"
-      ],
-      "vocab": [
-        {
-          "w": "kongers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commemorate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Laos is no longer a least-developed coun…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/26/laos-is-no-longer-a-least-developed-country",
-      "sentences": [
-        "Laos is no longer a least-developed country.",
-        "Though Bangladesh and Nepal hang on to the status"
-      ],
-      "vocab": [
-        {
-          "w": "least-developed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bangladesh",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/26/laos-is-no-longer-a-least-developed-country",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Is a court about to rule against Britain…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/11/26/is-a-court-about-to-rule-against-britain-on-the-falklands",
-      "sentences": [
-        "Is a court about to rule against Britain on the Falklands?.",
-        "The islands’ economic future is at risk"
-      ],
-      "vocab": [
-        {
-          "w": "britain",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "falklands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "islands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economic",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/11/26/is-a-court-about-to-rule-against-britain-on-the-falklands",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "After a kingpin’s arrest, Sinaloa’s drug…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/11/26/after-a-kingpins-arrest-sinaloas-drug-war-could-get-worse",
-      "sentences": [
-        "After a kingpin’s arrest, Sinaloa’s drug war could get worse.",
-        "Drone-delivered bombs and landmines add to the slaughter"
-      ],
-      "vocab": [
-        {
-          "w": "kingpin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sinaloa",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drone-delivered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "landmines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "slaughter",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/11/26/after-a-kingpins-arrest-sinaloas-drug-war-could-get-worse",
       "audio": ""
     }
   ]
