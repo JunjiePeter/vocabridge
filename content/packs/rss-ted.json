@@ -1,11 +1,52 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-28",
+  "name": "TED Talks · Daily · 2026-11-29",
   "type": "passage",
-  "generatedAt": "2026-11-28T08:58:43.766Z",
+  "generatedAt": "2026-11-29T08:54:16.408Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "How to weave a cultural legacy through s…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "\"I think of legacy as the weaving together of our stories passed on as a whole,\" says Haida storyteller Cohen Bradley.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "weaving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "together",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stories",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "storyteller",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bradley",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Want to be happy? Be grateful | David St…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +89,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Why thinking about death helps you live …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -85,7 +126,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "How gratitude rewires your brain | Chris…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -126,7 +167,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d60657045eccfdcd6ecb/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "How acts of kindness sparked a global mo…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -167,7 +208,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d776ee05a70a1cd339f8/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "The profound power of gratitude and \"liv…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -207,49 +248,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b06093572d1cc0de1586165/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Why you should share a recipe with a str…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/AnujGupta",
-      "sentences": [
-        "Can we eat our way to a stronger democracy?",
-        "Civic leader Anuj Gupta believes that food is one of our last common denominators.",
-        "Drawing on a decade spent bringing together strangers for shared meals, he explains how the stories and memories behind our recipes can bridge divides that seem insurmountable.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "stronger",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democracy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "believes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "denominators",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drawing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bringing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/AnujGupta",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3"
     }
   ]
 }

@@ -1,102 +1,20 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-28",
+  "name": "BBC News · Top Stories · 2026-11-29",
   "type": "passage",
-  "generatedAt": "2026-11-28T08:58:42.709Z",
+  "generatedAt": "2026-11-29T08:54:15.746Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Pensions and benefits services still dow…",
+      "title": "Israeli leadership rivals to hold critic…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Pensions and benefits services still down after 'cyber incident'.",
-        "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
-      ],
-      "vocab": [
-        {
-          "w": "benefits",
-          "cn": "福利"
-        },
-        {
-          "w": "pensions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incident'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "officer",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Catherine's emotional cancer documentary…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Catherine's emotional cancer documentary strips away the stiff upper lip.",
-        "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
-      ],
-      "vocab": [
-        {
-          "w": "catherine's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emotional",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "documentary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "princess",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "describing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experience",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Two staff killed in Israeli strike on Ga…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Two staff killed in Israeli strike on Gaza medical clinic, MSF says.",
-        "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+        "Israeli leadership rivals to hold critical talks to break election deadlock.",
+        "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration."
       ],
       "vocab": [
         {
@@ -104,138 +22,290 @@
           "cn": "（查词典）"
         },
         {
-          "w": "medical",
+          "w": "leadership",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "critical",
           "cn": "（查词典）"
         },
         {
-          "w": "targeted",
+          "w": "election",
           "cn": "（查词典）"
         },
         {
-          "w": "terrorists",
+          "w": "deadlock",
           "cn": "（查词典）"
         },
         {
-          "w": "condemned",
+          "w": "caretaker",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "DWP confirms cyber attack forced it to t…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "DWP confirms cyber attack forced it to take pension and benefits systems offline.",
+        "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be."
+      ],
+      "vocab": [
+        {
+          "w": "pension",
+          "cn": "养老金"
+        },
+        {
+          "w": "benefits",
+          "cn": "福利"
+        },
+        {
+          "w": "confirms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offline",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pensions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Spaniards vote in general election with …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Spaniards vote in general election with PM Sanchez in tight race.",
+        "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister."
+      ],
+      "vocab": [
+        {
+          "w": "spaniards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "general",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "election",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sanchez",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Pharmacies get new powers to swap prescr…",
+      "title": "Huw Edwards says he sometimes regrets pl…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Pharmacies get new powers to swap prescriptions during shortages.",
-        "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill."
+        "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children.",
+        "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image."
       ],
       "vocab": [
         {
-          "w": "strength",
-          "cn": "优势"
-        },
-        {
-          "w": "pharmacies",
+          "w": "edwards",
           "cn": "（查词典）"
         },
         {
-          "w": "prescriptions",
+          "w": "sometimes",
           "cn": "（查词典）"
         },
         {
-          "w": "shortages",
+          "w": "regrets",
           "cn": "（查词典）"
         },
         {
-          "w": "medicine",
+          "w": "pleading",
           "cn": "（查词典）"
         },
         {
-          "w": "different",
+          "w": "indecent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Set time aside for children to read for …",
+      "title": "The Beach Boys co-founder Mike Love dies…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Set time aside for children to read for pleasure, schools to be told.",
-        "The government says its new cirriculum hopes to reverse declining literacy rates and combat \"mindless scrolling\"."
+        "The Beach Boys co-founder Mike Love dies aged 85.",
+        "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
       ],
       "vocab": [
+        {
+          "w": "co-founder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "california",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vibrations",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "'No present quite like a book,' says Que…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'No present quite like a book,' says Queen Camilla in open letter to nation.",
+        "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading."
+      ],
+      "vocab": [
+        {
+          "w": "present",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "camilla",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
         {
           "w": "children",
           "cn": "（查词典）"
         },
         {
-          "w": "pleasure",
+          "w": "missing",
           "cn": "（查词典）"
         },
         {
-          "w": "schools",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cirriculum",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reverse",
+          "w": "reading",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-6",
-      "title": "Charity founded in Captain Tom's name bi…",
+      "id": "rss-bbc-news-7",
+      "title": "Harsh winter in Europe could drive energ…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Charity founded in Captain Tom's name bids to be struck off.",
-        "The charity is now known as the 1189808 Foundation, having dropped the late fundraiser's name."
+        "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns.",
+        "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
       ],
       "vocab": [
         {
-          "w": "charity",
+          "w": "higher'",
           "cn": "（查词典）"
         },
         {
-          "w": "founded",
+          "w": "international",
           "cn": "（查词典）"
         },
         {
-          "w": "captain",
+          "w": "agency's",
           "cn": "（查词典）"
         },
         {
-          "w": "foundation",
+          "w": "impossible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "imagine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pre-war",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Coming off the pill: Why it's no longer …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception.",
+        "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex."
+      ],
+      "vocab": [
+        {
+          "w": "proportion",
+          "cn": "比例"
+        },
+        {
+          "w": "automatic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contraception",
           "cn": "（查词典）"
         },
         {
@@ -243,229 +313,175 @@
           "cn": "（查词典）"
         },
         {
-          "w": "fundraiser's",
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reasons",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Australian wrestler Bronson Reed dies ag…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Australian wrestler Bronson Reed dies aged 38, WWE says.",
-        "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
-      ],
-      "vocab": [
-        {
-          "w": "australian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wrestler",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bronson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tributes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "flooded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "-year-old",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "'I don't know what I'd do without it': W…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland.",
-        "The budget retailer’s collapse is a “slap in the face”, one employee says, with 11,000 jobs at risk in the run-up to Christmas"
-      ],
-      "vocab": [
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "poundland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retailer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collapse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employee",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "A clinic is reassessing people with ADHD…",
+      "title": "The backlash over 'fake' assistance dogs",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma.",
-        "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+        "The backlash over 'fake' assistance dogs.",
+        "More people are using medical assistance dogs - but it's creating tensions"
       ],
       "vocab": [
         {
-          "w": "reassessing",
+          "w": "backlash",
           "cn": "（查词典）"
         },
         {
-          "w": "diagnoses",
+          "w": "assistance",
           "cn": "（查词典）"
         },
         {
-          "w": "critics",
+          "w": "medical",
           "cn": "（查词典）"
         },
         {
-          "w": "diagnosis",
+          "w": "creating",
           "cn": "（查词典）"
         },
         {
-          "w": "affirming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government-funded",
+          "w": "tensions",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "How gamers are using AI and leaked files…",
+      "title": "'They just kept killing': Ex-president's…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How gamers are using AI and leaked files to clone Grand Theft Auto 6.",
-        "With an official PC version potentially still months away, fans are getting impatient."
+        "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war.",
+        "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
       ],
       "vocab": [
         {
-          "w": "official",
+          "w": "accountability",
+          "cn": "问责制"
+        },
+        {
+          "w": "killing'",
           "cn": "（查词典）"
         },
         {
-          "w": "version",
+          "w": "ex-president's",
           "cn": "（查词典）"
         },
         {
-          "w": "potentially",
+          "w": "re-opens",
           "cn": "（查词典）"
         },
         {
-          "w": "getting",
+          "w": "memories",
           "cn": "（查词典）"
         },
         {
-          "w": "impatient",
+          "w": "violent",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Carly Rae Jepsen's viral hit proves what…",
+      "title": "The Christmas menu 2026 makeover - from …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Carly Rae Jepsen's viral hit proves what fans knew all along.",
-        "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost."
+        "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions.",
+        "From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year"
       ],
       "vocab": [
         {
-          "w": "jepsen's",
+          "w": "vol-au-vents",
           "cn": "（查词典）"
         },
         {
-          "w": "returns",
+          "w": "tiramisu",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rivalling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lobster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reserved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "special",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Who should get the flu vaccine this wint…",
+      "title": "Burnham's No 10 influencer row shows rea…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Who should get the flu vaccine this winter and why?.",
-        "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?"
+        "Burnham's No 10 influencer row shows reach matters, but so does scrutiny.",
+        "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
       ],
       "vocab": [
         {
-          "w": "vaccine",
+          "w": "strategy",
+          "cn": "战略"
+        },
+        {
+          "w": "burnham's",
           "cn": "（查词典）"
         },
         {
-          "w": "influenza",
+          "w": "influencer",
           "cn": "（查词典）"
         },
         {
-          "w": "officials",
+          "w": "matters",
           "cn": "（查词典）"
         },
         {
-          "w": "healthy",
+          "w": "scrutiny",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ministers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

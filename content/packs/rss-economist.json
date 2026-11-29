@@ -1,11 +1,113 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-28",
+  "name": "The Economist · Latest · 2026-11-29",
   "type": "passage",
-  "generatedAt": "2026-11-28T08:58:42.971Z",
+  "generatedAt": "2026-11-29T08:54:15.883Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Plot Twist newsletter: What the year’s b…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
+      "sentences": [
+        "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal.",
+        "Alexandra Suich Bass, our culture editor, notes how hard it is to anticipate what will sell well"
+      ],
+      "vocab": [
+        {
+          "w": "anticipate",
+          "cn": "预料"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bestsellers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alexandra",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "culture",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Checks and Balance newsletter: How GTA h…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+      "sentences": [
+        "Checks and Balance newsletter: How GTA helped build the AI revolution.",
+        "John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy"
+      ],
+      "vocab": [
+        {
+          "w": "balance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revolution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prideaux",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unlikely",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Baby, baby not?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
+      "sentences": [
+        "The people choosing to go childfree"
+      ],
+      "vocab": [
+        {
+          "w": "choosing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "childfree",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
       "title": "The War Room newsletter: The best armies…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +148,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-5",
       "title": "How much cardio exercise is too much?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -71,7 +173,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-6",
       "title": "The state of American conservatism",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -108,7 +210,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-7",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -141,7 +243,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-8",
       "title": "The Economist is hiring a Senior Produce…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -173,7 +275,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-9",
       "title": "Social-insecurity numbers: the money beh…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -214,7 +316,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-10",
       "title": "Can the world’s biggest snack firm survi…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -251,7 +353,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-11",
       "title": "Why museums are lending out precious art…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -292,7 +394,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-12",
       "title": "Jensen Huang’s China problem",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -330,113 +432,6 @@
         }
       ],
       "link": "https://www.economist.com/podcasts/2026/11/26/jensen-huangs-china-problem",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Annette Green transformed Americans’ att…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume",
-      "sentences": [
-        "Annette Green transformed Americans’ attitude to perfume.",
-        "The tireless campaigner for a sweet-smelling world died on October 8th, aged 102"
-      ],
-      "vocab": [
-        {
-          "w": "annette",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "transformed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "americans",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attitude",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "perfume",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tireless",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "The best books of 2026, as chosen by The…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/26/the-best-books-of-2026-as-chosen-by-the-economist",
-      "sentences": [
-        "The best books of 2026, as chosen by The Economist.",
-        "They offered new perspectives on the world—and escapes from it"
-      ],
-      "vocab": [
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "offered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "perspectives",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "escapes",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/26/the-best-books-of-2026-as-chosen-by-the-economist",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "The strange satisfaction of eating on a …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
-      "sentences": [
-        "The strange satisfaction of eating on a plane.",
-        "Crackers and vacuum-packed cheese, sir?"
-      ],
-      "vocab": [
-        {
-          "w": "strange",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satisfaction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "crackers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vacuum-packed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
       "audio": ""
     }
   ]
