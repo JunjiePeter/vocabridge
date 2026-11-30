@@ -1,196 +1,200 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-11-29",
+  "name": "BBC News · Business · 2026-11-30",
   "type": "passage",
-  "generatedAt": "2026-11-29T08:54:15.784Z",
+  "generatedAt": "2026-11-30T10:00:01.794Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Faisal Islam: Why Trump's new tariffs ar…",
+      "title": "Chancellor to advise households to consi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Faisal Islam: Why Trump's new tariffs are less of a threat.",
-        "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure."
+        "Chancellor to advise households to consider fixing energy prices ahead of January increase.",
+        "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
       ],
       "vocab": [
         {
-          "w": "trump's",
+          "w": "substantial",
+          "cn": "大量的"
+        },
+        {
+          "w": "chancellor",
           "cn": "（查词典）"
         },
         {
-          "w": "tariffs",
+          "w": "households",
           "cn": "（查词典）"
         },
         {
-          "w": "countries",
+          "w": "consider",
           "cn": "（查词典）"
         },
         {
-          "w": "rerouted",
+          "w": "january",
           "cn": "（查词典）"
         },
         {
-          "w": "response",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "looking",
+          "w": "increase",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "From £250 job to £9,000 bill: Inside the…",
+      "title": "Three questions facing Nvidia's Jensen H…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale.",
-        "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals."
+        "Three questions facing Nvidia's Jensen Huang as he appears before Congress.",
+        "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
       ],
       "vocab": [
         {
-          "w": "networks",
+          "w": "questions",
           "cn": "（查词典）"
         },
         {
-          "w": "scamming",
+          "w": "nvidia's",
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "appears",
           "cn": "（查词典）"
         },
         {
-          "w": "plumbers",
+          "w": "congress",
           "cn": "（查词典）"
         },
         {
-          "w": "electricians",
+          "w": "reinstated",
           "cn": "（查词典）"
         },
         {
-          "w": "reveals",
+          "w": "chipmaking",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
-      "title": "UK to pay 'participation' fee to deliver…",
+      "title": "Graduates from poor backgrounds earn £6,…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "UK to pay 'participation' fee to deliver EU deals.",
-        "Details of the contribution towards EU running costs have been revealed in new legal documents."
+        "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says.",
+        "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found."
       ],
       "vocab": [
         {
-          "w": "'participation'",
+          "w": "graduates",
           "cn": "（查词典）"
         },
         {
-          "w": "deliver",
+          "w": "backgrounds",
           "cn": "（查词典）"
         },
         {
-          "w": "details",
+          "w": "careers",
           "cn": "（查词典）"
         },
         {
-          "w": "contribution",
+          "w": "privileged",
           "cn": "（查词典）"
         },
         {
-          "w": "towards",
+          "w": "penalty",
           "cn": "（查词典）"
         },
         {
-          "w": "running",
+          "w": "leaving",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-4",
-      "title": "Asia made a big AI bet on Nvidia. What h…",
+      "title": "Are you paying too much tax? Here's how …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Asia made a big AI bet on Nvidia.",
-        "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
+        "Are you paying too much tax?",
+        "Millions of people will receive their tax code digitally rather than through the post from February."
       ],
       "vocab": [
         {
-          "w": "rollercoaster",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "huang's",
+          "w": "receive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "digitally",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "february",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-5",
-      "title": "My self-care ritual is a meal at a fancy…",
+      "title": "'My blood was boiling' - AI photos of br…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "My self-care ritual is a meal at a fancy restaurant - on my own.",
-        "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
+        "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses.",
+        "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say."
       ],
       "vocab": [
         {
-          "w": "self-care",
+          "w": "boiling'",
           "cn": "（查词典）"
         },
         {
-          "w": "restaurant",
+          "w": "businesses",
           "cn": "（查词典）"
         },
         {
-          "w": "solo-dining",
+          "w": "difficult",
           "cn": "（查词典）"
         },
         {
-          "w": "embraced",
+          "w": "suspected",
           "cn": "（查词典）"
         },
         {
-          "w": "reshaping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
+          "w": "experts",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -232,232 +236,232 @@
     },
     {
       "id": "rss-bbc-biz-7",
-      "title": "Simon Jack: Is Poundland's US owner to b…",
+      "title": "Harsh winter in Europe could drive energ…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Simon Jack: Is Poundland's US owner to blame for its collapse?.",
-        "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year."
+        "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns.",
+        "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war."
       ],
       "vocab": [
         {
-          "w": "poundland's",
+          "w": "higher'",
           "cn": "（查词典）"
         },
         {
-          "w": "collapse",
+          "w": "international",
           "cn": "（查词典）"
         },
         {
-          "w": "management",
+          "w": "agency's",
           "cn": "（查词典）"
         },
         {
-          "w": "retailer's",
+          "w": "impossible",
           "cn": "（查词典）"
         },
         {
-          "w": "brothers",
+          "w": "imagine",
           "cn": "（查词典）"
         },
         {
-          "w": "collapsed",
+          "w": "pre-war",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-8",
-      "title": "Millions of people to see average monthl…",
+      "title": "'I don't know what I'd do without it': W…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Millions of people to see average monthly mortgage payments rise by £100.",
-        "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated."
+        "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland.",
+        "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops."
       ],
       "vocab": [
         {
-          "w": "millions",
+          "w": "shoppers",
           "cn": "（查词典）"
         },
-        {
-          "w": "average",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "monthly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mortgage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "payments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "repayments",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "New boss appointed to lead Travelodge",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "New boss appointed to lead Travelodge.",
-        "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation."
-      ],
-      "vocab": [
-        {
-          "w": "appointed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "travelodge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thame-based",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "december",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "When will Poundland shops close? Five ke…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "When will Poundland shops close?",
-        "Why is Poundland closing down, and what will happen to staff and suppliers?"
-      ],
-      "vocab": [
         {
           "w": "poundland",
           "cn": "（查词典）"
         },
         {
-          "w": "closing",
+          "w": "baskets",
           "cn": "（查词典）"
         },
         {
-          "w": "suppliers",
+          "w": "bargains",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "much-loved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doesn't",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "From £250 job to £9,000 bill: Inside the…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale.",
+        "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals."
+      ],
+      "vocab": [
+        {
+          "w": "networks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scamming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "plumbers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "electricians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reveals",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "Faisal Islam: Why Trump's new tariffs ar…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Faisal Islam: Why Trump's new tariffs are less of a threat.",
+        "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure."
+      ],
+      "vocab": [
+        {
+          "w": "trump's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tariffs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "countries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rerouted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "response",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "looking",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-11",
-      "title": "Norse Atlantic suspends all flights as i…",
+      "title": "UK to pay 'participation' fee to deliver…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Norse Atlantic suspends all flights as it faces potential collapse.",
-        "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline."
+        "UK to pay 'participation' fee to deliver EU deals.",
+        "Details of the contribution towards EU running costs have been revealed in new legal documents."
       ],
       "vocab": [
         {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "atlantic",
+          "w": "'participation'",
           "cn": "（查词典）"
         },
         {
-          "w": "suspends",
+          "w": "deliver",
           "cn": "（查词典）"
         },
         {
-          "w": "flights",
+          "w": "details",
           "cn": "（查词典）"
         },
         {
-          "w": "collapse",
+          "w": "contribution",
           "cn": "（查词典）"
         },
         {
-          "w": "carrier",
+          "w": "towards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "running",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Drivers over 70 face eye tests every thr…",
+      "title": "Asia made a big AI bet on Nvidia. What h…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Drivers over 70 face eye tests every three years under new plans.",
-        "The changes could see drivers over 70 stripped of licences if they do not meet standards."
+        "Asia made a big AI bet on Nvidia.",
+        "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
       ],
       "vocab": [
         {
-          "w": "drivers",
+          "w": "rollercoaster",
           "cn": "（查词典）"
         },
         {
-          "w": "changes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stripped",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "licences",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "standards",
+          "w": "huang's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

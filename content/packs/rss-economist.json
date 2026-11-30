@@ -1,11 +1,258 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-29",
+  "name": "The Economist · Latest · 2026-11-30",
   "type": "passage",
-  "generatedAt": "2026-11-29T08:54:15.883Z",
+  "generatedAt": "2026-11-30T10:00:01.898Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Spanish voters eject Pedro Sánchez from …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+      "sentences": [
+        "Spanish voters eject Pedro Sánchez from power.",
+        "With a massive turnout, Spain becomes the latest European country to swing right"
+      ],
+      "vocab": [
+        {
+          "w": "spanish",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "massive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "turnout",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becomes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "european",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "America is snatching many of Europe’s be…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+      "sentences": [
+        "America is snatching many of Europe’s best founders.",
+        "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay"
+      ],
+      "vocab": [
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "snatching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "founders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "produce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unicorns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continent",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Why El Niño spells famine for the Horn o…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+      "sentences": [
+        "Why El Niño spells famine for the Horn of Africa.",
+        "Climate, conflict and callousness are pushing the region towards disaster"
+      ],
+      "vocab": [
+        {
+          "w": "climate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conflict",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "callousness",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pushing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disaster",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Taiwan’s ruling party gains ground in lo…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
+      "sentences": [
+        "Taiwan’s ruling party gains ground in local elections.",
+        "And a reverse for the opposition, which favours closer links with China"
+      ],
+      "vocab": [
+        {
+          "w": "elections",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reverse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "opposition",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "favours",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "New Forest commoners bid to bolster an a…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
+      "sentences": [
+        "New Forest commoners bid to bolster an ancient way of life.",
+        "With help from the UN, they hope"
+      ],
+      "vocab": [
+        {
+          "w": "commoners",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bolster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ancient",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "The Romanisation of Hindi",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+      "sentences": [
+        "Language is an emotional issue.",
+        "Script is mostly about convenience"
+      ],
+      "vocab": [
+        {
+          "w": "language",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emotional",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convenience",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "The first skirmish over the Democrats’ f…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
+      "sentences": [
+        "The first skirmish over the Democrats’ future.",
+        "Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate"
+      ],
+      "vocab": [
+        {
+          "w": "skirmish",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "challenge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "schumer",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
       "title": "Plot Twist newsletter: What the year’s b…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +289,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-9",
       "title": "Checks and Balance newsletter: How GTA h…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +330,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-10",
       "title": "Baby, baby not?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -107,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-11",
       "title": "The War Room newsletter: The best armies…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -148,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-12",
       "title": "How much cardio exercise is too much?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -170,268 +417,6 @@
         }
       ],
       "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "The state of American conservatism",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
-      "sentences": [
-        "Our weekly podcast on America.",
-        "This week, a conversation with conservative thinker Yuval Levin"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conversation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conservative",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thinker",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/27/the-state-of-american-conservatism",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/27/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Our list offers alluring protagonists, from stuntmen to satirists"
-      ],
-      "vocab": [
-        {
-          "w": "alluring",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protagonists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stuntmen",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satirists",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/27/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "The Economist is hiring a Senior Produce…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
-      "sentences": [
-        "The Economist is hiring a Senior Producer, Narrative Podcasts."
-      ],
-      "vocab": [
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "producer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "narrative",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcasts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/11/27/the-economist-is-hiring-a-senior-producer-narrative-podcasts",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Social-insecurity numbers: the money beh…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/27/social-insecurity-numbers-the-money-behind-the-manosphere",
-      "sentences": [
-        "Social-insecurity numbers: the money behind the manosphere.",
-        "Also on the daily podcast: China goes mad for grassroots football and a tribute to a legendary fragrance maven"
-      ],
-      "vocab": [
-        {
-          "w": "social-insecurity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "numbers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "manosphere",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "grassroots",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "football",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/27/social-insecurity-numbers-the-money-behind-the-manosphere",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Can the world’s biggest snack firm survi…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/1843/2026/11/27/can-the-worlds-biggest-snack-firm-survive-the-ozempic-revolution",
-      "sentences": [
-        "Weight-loss drugs and health fads are changing how we eat.",
-        "Mars is looking for new ways to satisfy our appetites"
-      ],
-      "vocab": [
-        {
-          "w": "weight-loss",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "looking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satisfy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appetites",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/1843/2026/11/27/can-the-worlds-biggest-snack-firm-survive-the-ozempic-revolution",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Why museums are lending out precious art…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
-      "sentences": [
-        "Why museums are lending out precious artefacts.",
-        "Is loan diplomacy an alternative to restitution?"
-      ],
-      "vocab": [
-        {
-          "w": "museums",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lending",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "precious",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "artefacts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diplomacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "alternative",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Jensen Huang’s China problem",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/26/jensen-huangs-china-problem",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, smuggling, poaching and remote access"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "smuggling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "poaching",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/11/26/jensen-huangs-china-problem",
       "audio": ""
     }
   ]
