@@ -1,141 +1,67 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-11-30",
+  "name": "BBC News · Top Stories · 2026-12-01",
   "type": "passage",
-  "generatedAt": "2026-11-30T10:00:01.749Z",
+  "generatedAt": "2026-12-01T17:32:22.951Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Watch: Spain's far right eyeing role in …",
+      "title": "Sir Michael Caine: Extraordinary life of…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Watch: Spain's far right eyeing role in power for first time in 51 years.",
-        "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
+        "Sir Michael Caine: Extraordinary life of an icon of British cinema.",
+        "Oscar winning elder statesman of British cinema who made more than 100 films."
       ],
       "vocab": [
         {
-          "w": "spain's",
+          "w": "michael",
           "cn": "（查词典）"
         },
         {
-          "w": "people's",
+          "w": "extraordinary",
           "cn": "（查词典）"
         },
         {
-          "w": "far-right",
+          "w": "british",
           "cn": "（查词典）"
         },
         {
-          "w": "majority",
+          "w": "winning",
           "cn": "（查词典）"
         },
         {
-          "w": "coalition",
+          "w": "statesman",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Hospital whistleblowers say babies ‘stil…",
+      "title": "Channel 4 board member resigns over Huw …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths.",
-        "One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds."
+        "Channel 4 board member resigns over Huw Edwards documentary.",
+        "The resignation comes after criticism from sexual abuse survivors of the decision to air the programme."
       ],
       "vocab": [
         {
-          "w": "hospital",
+          "w": "channel",
           "cn": "（查词典）"
         },
         {
-          "w": "whistleblowers",
+          "w": "resigns",
           "cn": "（查词典）"
         },
-        {
-          "w": "potentially",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "preventable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "describes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mothers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Chancellor to advise households to consi…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Chancellor to advise households to consider fixing energy prices ahead of January increase.",
-        "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
-      ],
-      "vocab": [
-        {
-          "w": "substantial",
-          "cn": "大量的"
-        },
-        {
-          "w": "chancellor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "households",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "consider",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increase",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Huw Edwards documentary does him few fav…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huw Edwards documentary does him few favours - and leaves questions for Channel 4.",
-        "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter."
-      ],
-      "vocab": [
         {
           "w": "edwards",
           "cn": "（查词典）"
@@ -145,77 +71,229 @@
           "cn": "（查词典）"
         },
         {
-          "w": "favours",
+          "w": "resignation",
           "cn": "（查词典）"
         },
         {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "channel",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "razzall",
+          "w": "criticism",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Jensen Huang tells US Congress he doesn'…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy.",
+        "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+      ],
+      "vocab": [
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doesn't",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believe",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sensitive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alleged",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Russia strikes key Ukrainian bridge in m…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Russia strikes key Ukrainian bridge in major daytime attack.",
+        "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine."
+      ],
+      "vocab": [
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "daytime",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "injured",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ballistic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "missiles",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "BBC Sound of 2027: Meet your new favouri…",
+      "title": "How Putin and Trump loom over Kim Jong U…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "BBC Sound of 2027: Meet your new favourite artists.",
-        "The annual list tips the musicians who could become household names in the next 12 months."
+        "How Putin and Trump loom over Kim Jong Un's state visit to China.",
+        "BBC China correspondent Laura Bicker examines why Kim Jong Un's first state visit to China is so important for North Korea."
       ],
       "vocab": [
         {
-          "w": "favourite",
+          "w": "correspondent",
           "cn": "（查词典）"
         },
         {
-          "w": "artists",
+          "w": "examines",
           "cn": "（查词典）"
         },
         {
-          "w": "musicians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "household",
+          "w": "important",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Blatant handball? Foul? Hair pull? - Man…",
+      "title": "Israeli extremists set fire to West Bank…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "- Man City fury in Arsenal draw.",
-        "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal."
+        "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'.",
+        "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
       ],
       "vocab": [
         {
-          "w": "arsenal",
+          "w": "israeli",
           "cn": "（查词典）"
         },
         {
-          "w": "manchester",
+          "w": "extremists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "churches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "condemns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'disgusting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "damaged",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "Discount retailer Poundstretcher up for …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Discount retailer Poundstretcher up for sale, boss tells staff.",
+        "The discount chain has been put on the market just days after the collapse of rival Poundland."
+      ],
+      "vocab": [
+        {
+          "w": "discount",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "poundstretcher",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "poundland",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "More than 220 migrants die after boat ca…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "More than 220 migrants die after boat capsizes off Mauritania, official says.",
+        "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
+      ],
+      "vocab": [
+        {
+          "w": "migrants",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capsizes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mauritania",
           "cn": "（查词典）"
         },
         {
@@ -223,253 +301,159 @@
           "cn": "（查词典）"
         },
         {
-          "w": "complaint",
+          "w": "tragedies",
           "cn": "（查词典）"
         },
         {
-          "w": "decisions",
+          "w": "dangerous",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "NHS blood test could help solve thousand…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "NHS blood test could help solve thousands of mystery cancer cases.",
-        "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began."
-      ],
-      "vocab": [
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mystery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tell-tale",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "genetic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "material",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "'Once-in-a-generation' curriculum overha…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject.",
-        "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
-      ],
-      "vocab": [
-        {
-          "w": "'once-in-a-generation'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "curriculum",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overhaul",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "subject",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Harry Styles fan injured after falling f…",
+      "title": "Weather warning as heavy rain and floodi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Harry Styles fan injured after falling from balcony at concert.",
-        "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne."
+        "Weather warning as heavy rain and flooding hits Wales.",
+        "An amber weather warning is in place from 21:00 GMT on Tuesday until midday on Wednesday."
       ],
       "vocab": [
         {
-          "w": "injured",
+          "w": "weather",
           "cn": "（查词典）"
         },
         {
-          "w": "falling",
+          "w": "warning",
           "cn": "（查词典）"
         },
         {
-          "w": "balcony",
+          "w": "flooding",
           "cn": "（查词典）"
         },
         {
-          "w": "concert",
+          "w": "tuesday",
           "cn": "（查词典）"
         },
         {
-          "w": "audience",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "members",
+          "w": "wednesday",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "DWP deploys 600 extra staff with service…",
+      "title": "Power of attorney expert tried to seize …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "DWP deploys 600 extra staff with services still offline after cyber attack.",
-        "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+        "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds.",
+        "Solicitor Craig Ward used forms the women say they never signed to try to control their money."
       ],
       "vocab": [
         {
-          "w": "deploys",
+          "w": "attorney",
           "cn": "（查词典）"
         },
         {
-          "w": "services",
+          "w": "control",
           "cn": "（查词典）"
         },
         {
-          "w": "offline",
+          "w": "elderly",
           "cn": "（查词典）"
         },
         {
-          "w": "claimants",
+          "w": "sisters'",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "helpline",
+          "w": "solicitor",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "'I'm not going back - I nearly lost my l…",
+      "title": "Man accused of Washington crime spree cl…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings.",
-        "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks."
+        "Man accused of Washington crime spree claimed to be GTA character, police say.",
+        "The suspect faces multiple charges, including car theft, unarmed car jacking and burglary."
       ],
       "vocab": [
         {
-          "w": "survivors",
+          "w": "accused",
           "cn": "（查词典）"
         },
         {
-          "w": "islands",
+          "w": "washington",
           "cn": "（查词典）"
         },
         {
-          "w": "crossings",
+          "w": "claimed",
           "cn": "（查词典）"
         },
         {
-          "w": "african",
+          "w": "character",
           "cn": "（查词典）"
         },
         {
-          "w": "migrants",
+          "w": "suspect",
           "cn": "（查词典）"
         },
         {
-          "w": "atlantic",
+          "w": "multiple",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Why is N Korea's Kim Jong Un going to Ch…",
+      "title": "Who won and what stars wore to the Fashi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Why is N Korea's Kim Jong Un going to China?.",
-        "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations."
+        "Who won and what stars wore to the Fashion Awards 2026.",
+        "Paloma Faith, Louis Partridge, Winnie Harlow and others show off their looks at London's Royal Albert Hall."
       ],
       "vocab": [
         {
-          "w": "korea's",
+          "w": "fashion",
           "cn": "（查词典）"
         },
         {
-          "w": "correspondent",
+          "w": "partridge",
           "cn": "（查词典）"
         },
         {
-          "w": "us-north",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relations",
+          "w": "london's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

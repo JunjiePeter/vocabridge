@@ -1,422 +1,406 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-11-30",
+  "name": "The Economist · Latest · 2026-12-01",
   "type": "passage",
-  "generatedAt": "2026-11-30T10:00:01.898Z",
+  "generatedAt": "2026-12-01T17:32:23.288Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Spanish voters eject Pedro Sánchez from …",
+      "title": "And The Economist’s word of the year for…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
+      "intro": "原文：https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
       "sentences": [
-        "Spanish voters eject Pedro Sánchez from power.",
-        "With a massive turnout, Spain becomes the latest European country to swing right"
+        "And The Economist’s word of the year for 2026 is....",
+        "Fit for an age of extremes"
       ],
       "vocab": [
         {
-          "w": "spanish",
+          "w": "economist",
           "cn": "（查词典）"
         },
         {
-          "w": "massive",
+          "w": "extremes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "The War Room newsletter: China’s shiftin…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "sentences": [
+        "The War Room newsletter: China’s shifting nuclear strategy.",
+        "Alex Turner, our defence editor, looks at why China is adding tactical nukes to its arsenal"
+      ],
+      "vocab": [
+        {
+          "w": "strategy",
+          "cn": "战略"
+        },
+        {
+          "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "turnout",
+          "w": "shifting",
           "cn": "（查词典）"
         },
         {
-          "w": "becomes",
+          "w": "nuclear",
           "cn": "（查词典）"
         },
         {
-          "w": "european",
+          "w": "defence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tactical",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "What explained Vox’s success in Spain?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/01/what-explained-voxs-success-in-spain",
+      "sentences": [
+        "What explained Vox’s success in Spain?.",
+        "Our data show angry young men helped the populist-right party to its best result"
+      ],
+      "vocab": [
+        {
+          "w": "explained",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "success",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "populist-right",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/12/01/what-explained-voxs-success-in-spain",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Jensen hedges? Time to face Congress",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/01/jensen-hedges-time-to-face-congress",
+      "sentences": [
+        "Also on the daily podcast: Are English flags racist and teenagers talk AI"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "english",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "teenagers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/01/jensen-hedges-time-to-face-congress",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Why are young people having less sex?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/01/why-are-young-people-having-less-sex",
+      "sentences": [
+        "Why are young people having less sex?.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/01/why-are-young-people-having-less-sex",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Spain’s election shows how bad housing p…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+      "sentences": [
+        "Spain’s election shows how bad housing policy poisons politics.",
+        "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them"
+      ],
+      "vocab": [
+        {
+          "w": "election",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "housing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "poisons",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "welcomed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "immigrants",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Xi Jinping’s purges unnerve officials an…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+      "sentences": [
+        "Xi Jinping’s purges unnerve officials and puzzle everyone else.",
+        "Rumours fill the silence after the toppling of Shanghai’s party chief"
+      ],
+      "vocab": [
+        {
+          "w": "jinping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unnerve",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officials",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "everyone",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rumours",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "silence",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "China’s AI entrepreneurs are trying to l…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
+      "sentences": [
+        "China’s AI entrepreneurs are trying to leave the country.",
+        "Like America, it is having trouble keeping its most advanced technology at home"
+      ],
+      "vocab": [
+        {
+          "w": "entrepreneurs",
           "cn": "（查词典）"
         },
         {
           "w": "country",
           "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/11/29/spanish-voters-eject-pedro-sanchez-from-power",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-2",
-      "title": "America is snatching many of Europe’s be…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
-      "sentences": [
-        "America is snatching many of Europe’s best founders.",
-        "To produce more unicorns, the old continent needs to convince its entrepreneurs to stay"
-      ],
-      "vocab": [
+        },
         {
           "w": "america",
           "cn": "（查词典）"
         },
         {
-          "w": "snatching",
+          "w": "trouble",
           "cn": "（查词典）"
         },
         {
-          "w": "founders",
+          "w": "keeping",
           "cn": "（查词典）"
         },
         {
-          "w": "produce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unicorns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continent",
+          "w": "advanced",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/11/29/america-is-snatching-many-of-europes-best-founders",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "Why El Niño spells famine for the Horn o…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
-      "sentences": [
-        "Why El Niño spells famine for the Horn of Africa.",
-        "Climate, conflict and callousness are pushing the region towards disaster"
-      ],
-      "vocab": [
-        {
-          "w": "climate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conflict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "callousness",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pushing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "towards",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disaster",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Taiwan’s ruling party gains ground in lo…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
-      "sentences": [
-        "Taiwan’s ruling party gains ground in local elections.",
-        "And a reverse for the opposition, which favours closer links with China"
-      ],
-      "vocab": [
-        {
-          "w": "elections",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reverse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "opposition",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "favours",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-ground-in-local-elections",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "New Forest commoners bid to bolster an a…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
-      "sentences": [
-        "New Forest commoners bid to bolster an ancient way of life.",
-        "With help from the UN, they hope"
-      ],
-      "vocab": [
-        {
-          "w": "commoners",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bolster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ancient",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "The Romanisation of Hindi",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
-      "sentences": [
-        "Language is an emotional issue.",
-        "Script is mostly about convenience"
-      ],
-      "vocab": [
-        {
-          "w": "language",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emotional",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "convenience",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The first skirmish over the Democrats’ f…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
-      "sentences": [
-        "The first skirmish over the Democrats’ future.",
-        "Chris Van Hollen’s challenge to Chuck Schumer is about more than who leads the Senate"
-      ],
-      "vocab": [
-        {
-          "w": "skirmish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democrats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "challenge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "schumer",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Plot Twist newsletter: What the year’s b…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
-      "sentences": [
-        "Plot Twist newsletter: What the year’s best books (and bestsellers) reveal.",
-        "Alexandra Suich Bass, our culture editor, notes how hard it is to anticipate what will sell well"
-      ],
-      "vocab": [
-        {
-          "w": "anticipate",
-          "cn": "预料"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bestsellers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "alexandra",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culture",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/28/plot-twist-newsletter-what-the-years-best-books-and-bestsellers-reveal",
+      "link": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "Checks and Balance newsletter: How GTA h…",
+      "title": "Binyamin Netanyahu is determined to clin…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
       "sentences": [
-        "Checks and Balance newsletter: How GTA helped build the AI revolution.",
-        "John Prideaux, our executive editor, on the unlikely origins of America’s technological supremacy"
+        "Binyamin Netanyahu is determined to cling to power.",
+        "He is ready to threaten more war with Iran to do so"
       ],
       "vocab": [
         {
-          "w": "balance",
+          "w": "binyamin",
           "cn": "（查词典）"
         },
         {
-          "w": "newsletter",
+          "w": "netanyahu",
           "cn": "（查词典）"
         },
         {
-          "w": "revolution",
+          "w": "determined",
           "cn": "（查词典）"
         },
         {
-          "w": "prideaux",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unlikely",
+          "w": "threaten",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "Baby, baby not?",
+      "title": "Watermarking AI-generated text is gettin…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
       "sentences": [
-        "The people choosing to go childfree"
+        "Watermarking AI-generated text is getting easier.",
+        "But tech companies are proving reluctant to sign their output"
       ],
       "vocab": [
         {
-          "w": "choosing",
+          "w": "reluctant",
+          "cn": "不情愿的"
+        },
+        {
+          "w": "watermarking",
           "cn": "（查词典）"
         },
         {
-          "w": "childfree",
+          "w": "ai-generated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "proving",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/11/28/baby-baby-not",
+      "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "The War Room newsletter: The best armies…",
+      "title": "Meat is getting more expensive—except po…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
       "sentences": [
-        "The War Room newsletter: The best armies in history.",
-        "Richard Cockett, one of our senior editors, makes a short list of the best fighting forces in history"
+        "Meat is getting more expensive—except pork.",
+        "Pigs no longer bring home the bacon"
       ],
       "vocab": [
         {
-          "w": "newsletter",
+          "w": "getting",
           "cn": "（查词典）"
         },
         {
-          "w": "history",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "richard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cockett",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "editors",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fighting",
+          "w": "expensive",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
+      "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "How much cardio exercise is too much?",
+      "title": "Why kids love (and parents hate) “Dog Ma…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
+      "intro": "原文：https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
       "sentences": [
-        "How much cardio exercise is too much?.",
-        "Overdoing it can affect your heart, but doesn’t seem to kill you"
+        "Why kids love (and parents hate) “Dog Man”.",
+        "Dav Pilkey’s canine creation is filthy but fun"
       ],
       "vocab": [
         {
-          "w": "exercise",
+          "w": "parents",
           "cn": "（查词典）"
         },
         {
-          "w": "overdoing",
+          "w": "creation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-exercise-is-too-much",
+      "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
       "audio": ""
     }
   ]

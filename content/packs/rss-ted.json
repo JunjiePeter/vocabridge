@@ -1,11 +1,95 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-11-30",
+  "name": "TED Talks · Daily · 2026-12-01",
   "type": "passage",
-  "generatedAt": "2026-11-30T10:00:02.529Z",
+  "generatedAt": "2026-12-01T17:32:23.868Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "How to squeeze all the juice out of reti…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：https://audiocollective.ted.com/",
+      "sentences": [
+        "Despite common belief, retirement takes more than financial planning.",
+        "And while you may be beyond ready to go on permanent vacation, you also have to psychologically prepare for when the novelty wears off.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retirement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "financial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "planning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "permanent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vacation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://audiocollective.ted.com/",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "How to build a reputation that gets you …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/StephenOommen",
+      "sentences": [
+        "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way.",
+        "So how do you get one?",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "referral",
+          "cn": "内推"
+        },
+        {
+          "w": "filters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resumes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inboxes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/StephenOommen",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "Sunday Pick: Does your job title even ma…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "How to weave a cultural legacy through s…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +174,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "Want to be happy? Be grateful | David St…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +217,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "Why thinking about death helps you live …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -168,88 +252,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "How gratitude rewires your brain | Chris…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice?",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "psychologist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "studies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "well-being",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "research",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "practice",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d60657045eccfdcd6ecb/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "How acts of kindness sparked a global mo…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "\"We underestimate the power of our own generous actions,\" says Asha Curran, CEO of the global generosity movement GivingTuesday.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "underestimate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "actions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generosity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "movement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "givingtuesday",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d776ee05a70a1cd339f8/media.mp3"
     }
   ]
 }

@@ -1,11 +1,175 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-11-30",
+  "name": "BBC News · Technology · 2026-12-01",
   "type": "passage",
-  "generatedAt": "2026-11-30T10:00:01.771Z",
+  "generatedAt": "2026-12-01T17:32:23.044Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Canada warns some public websites may go…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Canada warns some public websites may go offline after AI cyber threats.",
+        "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions."
+      ],
+      "vocab": [
+        {
+          "w": "websites",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offline",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unauthorised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "activity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "detected",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "How Nvidia became a money-making machine…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.",
+        "The BBC breaks down its spectacular rise."
+      ],
+      "vocab": [
+        {
+          "w": "chipmaker",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "important",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spectacular",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Anthropic says it has found theoretical …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic says it has found theoretical weaknesses in encryption technology.",
+        "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "theoretical",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weaknesses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "encryption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "results",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "DWP cyber attack likely carried out usin…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "DWP cyber attack likely carried out using AI, says Burnham.",
+        "Online pensions and benefits systems are still offline following an attack which began on Thursday."
+      ],
+      "vocab": [
+        {
+          "w": "benefits",
+          "cn": "福利"
+        },
+        {
+          "w": "carried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pensions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offline",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
       "title": "Three questions facing Nvidia's Jensen H…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +210,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-6",
       "title": "Pensions and benefits services still dow…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +251,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-7",
       "title": "OpenAI counter-sues Apple over alleged t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +292,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-8",
       "title": "How gamers are using AI and leaked files…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +329,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-9",
       "title": "Why is there a shortage of 'wizard' elev…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +366,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-10",
       "title": "Asia made a big AI bet on Nvidia. What h…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -227,7 +391,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-11",
       "title": "Musk's plan to send a million SpaceX dat…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -268,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-12",
       "title": "Huawei found guilty of stealing US trade…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -306,150 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "EA adds AI-generated John Motson to FC 2…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "EA adds AI-generated John Motson to FC 27 video game.",
-        "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife."
-      ],
-      "vocab": [
-        {
-          "w": "ai-generated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "november",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "consent",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Zoe Kleinman: Nobody is irreplaceable - …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang.",
-        "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire."
-      ],
-      "vocab": [
-        {
-          "w": "kleinman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "irreplaceable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "himself",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impossible",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "US attorney general dodges questions abo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US attorney general dodges questions about Nvidia investigation.",
-        "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement."
-      ],
-      "vocab": [
-        {
-          "w": "attorney",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "general",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Why tiny cars are taking off across Euro…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why tiny cars are taking off across Europe.",
-        "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic."
-      ],
-      "vocab": [
-        {
-          "w": "elderly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "embraced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "younger",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "demographic",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
