@@ -1,11 +1,48 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-01",
+  "name": "TED Talks · Daily · 2026-12-02",
   "type": "passage",
-  "generatedAt": "2026-12-01T17:32:23.868Z",
+  "generatedAt": "2026-12-02T22:51:53.676Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "How to build your support network | Raj …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/rajpanjabi26",
+      "sentences": [
+        "How to build your support network | Raj Panjabi.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "support",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "network",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "panjabi",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/rajpanjabi26",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "How to squeeze all the juice out of reti…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -47,7 +84,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "How to build a reputation that gets you …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -89,7 +126,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Sunday Pick: Does your job title even ma…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +170,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "How to weave a cultural legacy through s…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -174,7 +211,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Want to be happy? Be grateful | David St…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -215,43 +252,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Why thinking about death helps you live …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "As a death doula, or someone who supports dying people and their loved ones, Alua Arthur spends a lot of time thinking about the end of life.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "someone",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thinking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3"
     }
   ]
 }

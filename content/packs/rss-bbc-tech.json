@@ -1,8 +1,8 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-01",
+  "name": "BBC News · Technology · 2026-12-02",
   "type": "passage",
-  "generatedAt": "2026-12-01T17:32:23.044Z",
+  "generatedAt": "2026-12-02T22:51:53.098Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
@@ -14,7 +14,7 @@
       "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
         "Canada warns some public websites may go offline after AI cyber threats.",
-        "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions."
+        "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions."
       ],
       "vocab": [
         {
@@ -30,15 +30,15 @@
           "cn": "（查词典）"
         },
         {
-          "w": "unauthorised",
+          "w": "breached",
           "cn": "（查词典）"
         },
         {
-          "w": "activity",
+          "w": "web-based",
           "cn": "（查词典）"
         },
         {
-          "w": "detected",
+          "w": "systems",
           "cn": "（查词典）"
         }
       ],
@@ -47,6 +47,203 @@
     },
     {
       "id": "rss-bbc-tech-2",
+      "title": "Republicans say Huang was evasive in tes…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal.",
+        "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
+      ],
+      "vocab": [
+        {
+          "w": "republicans",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evasive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'wilful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "blindness'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Universal Credit back online six days af…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Universal Credit back online six days after cyber attack hit DWP.",
+        "Millions of people lost access to online services following the cyber attack."
+      ],
+      "vocab": [
+        {
+          "w": "universal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Institute unsure AI-assisted mathematici…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Institute unsure AI-assisted mathematician can claim $1m prize.",
+        "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude."
+      ],
+      "vocab": [
+        {
+          "w": "hypothesis",
+          "cn": "假设"
+        },
+        {
+          "w": "institute",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ai-assisted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mathematician",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cracked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problems",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Jensen Huang tells US Congress he doesn'…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy.",
+        "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+      ],
+      "vocab": [
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doesn't",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believe",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sensitive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alleged",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "Could hackers take control of your car?",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Could hackers take control of your car?.",
+        "Automotive security experts warn that cars are increasingly likely to be attacked by hackers."
+      ],
+      "vocab": [
+        {
+          "w": "hackers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "control",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "automotive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increasingly",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
       "title": "How Nvidia became a money-making machine…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +284,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-8",
       "title": "Anthropic says it has found theoretical …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +325,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-9",
       "title": "DWP cyber attack likely carried out usin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +366,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-10",
       "title": "Three questions facing Nvidia's Jensen H…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -210,7 +407,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-11",
       "title": "Pensions and benefits services still dow…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -251,7 +448,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-12",
       "title": "OpenAI counter-sues Apple over alleged t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -289,187 +486,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "How gamers are using AI and leaked files…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "How gamers are using AI and leaked files to clone Grand Theft Auto 6.",
-        "With an official PC version potentially still months away, fans are getting impatient."
-      ],
-      "vocab": [
-        {
-          "w": "official",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "version",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "potentially",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impatient",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Why is there a shortage of 'wizard' elev…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why is there a shortage of 'wizard' elevator mechanics?.",
-        "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?"
-      ],
-      "vocab": [
-        {
-          "w": "shortage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'wizard'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "elevator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mechanics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "there's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Asia made a big AI bet on Nvidia. What h…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Asia made a big AI bet on Nvidia.",
-        "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO."
-      ],
-      "vocab": [
-        {
-          "w": "rollercoaster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Musk's plan to send a million SpaceX dat…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Musk's plan to send a million SpaceX data satellites into space approved.",
-        "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power."
-      ],
-      "vocab": [
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "satellites",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starmind",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "constellation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "energy-efficient",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Huawei found guilty of stealing US trade…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huawei found guilty of stealing US trade secrets but acquitted of racketeering.",
-        "The verdict follows a months-long trial in New York."
-      ],
-      "vocab": [
-        {
-          "w": "stealing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secrets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "acquitted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "racketeering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "verdict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "follows",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

@@ -1,114 +1,78 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-01",
+  "name": "The Economist · Latest · 2026-12-02",
   "type": "passage",
-  "generatedAt": "2026-12-01T17:32:23.288Z",
+  "generatedAt": "2026-12-02T22:51:53.220Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "And The Economist’s word of the year for…",
+      "title": "Not all America’s new chip curbs on Chin…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
+      "intro": "原文：https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
       "sentences": [
-        "And The Economist’s word of the year for 2026 is....",
-        "Fit for an age of extremes"
+        "Not all America’s new chip curbs on China are well-advised.",
+        "The MATCH Act will harm companies such as ASML—and achieve little"
       ],
       "vocab": [
         {
-          "w": "economist",
+          "w": "america",
           "cn": "（查词典）"
         },
         {
-          "w": "extremes",
+          "w": "well-advised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "achieve",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/culture/2026/12/01/and-the-economists-word-of-the-year-for-2026-is",
+      "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "The War Room newsletter: China’s shiftin…",
+      "title": "Get a move on, Gadi Eisenkot",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "intro": "原文：https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
       "sentences": [
-        "The War Room newsletter: China’s shifting nuclear strategy.",
-        "Alex Turner, our defence editor, looks at why China is adding tactical nukes to its arsenal"
+        "Get a move on, Gadi Eisenkot.",
+        "Israel needs a new government—and fast"
       ],
       "vocab": [
         {
-          "w": "strategy",
-          "cn": "战略"
-        },
-        {
-          "w": "newsletter",
+          "w": "eisenkot",
           "cn": "（查词典）"
         },
         {
-          "w": "shifting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nuclear",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tactical",
+          "w": "government",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/china/2026/12/01/the-war-room-newsletter-chinas-shifting-nuclear-strategy",
+      "link": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
       "audio": ""
     },
     {
       "id": "rss-economist-3",
-      "title": "What explained Vox’s success in Spain?",
+      "title": "AI is coming for cryptography",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/01/what-explained-voxs-success-in-spain",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
       "sentences": [
-        "What explained Vox’s success in Spain?.",
-        "Our data show angry young men helped the populist-right party to its best result"
-      ],
-      "vocab": [
-        {
-          "w": "explained",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "success",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "populist-right",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/graphic-detail/2026/12/01/what-explained-voxs-success-in-spain",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Jensen hedges? Time to face Congress",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/01/jensen-hedges-time-to-face-congress",
-      "sentences": [
-        "Also on the daily podcast: Are English flags racist and teenagers talk AI"
+        "Our podcast on science and technology.",
+        "This week, is the maths that keeps the internet private in danger?"
       ],
       "vocab": [
         {
@@ -116,27 +80,335 @@
           "cn": "（查词典）"
         },
         {
-          "w": "english",
+          "w": "science",
           "cn": "（查词典）"
         },
         {
-          "w": "teenagers",
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "internet",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "private",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/01/jensen-hedges-time-to-face-congress",
+      "link": "https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
-      "title": "Why are young people having less sex?",
+      "id": "rss-economist-4",
+      "title": "Companies are trialling ways to refill v…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/01/why-are-young-people-having-less-sex",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
       "sentences": [
-        "Why are young people having less sex?.",
+        "Companies are trialling ways to refill vehicles’ batteries as they drive.",
+        "It is the latest incarnation of an old idea"
+      ],
+      "vocab": [
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trialling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vehicles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "batteries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incarnation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "What makes eggshells easier to break fro…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+      "sentences": [
+        "What makes eggshells easier to break from the inside than the outside?.",
+        "Researchers have finally cracked it"
+      ],
+      "vocab": [
+        {
+          "w": "eggshells",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outside",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "finally",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cracked",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Kim Jong Un wants China’s blessing of No…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+      "sentences": [
+        "Kim Jong Un wants China’s blessing of North Korea’s nukes.",
+        "That matters more than rekindling his bromance with Donald Trump"
+      ],
+      "vocab": [
+        {
+          "w": "blessing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "matters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rekindling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bromance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "The world’s least likely AI champion",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+      "sentences": [
+        "The world’s least likely AI champion.",
+        "A central Asian country betting on AI-fuelled governance"
+      ],
+      "vocab": [
+        {
+          "w": "champion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "central",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "betting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ai-fuelled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "governance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "The Democrats’ plans to help Ukraine",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+      "sentences": [
+        "The Democrats’ plans to help Ukraine.",
+        "Expect bills, investigations and setbacks"
+      ],
+      "vocab": [
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investigations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "setbacks",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "Middle East Dispatch newsletter: Taking …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
+      "sentences": [
+        "Middle East Dispatch newsletter: Taking the Palestinian-Israeli pulse.",
+        "Anshel Pfeffer, our Israel correspondent, looks at what polling reveals about the diversity of opinions on each side"
+      ],
+      "vocab": [
+        {
+          "w": "dispatch",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "palestinian-israeli",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pfeffer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "polling",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
+      "title": "Prophet and loss: remembering Warren Buf…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/prophet-and-loss-remembering-warren-buffett",
+      "sentences": [
+        "Prophet and loss: remembering Warren Buffett.",
+        "Also on the daily podcast: Kim visits China and the importance of wine"
+      ],
+      "vocab": [
+        {
+          "w": "prophet",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "remembering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buffett",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "importance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/02/prophet-and-loss-remembering-warren-buffett",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-11",
+      "title": "Britain’s biggest chemist is selling med…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/02/britains-biggest-chemist-is-selling-medical-cannabis",
+      "sentences": [
+        "Britain’s biggest chemist is selling medical cannabis.",
+        "Convince Boots you need it, and you can buy it through the post"
+      ],
+      "vocab": [
+        {
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chemist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "selling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "medical",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cannabis",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/02/britains-biggest-chemist-is-selling-medical-cannabis",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "The cost of lower prices",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/the-cost-of-lower-prices",
+      "sentences": [
+        "The cost of lower prices.",
         "A handpicked article read aloud from the latest issue of The Economist"
       ],
       "vocab": [
@@ -153,254 +425,7 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/01/why-are-young-people-having-less-sex",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Spain’s election shows how bad housing p…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
-      "sentences": [
-        "Spain’s election shows how bad housing policy poisons politics.",
-        "Pedro Sánchez lost because he welcomed immigrants but did not let anyone build homes for them"
-      ],
-      "vocab": [
-        {
-          "w": "election",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "housing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "poisons",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "welcomed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "immigrants",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Xi Jinping’s purges unnerve officials an…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
-      "sentences": [
-        "Xi Jinping’s purges unnerve officials and puzzle everyone else.",
-        "Rumours fill the silence after the toppling of Shanghai’s party chief"
-      ],
-      "vocab": [
-        {
-          "w": "jinping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unnerve",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "officials",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "everyone",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rumours",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "silence",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "China’s AI entrepreneurs are trying to l…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-      "sentences": [
-        "China’s AI entrepreneurs are trying to leave the country.",
-        "Like America, it is having trouble keeping its most advanced technology at home"
-      ],
-      "vocab": [
-        {
-          "w": "entrepreneurs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trouble",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "keeping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advanced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Binyamin Netanyahu is determined to clin…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
-      "sentences": [
-        "Binyamin Netanyahu is determined to cling to power.",
-        "He is ready to threaten more war with Iran to do so"
-      ],
-      "vocab": [
-        {
-          "w": "binyamin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netanyahu",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "determined",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threaten",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/11/30/binyamin-netanyahu-is-determined-to-cling-to-power",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Watermarking AI-generated text is gettin…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
-      "sentences": [
-        "Watermarking AI-generated text is getting easier.",
-        "But tech companies are proving reluctant to sign their output"
-      ],
-      "vocab": [
-        {
-          "w": "reluctant",
-          "cn": "不情愿的"
-        },
-        {
-          "w": "watermarking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ai-generated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "proving",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Meat is getting more expensive—except po…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-      "sentences": [
-        "Meat is getting more expensive—except pork.",
-        "Pigs no longer bring home the bacon"
-      ],
-      "vocab": [
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expensive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Why kids love (and parents hate) “Dog Ma…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
-      "sentences": [
-        "Why kids love (and parents hate) “Dog Man”.",
-        "Dav Pilkey’s canine creation is filthy but fun"
-      ],
-      "vocab": [
-        {
-          "w": "parents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "creation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
+      "link": "https://www.economist.com/podcasts/2026/12/02/the-cost-of-lower-prices",
       "audio": ""
     }
   ]
