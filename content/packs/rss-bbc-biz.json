@@ -1,229 +1,332 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-02",
+  "name": "BBC News · Business · 2026-12-04",
   "type": "passage",
-  "generatedAt": "2026-12-02T22:51:53.162Z",
+  "generatedAt": "2026-12-04T02:06:03.030Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Decision on Rosebank oil field likely to…",
+      "title": "Jensen Huang says AI chips were smuggled…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Decision on Rosebank oil field likely to be pushed into next year.",
-        "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs."
+        "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.",
+        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
       ],
       "vocab": [
         {
-          "w": "decision",
+          "w": "intense",
+          "cn": "强烈的"
+        },
+        {
+          "w": "smuggled",
           "cn": "（查词典）"
         },
         {
-          "w": "rosebank",
+          "w": "bruising",
           "cn": "（查词典）"
         },
         {
-          "w": "whether",
+          "w": "hearing",
           "cn": "（查词典）"
         },
         {
-          "w": "approve",
+          "w": "grilling",
           "cn": "（查词典）"
         },
         {
-          "w": "proving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "divisive",
+          "w": "lawmakers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "Open second bank account in case of cybe…",
+      "title": "The biggest revelations of Jensen Huang'…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Open second bank account in case of cyber shutdown, Britons told.",
-        "The AI minister tells the BBC people should consider having two bank accounts as a precaution."
+        "The biggest revelations of Jensen Huang's week in Washington.",
+        "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
       ],
       "vocab": [
         {
-          "w": "account",
+          "w": "biggest",
           "cn": "（查词典）"
         },
         {
-          "w": "shutdown",
+          "w": "revelations",
           "cn": "（查词典）"
         },
         {
-          "w": "britons",
+          "w": "huang's",
           "cn": "（查词典）"
         },
         {
-          "w": "minister",
+          "w": "washington",
           "cn": "（查词典）"
         },
         {
-          "w": "consider",
+          "w": "questioned",
           "cn": "（查词典）"
         },
         {
-          "w": "accounts",
+          "w": "lawmakers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
-      "title": "Government confirm 'historic' £1.7bn rai…",
+      "title": "Number of billionaires hits record high,…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Government confirm 'historic' £1.7bn rail fleet deal.",
-        "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
+        "Number of billionaires hits record high, report says.",
+        "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
       ],
       "vocab": [
         {
-          "w": "government",
+          "w": "billionaires",
           "cn": "（查词典）"
         },
         {
-          "w": "confirm",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'historic'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deliver",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Ford recalls more than 700,000 cars due …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks.",
-        "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "recalls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "monoxide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continue",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vehicles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "however",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "Where will Warren Buffett's billions go?",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Where will Warren Buffett's billions go?.",
-        "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy."
-      ],
-      "vocab": [
-        {
-          "w": "buffett's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regarded",
+          "w": "combined",
           "cn": "（查词典）"
         },
         {
           "w": "world's",
           "cn": "（查词典）"
-        },
-        {
-          "w": "successful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Could hackers take control of your car?",
+      "id": "rss-bbc-biz-4",
+      "title": "Three pairs of scissors? How to win at S…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Could hackers take control of your car?.",
-        "Automotive security experts warn that cars are increasingly likely to be attacked by hackers."
+        "How to win at Secret Santa gifting.",
+        "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong."
       ],
       "vocab": [
         {
-          "w": "hackers",
+          "w": "gifting",
           "cn": "（查词典）"
         },
         {
-          "w": "control",
+          "w": "shoppers",
           "cn": "（查词典）"
         },
         {
-          "w": "automotive",
+          "w": "thoughts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exchange",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Electricity grid operator boss resigns a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Electricity grid operator boss resigns as government backs fresh leadership.",
+        "The government says it supports the decision by Neso's board that fresh leadership was needed"
+      ],
+      "vocab": [
+        {
+          "w": "electricity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "operator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resigns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leadership",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supports",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Why people see totally different social …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why people see totally different social media comments.",
+        "Why do Facebook and Instagram show different comments to different people and does it matter?"
+      ],
+      "vocab": [
+        {
+          "w": "totally",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "different",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facebook",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "instagram",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Petrol prices fall 16p in November in bi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Petrol prices fall 16p in November in biggest monthly drop on record.",
+        "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran."
+      ],
+      "vocab": [
+        {
+          "w": "november",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "monthly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reduction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expensive",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "China seeks to regulate relationships be…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "China seeks to regulate relationships between humans and robots.",
+        "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+      ],
+      "vocab": [
+        {
+          "w": "regulate",
+          "cn": "监管"
+        },
+        {
+          "w": "excessive",
+          "cn": "过多的"
+        },
+        {
+          "w": "relationships",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "proposed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "falling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emotional",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Tech companies issue urgent call for adv…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tech companies issue urgent call for advanced security over AI threat.",
+        "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+      ],
+      "vocab": [
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advanced",
           "cn": "（查词典）"
         },
         {
@@ -231,261 +334,142 @@
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "calling",
           "cn": "（查词典）"
         },
         {
-          "w": "increasingly",
+          "w": "encryption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "upgrades",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Obama and Clinton lead tributes after bi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96.",
-        "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away."
-      ],
-      "vocab": [
-        {
-          "w": "clinton",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tributes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buffett",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Warren Buffett: 'The world's greatest in…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away.",
-        "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth."
-      ],
-      "vocab": [
-        {
-          "w": "buffett",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "greatest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pledged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fortune",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Inside billionaire Buffett's frugal life…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars.",
-        "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich."
-      ],
-      "vocab": [
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buffett's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lifestyle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mcdonald's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breakfasts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "plainspoken",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-10",
-      "title": "Republicans say Huang was evasive in tes…",
+      "title": "Made in Chelsea's Jamie Laing: It took m…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal.",
-        "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
+        "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility.",
+        "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand."
       ],
       "vocab": [
         {
-          "w": "republicans",
+          "w": "chelsea's",
           "cn": "（查词典）"
         },
         {
-          "w": "evasive",
+          "w": "credibility",
           "cn": "（查词典）"
         },
         {
-          "w": "testimony",
+          "w": "kittens",
           "cn": "（查词典）"
         },
         {
-          "w": "'wilful",
+          "w": "founder",
           "cn": "（查词典）"
         },
         {
-          "w": "blindness'",
+          "w": "shortcuts",
           "cn": "（查词典）"
         },
         {
-          "w": "scandal",
+          "w": "building",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-11",
-      "title": "Ford to end car production in Germany af…",
+      "title": "Suspected China spy Alice Huang asked Je…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Ford to end car production in Germany after more than 100 years.",
-        "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
+        "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker.",
+        "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang."
       ],
       "vocab": [
         {
-          "w": "production",
+          "w": "suspected",
           "cn": "（查词典）"
         },
         {
-          "w": "germany",
+          "w": "lawmaker",
           "cn": "（查词典）"
         },
         {
-          "w": "carmaker",
+          "w": "revelation",
           "cn": "（查词典）"
         },
         {
-          "w": "factory",
+          "w": "democratic",
           "cn": "（查词典）"
         },
         {
-          "w": "cologne",
+          "w": "congressman",
           "cn": "（查词典）"
         },
         {
-          "w": "profitable",
+          "w": "gregory",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Jensen Huang tells US Congress he doesn'…",
+      "title": "Huang's Nvidia comeback sends troubling …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy.",
-        "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+        "Huang's Nvidia comeback sends troubling message to women, tech leaders say.",
+        "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month."
       ],
       "vocab": [
         {
-          "w": "congress",
+          "w": "huang's",
           "cn": "（查词典）"
         },
         {
-          "w": "doesn't",
+          "w": "comeback",
           "cn": "（查词典）"
         },
         {
-          "w": "believe",
+          "w": "troubling",
           "cn": "（查词典）"
         },
         {
-          "w": "sensitive",
+          "w": "message",
           "cn": "（查词典）"
         },
         {
-          "w": "information",
+          "w": "leaders",
           "cn": "（查词典）"
         },
         {
-          "w": "alleged",
+          "w": "returned",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

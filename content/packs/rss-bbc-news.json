@@ -1,69 +1,147 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-02",
+  "name": "BBC News · Top Stories · 2026-12-04",
   "type": "passage",
-  "generatedAt": "2026-12-02T22:51:53.059Z",
+  "generatedAt": "2026-12-04T02:06:02.973Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Duke and Duchess of Sussex denied extra …",
+      "title": "Jensen Huang says AI chips were smuggled…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Duke and Duchess of Sussex denied extra police protection.",
-        "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\"."
+        "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.",
+        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
       ],
       "vocab": [
         {
-          "w": "rigorous",
-          "cn": "严谨的"
+          "w": "intense",
+          "cn": "强烈的"
         },
         {
-          "w": "duchess",
+          "w": "smuggled",
           "cn": "（查词典）"
         },
         {
-          "w": "protection",
+          "w": "bruising",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "hearing",
           "cn": "（查词典）"
         },
         {
-          "w": "spokesperson",
+          "w": "grilling",
           "cn": "（查词典）"
         },
         {
-          "w": "comment",
+          "w": "lawmakers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Prince Harry's bid for publicly funded s…",
+      "title": "What we learned from Jensen Huang's tens…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Prince Harry's bid for publicly funded security in UK rejected.",
-        "A spokesperson for the Sussexes says Prince Harry \"wants what every husband and father needs - to know that his wife and children are safe.\""
+        "What we learned from Jensen Huang's tense Senate hearing.",
+        "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
       ],
       "vocab": [
         {
-          "w": "harry's",
+          "w": "learned",
           "cn": "（查词典）"
         },
         {
-          "w": "publicly",
+          "w": "huang's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hearing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "senators",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pressed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reports",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Russell Brand lodges appeal after rape a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Russell Brand lodges appeal after rape and sexual assault convictions.",
+        "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey."
+      ],
+      "vocab": [
+        {
+          "w": "russell",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assault",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disgraced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comedian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convicted",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Why are tech firms worried about our onl…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why are tech firms worried about our online security?.",
+        "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards."
+      ],
+      "vocab": [
+        {
+          "w": "worried",
           "cn": "（查词典）"
         },
         {
@@ -71,405 +149,319 @@
           "cn": "（查词典）"
         },
         {
-          "w": "rejected",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "spokesperson",
+          "w": "microsoft",
           "cn": "（查词典）"
         },
         {
-          "w": "sussexes",
+          "w": "calling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stronger",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Decision on Rosebank oil field likely to…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Decision on Rosebank oil field likely to be pushed into next year.",
-        "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs."
-      ],
-      "vocab": [
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rosebank",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approve",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "proving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "divisive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Nursery CCTV pilot to begin next year as…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nursery CCTV pilot to begin next year as part of broader safeguarding reforms.",
-        "The pilot will test CCTV in up to 90 nurseries in England from September 2027."
-      ],
-      "vocab": [
-        {
-          "w": "nursery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "broader",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "safeguarding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nurseries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Rubio warns Ukraine war risks spreading …",
+      "title": "David Jason says online allegations of b…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Rubio warns Ukraine war risks spreading into other countries.",
-        "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
+        "David Jason says online allegations of being sexual predator are 'nasty and false'.",
+        "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\"."
       ],
       "vocab": [
         {
-          "w": "ukraine",
+          "w": "allegations",
           "cn": "（查词典）"
         },
         {
-          "w": "spreading",
+          "w": "predator",
           "cn": "（查词典）"
         },
         {
-          "w": "countries",
+          "w": "straight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rumours",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "'Landlord tax' to be introduced in Scotl…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Landlord tax' to be introduced in Scotland, SNP announces in budget.",
+        "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28."
+      ],
+      "vocab": [
+        {
+          "w": "'landlord",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "introduced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scotland",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announces",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "finance",
           "cn": "（查词典）"
         },
         {
           "w": "secretary",
           "cn": "（查词典）"
-        },
-        {
-          "w": "speaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "brussels",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Open second bank account in case of cybe…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Open second bank account in case of cyber shutdown, AI minister advises.",
-        "The AI minister tells the BBC people should consider having two bank accounts as a precaution."
-      ],
-      "vocab": [
-        {
-          "w": "account",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shutdown",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advises",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "consider",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accounts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "How Sir Michael Caine had the last laugh…",
+      "title": "How 2026 became one of the most extraord…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How Sir Michael Caine had the last laugh with his film flops.",
-        "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops."
+        "How 2026 became one of the most extraordinary weather years on record.",
+        "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains"
       ],
       "vocab": [
         {
-          "w": "michael",
+          "w": "extraordinary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "drought",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wildfires",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extreme",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "heatwaves",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Badenoch brands school plans 'evil' in a…",
+      "title": "Weather presenter Tomasz Schafernaker to…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Badenoch brands school plans 'evil' in angry clash with PM.",
-        "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\"."
+        "Weather presenter Tomasz Schafernaker to leave BBC after 25 years.",
+        "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram."
       ],
       "vocab": [
         {
-          "w": "badenoch",
+          "w": "weather",
           "cn": "（查词典）"
         },
         {
-          "w": "minister",
+          "w": "presenter",
           "cn": "（查词典）"
         },
         {
-          "w": "accusing",
+          "w": "schafernaker",
           "cn": "（查词典）"
         },
         {
-          "w": "turning",
+          "w": "chapter",
           "cn": "（查词典）"
         },
         {
-          "w": "schools",
+          "w": "long-serving",
           "cn": "（查词典）"
         },
         {
-          "w": "factories",
+          "w": "instagram",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Two arrested in UK on suspicion of assis…",
+      "title": "Taylor Swift addresses why she has not r…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3x29pkel15do?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Two arrested in UK on suspicion of assisting Iran.",
-        "The Met Police says the two people were arrested in Hertfordshire on Tuesday."
+        "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see!",
+        "Let’s see it!'\" the pop megastar said."
       ],
       "vocab": [
         {
-          "w": "arrested",
+          "w": "angrily",
           "cn": "（查词典）"
         },
         {
-          "w": "suspicion",
+          "w": "wedding",
           "cn": "（查词典）"
         },
         {
-          "w": "assisting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hertfordshire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tuesday",
+          "w": "megastar",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c3x29pkel15do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Victims' groups and PM welcome Channel 4…",
+      "title": "Number of billionaires hits record high,…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash.",
-        "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader."
+        "Number of billionaires hits record high, report says.",
+        "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
       ],
       "vocab": [
         {
-          "w": "victims'",
+          "w": "billionaires",
           "cn": "（查词典）"
         },
         {
-          "w": "welcome",
+          "w": "combined",
           "cn": "（查词典）"
         },
         {
-          "w": "channel",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dropping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "edwards",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "documentary",
+          "w": "world's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Hit songwriter Kamille to represent UK a…",
+      "title": "Licence fee decision will be made with c…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hit songwriter Kamille to represent UK at Eurovision 2027.",
-        "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne."
+        "Licence fee decision will be made with cost of living in mind, PM says.",
+        "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC."
       ],
       "vocab": [
         {
-          "w": "songwriter",
+          "w": "licence",
           "cn": "（查词典）"
         },
         {
-          "w": "kamille",
+          "w": "decision",
           "cn": "（查词典）"
         },
         {
-          "w": "represent",
+          "w": "burnham's",
           "cn": "（查词典）"
         },
         {
-          "w": "eurovision",
+          "w": "comments",
           "cn": "（查词典）"
         },
         {
-          "w": "musician",
+          "w": "speculation",
           "cn": "（查词典）"
         },
         {
-          "w": "previously",
+          "w": "streaming",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Girl allegedly killed by stepfather, cou…",
+      "title": "China proposes new rules to stop people …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck4gn68l4n61o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Girl allegedly killed by stepfather, court told.",
-        "Milon Matubber, who was arrested at Stansted Airport, is accused of killing 16-year-old Wania Islam."
+        "China proposes new rules to stop people falling in love with robots.",
+        "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
       ],
       "vocab": [
         {
-          "w": "allegedly",
+          "w": "excessive",
+          "cn": "过多的"
+        },
+        {
+          "w": "proposes",
           "cn": "（查词典）"
         },
         {
-          "w": "stepfather",
+          "w": "falling",
           "cn": "（查词典）"
         },
         {
-          "w": "matubber",
+          "w": "proposed",
           "cn": "（查词典）"
         },
         {
-          "w": "arrested",
+          "w": "emotional",
           "cn": "（查词典）"
         },
         {
-          "w": "stansted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "airport",
+          "w": "companionship",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck4gn68l4n61o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

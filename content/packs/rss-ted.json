@@ -1,11 +1,52 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-02",
+  "name": "TED Talks · Daily · 2026-12-04",
   "type": "passage",
-  "generatedAt": "2026-12-02T22:51:53.676Z",
+  "generatedAt": "2026-12-04T02:06:03.630Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The clean energy juggernaut you didn’t k…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/barrysmitherman",
+      "sentences": [
+        "Texas pumps more oil and gas than any other state in America — yet on many days, more than half of its electricity comes from zero-carbon sources.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "electricity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "zero-carbon",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sources",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/barrysmitherman",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "How to build your support network | Raj …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -42,7 +83,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "How to squeeze all the juice out of reti…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -84,7 +125,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "How to build a reputation that gets you …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -126,7 +167,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "Sunday Pick: Does your job title even ma…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -170,7 +211,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "How to weave a cultural legacy through s…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -209,49 +250,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Want to be happy? Be grateful | David St…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "The one thing all humans have in common is that each of us wants to be happy, says Brother David Steindl-Rast, a monk and interfaith scholar.",
-        "And happiness, he suggests, is born from gratitude.",
-        "An inspiring lesson in slowing down, looking where you're going, and above all, being grateful.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "brother",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "steindl-rast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interfaith",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scholar",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happiness",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggests",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3"
     }
   ]
 }

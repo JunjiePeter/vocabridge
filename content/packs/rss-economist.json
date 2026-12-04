@@ -1,78 +1,70 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-02",
+  "name": "The Economist · Latest · 2026-12-04",
   "type": "passage",
-  "generatedAt": "2026-12-02T22:51:53.220Z",
+  "generatedAt": "2026-12-04T02:06:03.117Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Not all America’s new chip curbs on Chin…",
+      "title": "Jensen Huang’s testimony will not get Co…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+      "intro": "原文：https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
       "sentences": [
-        "Not all America’s new chip curbs on China are well-advised.",
-        "The MATCH Act will harm companies such as ASML—and achieve little"
+        "Jensen Huang’s testimony will not get Congress off his back.",
+        "Nvidia’s boss fails to settle lawmakers’ doubts"
       ],
       "vocab": [
         {
-          "w": "america",
+          "w": "testimony",
           "cn": "（查词典）"
         },
         {
-          "w": "well-advised",
+          "w": "congress",
           "cn": "（查词典）"
         },
         {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "achieve",
+          "w": "lawmakers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-on-china-are-well-advised",
+      "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "Get a move on, Gadi Eisenkot",
+      "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
+      "intro": "原文：https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
       "sentences": [
-        "Get a move on, Gadi Eisenkot.",
-        "Israel needs a new government—and fast"
+        "What to watch this week.",
+        "Our recommendations this week go back in time"
       ],
       "vocab": [
         {
-          "w": "eisenkot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
+          "w": "recommendations",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
+      "link": "https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
       "audio": ""
     },
     {
       "id": "rss-economist-3",
-      "title": "AI is coming for cryptography",
+      "title": "The art of the auctioneer",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer",
       "sentences": [
-        "Our podcast on science and technology.",
-        "This week, is the maths that keeps the internet private in danger?"
+        "Our podcast on markets, the economy and business.",
+        "This week, where culture meets capitalism"
       ],
       "vocab": [
         {
@@ -80,188 +72,44 @@
           "cn": "（查词典）"
         },
         {
-          "w": "science",
+          "w": "markets",
           "cn": "（查词典）"
         },
         {
-          "w": "technology",
+          "w": "economy",
           "cn": "（查词典）"
         },
         {
-          "w": "internet",
+          "w": "business",
           "cn": "（查词典）"
         },
         {
-          "w": "private",
+          "w": "culture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capitalism",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/02/ai-is-coming-for-cryptography",
+      "link": "https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer",
       "audio": ""
     },
     {
       "id": "rss-economist-4",
-      "title": "Companies are trialling ways to refill v…",
+      "title": "Russia strikes Ukraine’s cities because …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
+      "intro": "原文：https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures",
       "sentences": [
-        "Companies are trialling ways to refill vehicles’ batteries as they drive.",
-        "It is the latest incarnation of an old idea"
+        "Russia strikes Ukraine’s cities because of front-line failures.",
+        "Pressure for Ukraine to respond in kind is growing"
       ],
       "vocab": [
         {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trialling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vehicles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "batteries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incarnation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "What makes eggshells easier to break fro…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
-      "sentences": [
-        "What makes eggshells easier to break from the inside than the outside?.",
-        "Researchers have finally cracked it"
-      ],
-      "vocab": [
-        {
-          "w": "eggshells",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outside",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finally",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cracked",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Kim Jong Un wants China’s blessing of No…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
-      "sentences": [
-        "Kim Jong Un wants China’s blessing of North Korea’s nukes.",
-        "That matters more than rekindling his bromance with Donald Trump"
-      ],
-      "vocab": [
-        {
-          "w": "blessing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "matters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rekindling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bromance",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The world’s least likely AI champion",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
-      "sentences": [
-        "The world’s least likely AI champion.",
-        "A central Asian country betting on AI-fuelled governance"
-      ],
-      "vocab": [
-        {
-          "w": "champion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "central",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "betting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ai-fuelled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "governance",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "The Democrats’ plans to help Ukraine",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-      "sentences": [
-        "The Democrats’ plans to help Ukraine.",
-        "Expect bills, investigations and setbacks"
-      ],
-      "vocab": [
-        {
-          "w": "democrats",
+          "w": "strikes",
           "cn": "（查词典）"
         },
         {
@@ -269,163 +117,315 @@
           "cn": "（查词典）"
         },
         {
-          "w": "investigations",
+          "w": "front-line",
           "cn": "（查词典）"
         },
         {
-          "w": "setbacks",
+          "w": "failures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pressure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "respond",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+      "link": "https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "The best TV series of 2026",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
+      "sentences": [
+        "The best TV series of 2026.",
+        "The year’s top shows include some familiar titles—and some unexpected ones"
+      ],
+      "vocab": [
+        {
+          "w": "include",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "familiar",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unexpected",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "The contradictions of Mario Vargas Llosa",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
+      "sentences": [
+        "The contradictions of Mario Vargas Llosa.",
+        "A new biography is revealing about the novelist’s life and work, but wrongheaded about his politics"
+      ],
+      "vocab": [
+        {
+          "w": "contradictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biography",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revealing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "novelist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wrongheaded",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "A father of international relations is a…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
+      "sentences": [
+        "A father of international relations is as relevant today as ever.",
+        "A new book looking at Hans Morgenthau’s life and legacy is timely"
+      ],
+      "vocab": [
+        {
+          "w": "relevant",
+          "cn": "相关的"
+        },
+        {
+          "w": "international",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "looking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "morgenthau",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "Should you consider checking yourself in…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
+      "sentences": [
+        "Centres to treat online addictions are becoming more popular.",
+        "Here is what really happens on the inside"
+      ],
+      "vocab": [
+        {
+          "w": "centres",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "addictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "popular",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happens",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "Middle East Dispatch newsletter: Taking …",
+      "title": "Lessons for boards from Nvidia and Berks…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
+      "intro": "原文：https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
       "sentences": [
-        "Middle East Dispatch newsletter: Taking the Palestinian-Israeli pulse.",
-        "Anshel Pfeffer, our Israel correspondent, looks at what polling reveals about the diversity of opinions on each side"
+        "Lessons for boards from Nvidia and Berkshire Hathaway.",
+        "Structure, tenure and liability can all shore up independent-mindedness"
       ],
       "vocab": [
         {
-          "w": "dispatch",
+          "w": "lessons",
           "cn": "（查词典）"
         },
         {
-          "w": "newsletter",
+          "w": "berkshire",
           "cn": "（查词典）"
         },
         {
-          "w": "palestinian-israeli",
+          "w": "hathaway",
           "cn": "（查词典）"
         },
         {
-          "w": "pfeffer",
+          "w": "structure",
           "cn": "（查词典）"
         },
         {
-          "w": "correspondent",
+          "w": "liability",
           "cn": "（查词典）"
         },
         {
-          "w": "polling",
+          "w": "independent-mindedness",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/02/middle-east-dispatch-newsletter-taking-the-palestinian-israeli-pulse",
+      "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "Prophet and loss: remembering Warren Buf…",
+      "title": "What Bill Gates expects from AI",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/prophet-and-loss-remembering-warren-buffett",
+      "intro": "原文：https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
       "sentences": [
-        "Prophet and loss: remembering Warren Buffett.",
-        "Also on the daily podcast: Kim visits China and the importance of wine"
+        "What Bill Gates expects from AI.",
+        "An interview with Microsoft’s co-founder"
       ],
       "vocab": [
         {
-          "w": "prophet",
+          "w": "expects",
           "cn": "（查词典）"
         },
         {
-          "w": "remembering",
+          "w": "interview",
           "cn": "（查词典）"
         },
         {
-          "w": "buffett",
+          "w": "microsoft",
           "cn": "（查词典）"
         },
         {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "importance",
+          "w": "co-founder",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/02/prophet-and-loss-remembering-warren-buffett",
+      "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Britain’s biggest chemist is selling med…",
+      "title": "Marketers are rethinking advertising for…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/02/britains-biggest-chemist-is-selling-medical-cannabis",
+      "intro": "原文：https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
       "sentences": [
-        "Britain’s biggest chemist is selling medical cannabis.",
-        "Convince Boots you need it, and you can buy it through the post"
+        "Marketers are rethinking advertising for the AI age.",
+        "Silicon Valley is well-placed to cash in"
       ],
       "vocab": [
         {
-          "w": "britain",
+          "w": "marketers",
           "cn": "（查词典）"
         },
         {
-          "w": "biggest",
+          "w": "rethinking",
           "cn": "（查词典）"
         },
         {
-          "w": "chemist",
+          "w": "advertising",
           "cn": "（查词典）"
         },
         {
-          "w": "selling",
+          "w": "silicon",
           "cn": "（查词典）"
         },
         {
-          "w": "medical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cannabis",
+          "w": "well-placed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/britain/2026/12/02/britains-biggest-chemist-is-selling-medical-cannabis",
+      "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "The cost of lower prices",
+      "title": "China’s local governments rely ever more…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/02/the-cost-of-lower-prices",
+      "intro": "原文：https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
       "sentences": [
-        "The cost of lower prices.",
-        "A handpicked article read aloud from the latest issue of The Economist"
+        "China’s local governments rely ever more on arbitrary fines.",
+        "Beijing finds it hard to curb their predatory behaviour"
       ],
       "vocab": [
         {
-          "w": "handpicked",
+          "w": "arbitrary",
+          "cn": "随意的；武断的"
+        },
+        {
+          "w": "governments",
           "cn": "（查词典）"
         },
         {
-          "w": "article",
+          "w": "beijing",
           "cn": "（查词典）"
         },
         {
-          "w": "economist",
+          "w": "predatory",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behaviour",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/02/the-cost-of-lower-prices",
+      "link": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
       "audio": ""
     }
   ]
