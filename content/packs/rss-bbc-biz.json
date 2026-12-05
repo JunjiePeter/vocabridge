@@ -1,36 +1,65 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-04",
+  "name": "BBC News · Business · 2026-12-05",
   "type": "passage",
-  "generatedAt": "2026-12-04T02:06:03.030Z",
+  "generatedAt": "2026-12-05T09:16:43.584Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Jensen Huang says AI chips were smuggled…",
+      "title": "Nvidia shares tumble and US markets slid…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.",
-        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "Nvidia shares tumble and US markets slide on ongoing AI concerns.",
+        "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
       ],
       "vocab": [
         {
-          "w": "intense",
-          "cn": "强烈的"
-        },
-        {
-          "w": "smuggled",
+          "w": "markets",
           "cn": "（查词典）"
         },
         {
-          "w": "bruising",
+          "w": "ongoing",
           "cn": "（查词典）"
         },
         {
-          "w": "hearing",
+          "w": "concerns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "several",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weighing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investors",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Trump defends Jensen Huang day after Nvi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress.",
+        "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      ],
+      "vocab": [
+        {
+          "w": "defends",
           "cn": "（查词典）"
         },
         {
@@ -38,155 +67,138 @@
           "cn": "（查词典）"
         },
         {
-          "w": "lawmakers",
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "powerful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protected",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-2",
-      "title": "The biggest revelations of Jensen Huang'…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The biggest revelations of Jensen Huang's week in Washington.",
-        "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revelations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "washington",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questioned",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
-      "title": "Number of billionaires hits record high,…",
+      "title": "Surprise 6,000 fall in US jobs in Novemb…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Number of billionaires hits record high, report says.",
-        "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
+        "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision.",
+        "Economists had expected the economy to add 90,000 in the month."
       ],
       "vocab": [
         {
-          "w": "billionaires",
+          "w": "surprise",
           "cn": "（查词典）"
         },
         {
-          "w": "combined",
+          "w": "november",
           "cn": "（查词典）"
         },
         {
-          "w": "world's",
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-4",
-      "title": "Three pairs of scissors? How to win at S…",
+      "title": "Wall Street to launch all-night share tr…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How to win at Secret Santa gifting.",
-        "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong."
+        "Wall Street to launch all-night share trading.",
+        "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
       ],
       "vocab": [
         {
-          "w": "gifting",
+          "w": "all-night",
           "cn": "（查词典）"
         },
         {
-          "w": "shoppers",
+          "w": "trading",
           "cn": "（查词典）"
         },
         {
-          "w": "thoughts",
+          "w": "exchanges",
           "cn": "（查词典）"
         },
         {
-          "w": "exchange",
+          "w": "tech-heavy",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-5",
-      "title": "Electricity grid operator boss resigns a…",
+      "title": "OECD upgrades UK growth outlook but says…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Electricity grid operator boss resigns as government backs fresh leadership.",
-        "The government says it supports the decision by Neso's board that fresh leadership was needed"
+        "OECD upgrades UK growth outlook but says inflation risks remain.",
+        "The research organisation says higher energy costs and weather volatility could undermine growth next year."
       ],
       "vocab": [
         {
-          "w": "electricity",
+          "w": "undermine",
+          "cn": "削弱"
+        },
+        {
+          "w": "upgrades",
           "cn": "（查词典）"
         },
         {
-          "w": "operator",
+          "w": "outlook",
           "cn": "（查词典）"
         },
         {
-          "w": "resigns",
+          "w": "inflation",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "research",
           "cn": "（查词典）"
         },
         {
-          "w": "leadership",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supports",
+          "w": "organisation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -228,113 +240,183 @@
     },
     {
       "id": "rss-bbc-biz-7",
-      "title": "Petrol prices fall 16p in November in bi…",
+      "title": "State pension and child maintenance site…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Petrol prices fall 16p in November in biggest monthly drop on record.",
-        "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran."
+        "State pension and child maintenance sites back online after cyber-attack.",
+        "Millions were affected by services being pulled offline, with officials slowly restoring systems."
       ],
       "vocab": [
         {
-          "w": "november",
+          "w": "pension",
+          "cn": "养老金"
+        },
+        {
+          "w": "maintenance",
           "cn": "（查词典）"
         },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "affected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Chancellor confirms £1.2bn miners' pensi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Chancellor confirms £1.2bn miners' pension cash move.",
+        "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\"."
+      ],
+      "vocab": [
+        {
+          "w": "pension",
+          "cn": "养老金"
+        },
+        {
+          "w": "chancellor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confirms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "miners'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "michelle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sherwood",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Silly, practical or thoughtful - what ma…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Silly, practical or thoughtful - what makes the best Secret Santa gift?.",
+        "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong."
+      ],
+      "vocab": [
+        {
+          "w": "practical",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thoughtful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shoppers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thoughts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exchange",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "The biggest revelations of Jensen Huang'…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The biggest revelations of Jensen Huang's week in Washington.",
+        "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+      ],
+      "vocab": [
         {
           "w": "biggest",
           "cn": "（查词典）"
         },
         {
-          "w": "monthly",
+          "w": "revelations",
           "cn": "（查词典）"
         },
         {
-          "w": "despite",
+          "w": "huang's",
           "cn": "（查词典）"
         },
         {
-          "w": "reduction",
+          "w": "washington",
           "cn": "（查词典）"
         },
         {
-          "w": "expensive",
+          "w": "questioned",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
-      "title": "China seeks to regulate relationships be…",
+      "id": "rss-bbc-biz-11",
+      "title": "Bitcoin hits two-year low over AI encryp…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "China seeks to regulate relationships between humans and robots.",
-        "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+        "Bitcoin hits two-year low over AI encryption fears.",
+        "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
       ],
       "vocab": [
         {
-          "w": "regulate",
-          "cn": "监管"
-        },
-        {
-          "w": "excessive",
-          "cn": "过多的"
-        },
-        {
-          "w": "relationships",
+          "w": "bitcoin",
           "cn": "（查词典）"
         },
         {
-          "w": "proposed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "falling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emotional",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Tech companies issue urgent call for adv…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tech companies issue urgent call for advanced security over AI threat.",
-        "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
-      ],
-      "vocab": [
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advanced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "calling",
+          "w": "two-year",
           "cn": "（查词典）"
         },
         {
@@ -342,134 +424,52 @@
           "cn": "（查词典）"
         },
         {
-          "w": "upgrades",
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisations",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Made in Chelsea's Jamie Laing: It took m…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility.",
-        "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand."
-      ],
-      "vocab": [
-        {
-          "w": "chelsea's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "credibility",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "kittens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "founder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shortcuts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "building",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Suspected China spy Alice Huang asked Je…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker.",
-        "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang."
-      ],
-      "vocab": [
-        {
-          "w": "suspected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmaker",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revelation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democratic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congressman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gregory",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Huang's Nvidia comeback sends troubling …",
+      "title": "Number of billionaires hits record high,…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Huang's Nvidia comeback sends troubling message to women, tech leaders say.",
-        "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month."
+        "Number of billionaires hits record high, banking giant says.",
+        "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
       ],
       "vocab": [
         {
-          "w": "huang's",
+          "w": "billionaires",
           "cn": "（查词典）"
         },
         {
-          "w": "comeback",
+          "w": "banking",
           "cn": "（查词典）"
         },
         {
-          "w": "troubling",
+          "w": "combined",
           "cn": "（查词典）"
         },
         {
-          "w": "message",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leaders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returned",
+          "w": "world's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

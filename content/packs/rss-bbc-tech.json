@@ -1,89 +1,126 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-04",
+  "name": "BBC News · Technology · 2026-12-05",
   "type": "passage",
-  "generatedAt": "2026-12-04T02:06:03.003Z",
+  "generatedAt": "2026-12-05T09:16:43.568Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "Why people see totally different social …",
+      "title": "Anthropic investor warns of 'human extin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Why people see totally different social media comments.",
-        "Why do Facebook and Instagram show different comments to different people and does it matter?"
+        "Anthropic investor warns of 'human extinction' threat from AI.",
+        "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
       ],
       "vocab": [
         {
-          "w": "totally",
+          "w": "regulate",
+          "cn": "监管"
+        },
+        {
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "different",
+          "w": "investor",
           "cn": "（查词典）"
         },
         {
-          "w": "comments",
+          "w": "extinction'",
           "cn": "（查词典）"
         },
         {
-          "w": "facebook",
+          "w": "billionaire",
           "cn": "（查词典）"
         },
         {
-          "w": "instagram",
+          "w": "co-founder",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-tech-2",
-      "title": "Jensen Huang says AI chips were smuggled…",
+      "title": "Meet the face behind a viral AI chatbot",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.",
-        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "Meet the face behind a viral AI chatbot.",
+        "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
       ],
       "vocab": [
         {
-          "w": "intense",
-          "cn": "强烈的"
-        },
-        {
-          "w": "smuggled",
+          "w": "chatbot",
           "cn": "（查词典）"
         },
         {
-          "w": "bruising",
+          "w": "modelled",
           "cn": "（查词典）"
         },
         {
-          "w": "hearing",
+          "w": "interactions",
           "cn": "（查词典）"
         },
         {
-          "w": "grilling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
+          "w": "million",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-tech-3",
+      "title": "Keep AI under human control or risk exti…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Keep AI under human control or risk extinction, Anthropic investor warns.",
+        "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+      ],
+      "vocab": [
+        {
+          "w": "control",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extinction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "billionaire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tallinn",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
       "title": "The biggest revelations of Jensen Huang'…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +161,249 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-5",
+      "title": "Nvidia shares tumble and US markets slid…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia shares tumble and US markets slide on ongoing AI concerns.",
+        "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+      ],
+      "vocab": [
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ongoing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "concerns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "several",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weighing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investors",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "Tech giants agree to 10 rules for AI dev…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tech giants agree to 10 rules for AI development after meeting with the King.",
+        "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
+      ],
+      "vocab": [
+        {
+          "w": "development",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dumfries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "principles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "responsibility",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "human-centred",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
+      "title": "Jensen Huang says AI chips were smuggled…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing.",
+        "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+      ],
+      "vocab": [
+        {
+          "w": "intense",
+          "cn": "强烈的"
+        },
+        {
+          "w": "smuggled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bruising",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hearing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grilling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-8",
+      "title": "Game companies told to do more to protec…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Game companies told to do more to protect children from loot boxes.",
+        "The government says agreements with game companies are not working, but stops short of legislation."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "agreements",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-9",
+      "title": "Bitcoin hits two-year low over AI encryp…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Bitcoin hits two-year low over AI encryption fears.",
+        "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
+      ],
+      "vocab": [
+        {
+          "w": "bitcoin",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "two-year",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "encryption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisations",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-10",
+      "title": "Why people see totally different social …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why people see totally different social media comments.",
+        "Why do Facebook and Instagram show different comments to different people and does it matter?"
+      ],
+      "vocab": [
+        {
+          "w": "totally",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "different",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facebook",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "instagram",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-11",
       "title": "China seeks to regulate relationships be…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +444,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-12",
       "title": "What is the threat to online security an…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -203,285 +482,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-6",
-      "title": "Tech companies issue urgent call for adv…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tech companies issue urgent call for advanced security over AI threat.",
-        "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
-      ],
-      "vocab": [
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advanced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "calling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "encryption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "upgrades",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "Hospitals, schools and power plants to b…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hospitals, schools and power plants to be banned from paying hacker ransoms.",
-        "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers."
-      ],
-      "vocab": [
-        {
-          "w": "infrastructure",
-          "cn": "基础设施"
-        },
-        {
-          "w": "hospitals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "schools",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ransoms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "publicly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "organisations",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Huang's Nvidia comeback sends troubling …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huang's Nvidia comeback sends troubling message to women, tech leaders say.",
-        "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month."
-      ],
-      "vocab": [
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comeback",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "troubling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "message",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leaders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returned",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "'It used to be against my morals': The y…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'It used to be against my morals': The young defence entrepreneurs.",
-        "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups."
-      ],
-      "vocab": [
-        {
-          "w": "morals'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "entrepreneurs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sparked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forming",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Canada warns some public websites may go…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Canada warns some public websites may go offline after AI cyber threats.",
-        "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions."
-      ],
-      "vocab": [
-        {
-          "w": "websites",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "offline",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breached",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "web-based",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "systems",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Republicans say Huang was evasive in tes…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal.",
-        "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
-      ],
-      "vocab": [
-        {
-          "w": "republicans",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evasive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'wilful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "blindness'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Universal Credit back online six days af…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Universal Credit back online six days after cyber attack hit DWP.",
-        "Millions of people lost access to online services following the cyber attack."
-      ],
-      "vocab": [
-        {
-          "w": "universal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

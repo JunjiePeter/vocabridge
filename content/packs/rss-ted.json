@@ -1,11 +1,52 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-04",
+  "name": "TED Talks · Daily · 2026-12-05",
   "type": "passage",
-  "generatedAt": "2026-12-04T02:06:03.630Z",
+  "generatedAt": "2026-12-05T09:16:44.487Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "A comedian's plan to break out of the al…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/georgeciveris",
+      "sentences": [
+        "In this quick-witted performance, comedian George Civeris offers his take on fixing American politics, breaking out of niche internet subcultures and getting back on the same page with your neighbors.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "quick-witted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "performance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comedian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "civeris",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/georgeciveris",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "The clean energy juggernaut you didn’t k…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -46,7 +87,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "How to build your support network | Raj …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -83,7 +124,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "How to squeeze all the juice out of reti…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -125,7 +166,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "How to build a reputation that gets you …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -167,7 +208,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Sunday Pick: Does your job title even ma…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -209,47 +250,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "How to weave a cultural legacy through s…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "\"I think of legacy as the weaving together of our stories passed on as a whole,\" says Haida storyteller Cohen Bradley.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "weaving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "together",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stories",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "storyteller",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bradley",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3"
     }
   ]
 }

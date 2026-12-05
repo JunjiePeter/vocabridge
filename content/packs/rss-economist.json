@@ -1,20 +1,201 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-04",
+  "name": "The Economist · Latest · 2026-12-05",
   "type": "passage",
-  "generatedAt": "2026-12-04T02:06:03.117Z",
+  "generatedAt": "2026-12-05T09:16:43.719Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Jensen Huang’s testimony will not get Co…",
+      "title": "Can ultra-processed foods be healthy?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
       "sentences": [
-        "Jensen Huang’s testimony will not get Congress off his back.",
-        "Nvidia’s boss fails to settle lawmakers’ doubts"
+        "Can ultra-processed foods be healthy?.",
+        "A new definition from the American government clarifies how"
+      ],
+      "vocab": [
+        {
+          "w": "ultra-processed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "healthy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "definition",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clarifies",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Can Congress get its act together?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+      "sentences": [
+        "Our weekly podcast on America.",
+        "This week, the potential for bipartisanship in Washington"
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bipartisanship",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "washington",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Well Informed newsletter: examining the …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+      "sentences": [
+        "Everyone agrees that exercise is good for you.",
+        "But Tim Cross, our senior science writer, asks whether you can overdo it"
+      ],
+      "vocab": [
+        {
+          "w": "everyone",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exercise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whether",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Will the UN’s next leader be its last?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+      "sentences": [
+        "Will the UN’s next leader be its last?.",
+        "With the old world order crumbling, the choice of secretary-general has never felt more consequential"
+      ],
+      "vocab": [
+        {
+          "w": "crumbling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary-general",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consequential",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Gadi willing: a new Israeli government?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
+      "sentences": [
+        "Gadi willing: a new Israeli government?.",
+        "Also on the daily podcast: Asia’s AI optimism and sumo in America"
+      ],
+      "vocab": [
+        {
+          "w": "willing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "israeli",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "optimism",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Jensen Huang’s testimony raises tricky n…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
+      "sentences": [
+        "Jensen Huang’s testimony raises tricky new questions for Nvidia.",
+        "The tech boss failed to settle lawmakers’ doubts"
       ],
       "vocab": [
         {
@@ -22,7 +203,7 @@
           "cn": "（查词典）"
         },
         {
-          "w": "congress",
+          "w": "questions",
           "cn": "（查词典）"
         },
         {
@@ -30,11 +211,11 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-will-not-get-congress-off-his-back",
+      "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-7",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -55,7 +236,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-8",
       "title": "The art of the auctioneer",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -96,20 +277,20 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
-      "title": "Russia strikes Ukraine’s cities because …",
+      "id": "rss-economist-9",
+      "title": "Russia, failing on the front lines, hits…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures",
+      "intro": "原文：https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
       "sentences": [
-        "Russia strikes Ukraine’s cities because of front-line failures.",
+        "Russia, failing on the front lines, hits Ukraine’s cities instead.",
         "Pressure for Ukraine to respond in kind is growing"
       ],
       "vocab": [
         {
-          "w": "strikes",
+          "w": "failing",
           "cn": "（查词典）"
         },
         {
@@ -117,11 +298,7 @@
           "cn": "（查词典）"
         },
         {
-          "w": "front-line",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "failures",
+          "w": "instead",
           "cn": "（查词典）"
         },
         {
@@ -131,13 +308,17 @@
         {
           "w": "respond",
           "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures",
+      "link": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-10",
       "title": "The best TV series of 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -166,7 +347,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-11",
       "title": "The contradictions of Mario Vargas Llosa",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -207,7 +388,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-12",
       "title": "A father of international relations is a…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -241,191 +422,6 @@
         }
       ],
       "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Should you consider checking yourself in…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
-      "sentences": [
-        "Centres to treat online addictions are becoming more popular.",
-        "Here is what really happens on the inside"
-      ],
-      "vocab": [
-        {
-          "w": "centres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "addictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "popular",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happens",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/03/should-you-consider-checking-yourself-into-tech-rehab",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Lessons for boards from Nvidia and Berks…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
-      "sentences": [
-        "Lessons for boards from Nvidia and Berkshire Hathaway.",
-        "Structure, tenure and liability can all shore up independent-mindedness"
-      ],
-      "vocab": [
-        {
-          "w": "lessons",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "berkshire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hathaway",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "structure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "liability",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "independent-mindedness",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "What Bill Gates expects from AI",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-      "sentences": [
-        "What Bill Gates expects from AI.",
-        "An interview with Microsoft’s co-founder"
-      ],
-      "vocab": [
-        {
-          "w": "expects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interview",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "microsoft",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founder",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Marketers are rethinking advertising for…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
-      "sentences": [
-        "Marketers are rethinking advertising for the AI age.",
-        "Silicon Valley is well-placed to cash in"
-      ],
-      "vocab": [
-        {
-          "w": "marketers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rethinking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advertising",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "silicon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "well-placed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "China’s local governments rely ever more…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-      "sentences": [
-        "China’s local governments rely ever more on arbitrary fines.",
-        "Beijing finds it hard to curb their predatory behaviour"
-      ],
-      "vocab": [
-        {
-          "w": "arbitrary",
-          "cn": "随意的；武断的"
-        },
-        {
-          "w": "governments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beijing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predatory",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "behaviour",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
       "audio": ""
     }
   ]
