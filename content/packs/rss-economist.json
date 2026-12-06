@@ -1,11 +1,126 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-05",
+  "name": "The Economist · Latest · 2026-12-06",
   "type": "passage",
-  "generatedAt": "2026-12-05T09:16:43.719Z",
+  "generatedAt": "2026-12-06T08:59:33.969Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Checks and Balance newsletter: Congress …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
+      "sentences": [
+        "Checks and Balance newsletter: Congress has stirred to life.",
+        "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill"
+      ],
+      "vocab": [
+        {
+          "w": "balance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stirred",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charlotte",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assertiveness",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Plot Twist newsletter: How to tell the s…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
+      "sentences": [
+        "Plot Twist newsletter: How to tell the story of a city.",
+        "Rachel Lloyd, our Deputy culture editor, explores how to capture a bustling city in vitrines and wall texts"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "culture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explores",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bustling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vitrines",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The mis-education of Lauren Southern",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
+      "sentences": [
+        "The mis-education of Lauren Southern.",
+        "How does a woman get radicalised into the manosphere?"
+      ],
+      "vocab": [
+        {
+          "w": "mis-education",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "southern",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "radicalised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "manosphere",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
       "title": "Can ultra-processed foods be healthy?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +161,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-5",
       "title": "Can Congress get its act together?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +198,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-6",
       "title": "Well Informed newsletter: examining the …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +231,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-7",
       "title": "Will the UN’s next leader be its last?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -145,7 +260,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-8",
       "title": "Gadi willing: a new Israeli government?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +301,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-9",
       "title": "Jensen Huang’s testimony raises tricky n…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -215,7 +330,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-10",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -236,7 +351,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-11",
       "title": "The art of the auctioneer",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -277,7 +392,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-12",
       "title": "Russia, failing on the front lines, hits…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -315,113 +430,6 @@
         }
       ],
       "link": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "The best TV series of 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
-      "sentences": [
-        "The best TV series of 2026.",
-        "The year’s top shows include some familiar titles—and some unexpected ones"
-      ],
-      "vocab": [
-        {
-          "w": "include",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "familiar",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unexpected",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/03/the-best-tv-series-of-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "The contradictions of Mario Vargas Llosa",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
-      "sentences": [
-        "The contradictions of Mario Vargas Llosa.",
-        "A new biography is revealing about the novelist’s life and work, but wrongheaded about his politics"
-      ],
-      "vocab": [
-        {
-          "w": "contradictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biography",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revealing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "novelist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wrongheaded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/03/the-contradictions-of-mario-vargas-llosa",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "A father of international relations is a…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
-      "sentences": [
-        "A father of international relations is as relevant today as ever.",
-        "A new book looking at Hans Morgenthau’s life and legacy is timely"
-      ],
-      "vocab": [
-        {
-          "w": "relevant",
-          "cn": "相关的"
-        },
-        {
-          "w": "international",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "looking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "morgenthau",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
       "audio": ""
     }
   ]

@@ -1,93 +1,213 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-05",
+  "name": "BBC News · Business · 2026-12-06",
   "type": "passage",
-  "generatedAt": "2026-12-05T09:16:43.584Z",
+  "generatedAt": "2026-12-06T08:59:33.803Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Nvidia shares tumble and US markets slid…",
+      "title": "Do you need a back-up bank account? Why …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Nvidia shares tumble and US markets slide on ongoing AI concerns.",
-        "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+        "Do you need a back-up bank account?",
+        "Why millions of people already have one.",
+        "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
       ],
       "vocab": [
         {
-          "w": "markets",
+          "w": "back-up",
           "cn": "（查词典）"
         },
         {
-          "w": "ongoing",
+          "w": "account",
           "cn": "（查词典）"
         },
         {
-          "w": "concerns",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "several",
+          "w": "already",
           "cn": "（查词典）"
         },
         {
-          "w": "weighing",
+          "w": "putting",
           "cn": "（查词典）"
         },
         {
-          "w": "investors",
+          "w": "budgeting",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "Trump defends Jensen Huang day after Nvi…",
+      "title": "Keep AI under human control or risk exti…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress.",
-        "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+        "Keep AI under human control or risk extinction, Anthropic investor warns.",
+        "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
       ],
       "vocab": [
         {
-          "w": "defends",
+          "w": "control",
           "cn": "（查词典）"
         },
         {
-          "w": "grilling",
+          "w": "extinction",
           "cn": "（查词典）"
         },
         {
-          "w": "congress",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "president",
+          "w": "investor",
           "cn": "（查词典）"
         },
         {
-          "w": "powerful",
+          "w": "billionaire",
           "cn": "（查词典）"
         },
         {
-          "w": "protected",
+          "w": "tallinn",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
+      "title": "Two British men freed after 18 years in …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Two British men freed after 18 years in Dubai prison.",
+        "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention"
+      ],
+      "vocab": [
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cornelius",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "completed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "original",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentences",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Warren Buffett made billions - here's wh…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Warren Buffett made billions - here's what you can learn from his approach to money.",
+        "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
+      ],
+      "vocab": [
+        {
+          "w": "buffett",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "billions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approach",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ordinary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buffett's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Huang said 'I do not recall' and 'I don'…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony.",
+        "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+      ],
+      "vocab": [
+        {
+          "w": "recall'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "closed-door",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "released",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "transcripts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
       "title": "Surprise 6,000 fall in US jobs in Novemb…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +248,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-7",
       "title": "Wall Street to launch all-night share tr…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -161,85 +281,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "OECD upgrades UK growth outlook but says…",
+      "id": "rss-bbc-biz-8",
+      "title": "Nvidia shares tumble and US markets slid…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "OECD upgrades UK growth outlook but says inflation risks remain.",
-        "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+        "Nvidia shares tumble and US markets slide on ongoing AI concerns.",
+        "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
       ],
       "vocab": [
         {
-          "w": "undermine",
-          "cn": "削弱"
-        },
-        {
-          "w": "upgrades",
+          "w": "markets",
           "cn": "（查词典）"
         },
         {
-          "w": "outlook",
+          "w": "ongoing",
           "cn": "（查词典）"
         },
         {
-          "w": "inflation",
+          "w": "concerns",
           "cn": "（查词典）"
         },
         {
-          "w": "research",
+          "w": "several",
           "cn": "（查词典）"
         },
         {
-          "w": "organisation",
+          "w": "weighing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investors",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Why people see totally different social …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why people see totally different social media comments.",
-        "Why do Facebook and Instagram show different comments to different people and does it matter?"
-      ],
-      "vocab": [
-        {
-          "w": "totally",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "different",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facebook",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instagram",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-9",
       "title": "State pension and child maintenance site…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +363,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-10",
+      "title": "OECD upgrades UK growth outlook but says…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "OECD upgrades UK growth outlook but says inflation risks remain.",
+        "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+      ],
+      "vocab": [
+        {
+          "w": "undermine",
+          "cn": "削弱"
+        },
+        {
+          "w": "upgrades",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outlook",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "research",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
       "title": "Chancellor confirms £1.2bn miners' pensi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -321,7 +445,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
+      "id": "rss-bbc-biz-12",
       "title": "Silly, practical or thoughtful - what ma…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -355,121 +479,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "The biggest revelations of Jensen Huang'…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The biggest revelations of Jensen Huang's week in Washington.",
-        "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revelations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "washington",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questioned",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Bitcoin hits two-year low over AI encryp…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Bitcoin hits two-year low over AI encryption fears.",
-        "Some of the world's biggest tech firms have urged organisations to update their encryption systems."
-      ],
-      "vocab": [
-        {
-          "w": "bitcoin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "two-year",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "encryption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "organisations",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Number of billionaires hits record high,…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Number of billionaires hits record high, banking giant says.",
-        "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
-      ],
-      "vocab": [
-        {
-          "w": "billionaires",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "banking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "combined",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

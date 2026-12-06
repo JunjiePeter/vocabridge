@@ -1,81 +1,73 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-05",
+  "name": "BBC News · Technology · 2026-12-06",
   "type": "passage",
-  "generatedAt": "2026-12-05T09:16:43.568Z",
+  "generatedAt": "2026-12-06T08:59:33.773Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "Anthropic investor warns of 'human extin…",
+      "title": "Hits, misses and hidden gems - the games…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Anthropic investor warns of 'human extinction' threat from AI.",
-        "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
+        "Hits, misses and hidden gems - the games that made 2026.",
+        "These are the games that caught our attention, and what they told us about the wider video game industry."
       ],
       "vocab": [
         {
-          "w": "regulate",
-          "cn": "监管"
+          "w": "attention",
+          "cn": "（查词典）"
         },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "OpenAI and Anthropic say their discovery…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "OpenAI and Anthropic say their discovery prompted US encryption warning.",
+        "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
+      ],
+      "vocab": [
         {
           "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "investor",
+          "w": "discovery",
           "cn": "（查词典）"
         },
         {
-          "w": "extinction'",
+          "w": "prompted",
           "cn": "（查词典）"
         },
         {
-          "w": "billionaire",
+          "w": "encryption",
           "cn": "（查词典）"
         },
         {
-          "w": "co-founder",
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "identified",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-2",
-      "title": "Meet the face behind a viral AI chatbot",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meet the face behind a viral AI chatbot.",
-        "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
-      ],
-      "vocab": [
-        {
-          "w": "chatbot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "modelled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interactions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -121,6 +113,80 @@
     },
     {
       "id": "rss-bbc-tech-4",
+      "title": "Anthropic investor warns of 'human extin…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic investor warns of 'human extinction' threat from AI.",
+        "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
+      ],
+      "vocab": [
+        {
+          "w": "regulate",
+          "cn": "监管"
+        },
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extinction'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "billionaire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "co-founder",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Meet the face behind a viral AI chatbot",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meet the face behind a viral AI chatbot.",
+        "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
+      ],
+      "vocab": [
+        {
+          "w": "chatbot",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "modelled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interactions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "million",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
       "title": "The biggest revelations of Jensen Huang'…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "Nvidia shares tumble and US markets slid…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Tech giants agree to 10 rules for AI dev…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -243,7 +309,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "Jensen Huang says AI chips were smuggled…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -284,7 +350,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "Game companies told to do more to protec…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -325,7 +391,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "Bitcoin hits two-year low over AI encryp…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -366,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "Why people see totally different social …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -400,88 +466,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "China seeks to regulate relationships be…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "China seeks to regulate relationships between humans and robots.",
-        "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
-      ],
-      "vocab": [
-        {
-          "w": "regulate",
-          "cn": "监管"
-        },
-        {
-          "w": "excessive",
-          "cn": "过多的"
-        },
-        {
-          "w": "relationships",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "proposed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "falling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emotional",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "What is the threat to online security an…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "What is the threat to online security and how worried should we be?.",
-        "The US government warns firms should upgrade their cyber-security in response to advances in technology."
-      ],
-      "vocab": [
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worried",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "upgrade",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "response",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

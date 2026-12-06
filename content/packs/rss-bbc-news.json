@@ -1,69 +1,36 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-05",
+  "name": "BBC News · Top Stories · 2026-12-06",
   "type": "passage",
-  "generatedAt": "2026-12-05T09:16:43.554Z",
+  "generatedAt": "2026-12-06T08:59:33.630Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Keep AI under human control or risk exti…",
+      "title": "US military executes Fort Hood attacker …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Keep AI under human control or risk extinction, Anthropic investor warns.",
-        "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+        "US military executes Fort Hood attacker by firing squad.",
+        "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
       ],
       "vocab": [
         {
-          "w": "control",
+          "w": "military",
           "cn": "（查词典）"
         },
         {
-          "w": "extinction",
+          "w": "executes",
           "cn": "（查词典）"
         },
         {
-          "w": "anthropic",
+          "w": "attacker",
           "cn": "（查词典）"
         },
         {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tallinn",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Heart surgeon linked to seven patient de…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Heart surgeon linked to seven patient deaths sacked by NHS.",
-        "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
-      ],
-      "vocab": [
-        {
-          "w": "surgeon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "patient",
+          "w": "execution",
           "cn": "（查词典）"
         },
         {
@@ -71,155 +38,28 @@
           "cn": "（查词典）"
         },
         {
-          "w": "operations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "skilled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "perform",
+          "w": "subject",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-3",
-      "title": "Huang said 'I do not recall' and 'I don'…",
+      "id": "rss-bbc-news-2",
+      "title": "BBC speaks to journalist who witnessed F…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony.",
-        "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+        "BBC speaks to journalist who witnessed Fort Hood firing squad execution.",
+        "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
       ],
       "vocab": [
         {
-          "w": "recall'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "closed-door",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "transcripts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Five killed and foreign hostages seized …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Five killed and foreign hostages seized in militant attack on Pakistan mine.",
-        "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
-      ],
-      "vocab": [
-        {
-          "w": "foreign",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hostages",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "militant",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pakistan",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "africans",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Pilot rescued after US fighter jet downe…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pilot rescued after US fighter jet downed in Strait of Hormuz.",
-        "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-      ],
-      "vocab": [
-        {
-          "w": "rescued",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fighter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exactly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happened",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "'There's no way to prepare': The America…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'There's no way to prepare': The Americans who have witnessed firing squad executions.",
-        "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
-      ],
-      "vocab": [
-        {
-          "w": "'there's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prepare'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "americans",
+          "w": "journalist",
           "cn": "（查词典）"
         },
         {
@@ -227,241 +67,380 @@
           "cn": "（查词典）"
         },
         {
-          "w": "executions",
+          "w": "execution",
           "cn": "（查词典）"
         },
         {
-          "w": "attacker's",
+          "w": "executed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unarmed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Adding BBC licence fee to streaming subs…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch.",
+        "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation."
+      ],
+      "vocab": [
+        {
+          "w": "licence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streaming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "subscriptions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "badenoch",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conservative",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "calling",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Hamas military chief killed in overnight…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hamas military chief killed in overnight Gaza strike, says IDF.",
+        "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+      ],
+      "vocab": [
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overnight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hamas's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Two British men freed after 18 years in …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Two British men freed after 18 years in Dubai prison.",
+        "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention"
+      ],
+      "vocab": [
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cornelius",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "completed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "original",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentences",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "King and Queen reveal 2026 Christmas car…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "King and Queen reveal 2026 Christmas card.",
+        "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony."
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "photograph",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trooping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "camilla",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buckingham",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Meet the face behind a viral AI chatbot",
+      "title": "I let an AI agent organise my life and i…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Meet the face behind a viral AI chatbot.",
-        "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
+        "Could an AI agent make me feel like a Zen master of life admin?",
+        "For one month, I gave it access to my tech and data to see what would happen."
       ],
-      "vocab": [
-        {
-          "w": "chatbot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "modelled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "vocab": [],
+      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "15 pop culture moments that defined 2026…",
+      "title": "Hits, misses and hidden gems - the games…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham.",
-        "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months."
+        "Hits, misses and hidden gems - the games that made 2026.",
+        "These are the games that caught our attention, and what they told us about the wider video game industry."
       ],
       "vocab": [
         {
-          "w": "culture",
+          "w": "attention",
           "cn": "（查词典）"
         },
         {
-          "w": "moments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defined",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "brooklyn",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beckham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "binface",
+          "w": "industry",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "She spent millions on her ex-husband and…",
+      "title": "Jensen Huang's Senate grilling may be ju…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "She spent millions on her ex-husband and his family - then they brutally killed her.",
-        "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+        "Big Tech allied itself with Trump's Republicans.",
+        "Soon, the Democrats will control Congress - and executives are rethinking"
       ],
       "vocab": [
         {
-          "w": "millions",
+          "w": "trump's",
           "cn": "（查词典）"
         },
         {
-          "w": "ex-husband",
+          "w": "republicans",
           "cn": "（查词典）"
         },
         {
-          "w": "brutally",
+          "w": "democrats",
           "cn": "（查词典）"
         },
         {
-          "w": "notorious",
+          "w": "control",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executives",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "The air in our city is now so toxic, we …",
+      "title": "The battle to boost children's speaking …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The air in our city is now so toxic, we limit our three-year-old's time outside.",
-        "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
+        "The battle to boost children's speaking skills in the age of screens.",
+        "The government says oracy should be the foundation of every lesson in English schools."
       ],
       "vocab": [
         {
-          "w": "three-year-old's",
+          "w": "children's",
           "cn": "（查词典）"
         },
         {
-          "w": "outside",
+          "w": "speaking",
           "cn": "（查词典）"
         },
         {
-          "w": "protect",
+          "w": "screens",
           "cn": "（查词典）"
         },
         {
-          "w": "delhi's",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "rewritten",
+          "w": "foundation",
           "cn": "（查词典）"
         },
         {
-          "w": "everyday",
+          "w": "english",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Warren Buffett made billions - here's wh…",
+      "title": "Why 'housefishing' is making it harder f…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Warren Buffett made billions - here's what you can learn from his approach to money.",
-        "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
+        "Why 'housefishing' is making it harder for renters in New York to find a home.",
+        "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
       ],
       "vocab": [
         {
-          "w": "buffett",
+          "w": "'housefishing'",
           "cn": "（查词典）"
         },
         {
-          "w": "billions",
+          "w": "renters",
           "cn": "（查词典）"
         },
         {
-          "w": "approach",
+          "w": "listings",
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "manhattan",
           "cn": "（查词典）"
         },
         {
-          "w": "ordinary",
+          "w": "zillow-owned",
           "cn": "（查词典）"
         },
         {
-          "w": "buffett's",
+          "w": "streeteasy",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "New questions raised by BBC investigatio…",
+      "title": "Watch: What we know about attack on Paki…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New questions raised by BBC investigation into couple's limoncello poisoning deaths.",
-        "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
+        "Watch: What we know about attack on Pakistan mine.",
+        "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
       ],
       "vocab": [
         {
-          "w": "questions",
+          "w": "pakistan",
           "cn": "（查词典）"
         },
         {
-          "w": "investigation",
+          "w": "foreign",
           "cn": "（查词典）"
         },
         {
-          "w": "couple's",
+          "w": "nationals",
           "cn": "（查词典）"
         },
         {
-          "w": "limoncello",
+          "w": "pakistanis",
           "cn": "（查词典）"
         },
         {
-          "w": "poisoning",
+          "w": "militant",
           "cn": "（查词典）"
         },
         {
-          "w": "otteson",
+          "w": "project",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

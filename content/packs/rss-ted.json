@@ -1,11 +1,94 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-05",
+  "name": "TED Talks · Daily · 2026-12-06",
   "type": "passage",
-  "generatedAt": "2026-12-05T09:16:44.487Z",
+  "generatedAt": "2026-12-06T08:59:34.798Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Sunday Pick: Laverne Cox | from Design M…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://ted.com/podcasts",
+      "sentences": [
+        "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time.",
+        "Listen to more Design Matters at https://link.mgln.ai/nH7Uim Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "advocate",
+          "cn": "倡导；倡导者"
+        },
+        {
+          "w": "laverne",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "groundbreaking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emmy-winning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "producer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defining",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "AI broke cybersecurity — can it fix it? …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/mikkohypponen",
+      "sentences": [
+        "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "cybersecurity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researcher",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hypponen",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "privacy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/mikkohypponen",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "A comedian's plan to break out of the al…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -46,7 +129,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "The clean energy juggernaut you didn’t k…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -87,7 +170,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "How to build your support network | Raj …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -124,7 +207,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "How to squeeze all the juice out of reti…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -164,92 +247,6 @@
       ],
       "link": "https://audiocollective.ted.com/",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "How to build a reputation that gets you …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/StephenOommen",
-      "sentences": [
-        "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way.",
-        "So how do you get one?",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "referral",
-          "cn": "内推"
-        },
-        {
-          "w": "filters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resumes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inboxes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "personal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/StephenOommen",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Sunday Pick: Does your job title even ma…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company.",
-        "But how much do titles really matter?",
-        "According to Gokul Rajaram , not much at all.",
-        "Gokul is known in the tech industry as an exceptional product leader, but he’s also an expert at picking great companies to work for.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "looking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reevaluating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "position",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "determines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rajaram",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3"
     }
   ]
 }
