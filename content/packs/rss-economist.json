@@ -1,11 +1,184 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-06",
+  "name": "The Economist · Latest · 2026-12-07",
   "type": "passage",
-  "generatedAt": "2026-12-06T08:59:33.969Z",
+  "generatedAt": "2026-12-07T09:59:12.087Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Why a President Marine Le Pen could crip…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+      "sentences": [
+        "Why a President Marine Le Pen could cripple the EU.",
+        "The leader of France’s populist right thinks Europe is a tool of Germany"
+      ],
+      "vocab": [
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cripple",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "populist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "germany",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "The stock market has become impossible t…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "sentences": [
+        "The stock market has become impossible to value.",
+        "Soaring earnings are confounding the usual gauges"
+      ],
+      "vocab": [
+        {
+          "w": "impossible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "soaring",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "earnings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confounding",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "China’s mighty oil majors have had a rol…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+      "sentences": [
+        "China’s mighty oil majors have had a rollercoaster year.",
+        "PetroChina and Sinopec are now riding high."
+      ],
+      "vocab": [
+        {
+          "w": "rollercoaster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "petrochina",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sinopec",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Americans, anxious about costs, are spen…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+      "sentences": [
+        "Consumers say living standards were better in the past.",
+        "Their choices suggest something different"
+      ],
+      "vocab": [
+        {
+          "w": "consumers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "standards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "choices",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "something",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "different",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "India’s lawmakers have just made things …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
+      "sentences": [
+        "India’s lawmakers have just made things worse.",
+        "An overhaul of parliament will weaken the country’s democracy"
+      ],
+      "vocab": [
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overhaul",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "parliament",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democracy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
       "title": "Checks and Balance newsletter: Congress …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +219,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-7",
       "title": "Plot Twist newsletter: How to tell the s…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +260,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-8",
       "title": "The mis-education of Lauren Southern",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +293,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-9",
       "title": "Can ultra-processed foods be healthy?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +334,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-10",
       "title": "Can Congress get its act together?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -198,7 +371,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-11",
       "title": "Well Informed newsletter: examining the …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -231,7 +404,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-12",
       "title": "Will the UN’s next leader be its last?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -257,179 +430,6 @@
         }
       ],
       "link": "https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Gadi willing: a new Israeli government?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
-      "sentences": [
-        "Gadi willing: a new Israeli government?.",
-        "Also on the daily podcast: Asia’s AI optimism and sumo in America"
-      ],
-      "vocab": [
-        {
-          "w": "willing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "israeli",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "optimism",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/04/gadi-willing-a-new-israeli-government",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Jensen Huang’s testimony raises tricky n…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-      "sentences": [
-        "Jensen Huang’s testimony raises tricky new questions for Nvidia.",
-        "The tech boss failed to settle lawmakers’ doubts"
-      ],
-      "vocab": [
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Our recommendations this week go back in time"
-      ],
-      "vocab": [
-        {
-          "w": "recommendations",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/03/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "The art of the auctioneer",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, where culture meets capitalism"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "capitalism",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/03/the-art-of-the-auctioneer",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Russia, failing on the front lines, hits…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
-      "sentences": [
-        "Russia, failing on the front lines, hits Ukraine’s cities instead.",
-        "Pressure for Ukraine to respond in kind is growing"
-      ],
-      "vocab": [
-        {
-          "w": "failing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instead",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pressure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "respond",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/12/03/russia-failing-on-the-front-lines-hits-ukraines-cities-instead",
       "audio": ""
     }
   ]

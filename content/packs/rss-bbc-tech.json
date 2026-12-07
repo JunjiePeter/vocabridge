@@ -1,11 +1,53 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-06",
+  "name": "BBC News · Technology · 2026-12-07",
   "type": "passage",
-  "generatedAt": "2026-12-06T08:59:33.773Z",
+  "generatedAt": "2026-12-07T09:59:11.953Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "India wants to be a chip powerhouse. Wha…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "India wants to be a chip powerhouse.",
+        "What's standing in its way?.",
+        "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+      ],
+      "vocab": [
+        {
+          "w": "powerhouse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "standing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
       "title": "Hits, misses and hidden gems - the games…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -30,7 +72,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-3",
       "title": "OpenAI and Anthropic say their discovery…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -71,7 +113,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-4",
       "title": "Keep AI under human control or risk exti…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -112,7 +154,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-5",
       "title": "Anthropic investor warns of 'human extin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -153,7 +195,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-6",
       "title": "Meet the face behind a viral AI chatbot",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +228,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-7",
       "title": "The biggest revelations of Jensen Huang'…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -227,7 +269,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-8",
       "title": "Nvidia shares tumble and US markets slid…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -268,7 +310,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-9",
       "title": "Tech giants agree to 10 rules for AI dev…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -309,7 +351,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-10",
       "title": "Jensen Huang says AI chips were smuggled…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -350,7 +392,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-11",
       "title": "Game companies told to do more to protec…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -391,7 +433,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-11",
+      "id": "rss-bbc-tech-12",
       "title": "Bitcoin hits two-year low over AI encryp…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -429,43 +471,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Why people see totally different social …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why people see totally different social media comments.",
-        "Why do Facebook and Instagram show different comments to different people and does it matter?"
-      ],
-      "vocab": [
-        {
-          "w": "totally",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "different",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facebook",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instagram",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

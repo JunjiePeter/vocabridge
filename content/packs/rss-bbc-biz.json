@@ -1,11 +1,254 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-06",
+  "name": "BBC News · Business · 2026-12-07",
   "type": "passage",
-  "generatedAt": "2026-12-06T08:59:33.803Z",
+  "generatedAt": "2026-12-07T09:59:11.971Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "New 23-hour-a-day Wall Street trading ki…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "New 23-hour-a-day Wall Street trading kicks off in Asia.",
+        "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+      ],
+      "vocab": [
+        {
+          "w": "-hour-a-day",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trading",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investors",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "financial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "working",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Warning ticket prices will rise if more …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Warning ticket prices will rise if more budget airlines collapse.",
+        "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict."
+      ],
+      "vocab": [
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airlines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collapse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sustained",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "triggered",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Three ways to spend less this December",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Three ways to spend less this December.",
+        "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
+      ],
+      "vocab": [
+        {
+          "w": "december",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sticking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doesn't",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "missing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spending",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "India wants to be a chip powerhouse. Wha…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "India wants to be a chip powerhouse.",
+        "What's standing in its way?.",
+        "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+      ],
+      "vocab": [
+        {
+          "w": "powerhouse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "standing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Business secretary warns against laws to…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Business secretary warns against laws to slow AI development.",
+        "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      ],
+      "vocab": [
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "development",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jonathan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reynolds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "blocking",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Jensen Huang's Senate grilling may be ju…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Big Tech allied itself with Trump's Republicans.",
+        "Soon, the Democrats will control Congress - and executives are rethinking"
+      ],
+      "vocab": [
+        {
+          "w": "trump's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "republicans",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "control",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executives",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
       "title": "Do you need a back-up bank account? Why …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -47,48 +290,81 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "Keep AI under human control or risk exti…",
+      "id": "rss-bbc-biz-8",
+      "title": "The powerful figures and detail behind M…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Keep AI under human control or risk extinction, Anthropic investor warns.",
-        "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+        "The powerful figures and detail behind Man City deception - over 958 pages.",
+        "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
       ],
       "vocab": [
         {
-          "w": "control",
+          "w": "powerful",
           "cn": "（查词典）"
         },
         {
-          "w": "extinction",
+          "w": "figures",
           "cn": "（查词典）"
         },
         {
-          "w": "anthropic",
+          "w": "deception",
           "cn": "（查词典）"
         },
         {
-          "w": "investor",
+          "w": "judgement",
           "cn": "（查词典）"
         },
         {
-          "w": "billionaire",
+          "w": "independent",
           "cn": "（查词典）"
         },
         {
-          "w": "tallinn",
+          "w": "commission",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-9",
+      "title": "Tax rises force distilleries to change h…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tax rises force distilleries to change how they work.",
+        "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February."
+      ],
+      "vocab": [
+        {
+          "w": "distilleries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warwickshire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "distillers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "february",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
       "title": "Two British men freed after 18 years in …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -97,7 +373,7 @@
       "intro": "原文：https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
         "Two British men freed after 18 years in Dubai prison.",
-        "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention"
+        "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
       ],
       "vocab": [
         {
@@ -117,11 +393,11 @@
           "cn": "（查词典）"
         },
         {
-          "w": "original",
+          "w": "sentences",
           "cn": "（查词典）"
         },
         {
-          "w": "sentences",
+          "w": "authorities",
           "cn": "（查词典）"
         }
       ],
@@ -129,7 +405,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-11",
       "title": "Warren Buffett made billions - here's wh…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -170,85 +446,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "Huang said 'I do not recall' and 'I don'…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony.",
-        "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
-      ],
-      "vocab": [
-        {
-          "w": "recall'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "closed-door",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "transcripts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Surprise 6,000 fall in US jobs in Novemb…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision.",
-        "Economists had expected the economy to add 90,000 in the month."
-      ],
-      "vocab": [
-        {
-          "w": "surprise",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "november",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-12",
       "title": "Wall Street to launch all-night share tr…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -278,207 +476,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Nvidia shares tumble and US markets slid…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia shares tumble and US markets slide on ongoing AI concerns.",
-        "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-      ],
-      "vocab": [
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ongoing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "several",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weighing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investors",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "State pension and child maintenance site…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "State pension and child maintenance sites back online after cyber-attack.",
-        "Millions were affected by services being pulled offline, with officials slowly restoring systems."
-      ],
-      "vocab": [
-        {
-          "w": "pension",
-          "cn": "养老金"
-        },
-        {
-          "w": "maintenance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attack",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "affected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "OECD upgrades UK growth outlook but says…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "OECD upgrades UK growth outlook but says inflation risks remain.",
-        "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-      ],
-      "vocab": [
-        {
-          "w": "undermine",
-          "cn": "削弱"
-        },
-        {
-          "w": "upgrades",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outlook",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "research",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "organisation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Chancellor confirms £1.2bn miners' pensi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Chancellor confirms £1.2bn miners' pension cash move.",
-        "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\"."
-      ],
-      "vocab": [
-        {
-          "w": "pension",
-          "cn": "养老金"
-        },
-        {
-          "w": "chancellor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confirms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "miners'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "michelle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sherwood",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Silly, practical or thoughtful - what ma…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Silly, practical or thoughtful - what makes the best Secret Santa gift?.",
-        "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong."
-      ],
-      "vocab": [
-        {
-          "w": "practical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thoughtful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thoughts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchange",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
