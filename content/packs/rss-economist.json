@@ -1,324 +1,263 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-07",
+  "name": "The Economist · Latest · 2026-12-08",
   "type": "passage",
-  "generatedAt": "2026-12-07T09:59:12.087Z",
+  "generatedAt": "2026-12-08T11:56:19.465Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Why a President Marine Le Pen could crip…",
+      "title": "How to tame your dragon: out-making Chin…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/how-to-tame-your-dragon-out-making-china",
       "sentences": [
-        "Why a President Marine Le Pen could cripple the EU.",
-        "The leader of France’s populist right thinks Europe is a tool of Germany"
+        "How to tame your dragon: out-making China.",
+        "Also on the daily podcast: how Anthropic’s employees will splash all their cash and a look at “cycle-syncing” by female athletes"
       ],
       "vocab": [
         {
-          "w": "president",
+          "w": "out-making",
           "cn": "（查词典）"
         },
         {
-          "w": "cripple",
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "populist",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "germany",
+          "w": "employees",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cycle-syncing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "athletes",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/12/06/why-a-president-marine-le-pen-could-cripple-the-eu",
+      "link": "https://www.economist.com/podcasts/2026/12/08/how-to-tame-your-dragon-out-making-china",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "The stock market has become impossible t…",
+      "title": "The War Room newsletter: Encode the laws…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "intro": "原文：https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
       "sentences": [
-        "The stock market has become impossible to value.",
-        "Soaring earnings are confounding the usual gauges"
+        "The War Room newsletter: Encode the laws of war into killer robots.",
+        "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons"
       ],
       "vocab": [
         {
-          "w": "impossible",
+          "w": "autonomous",
+          "cn": "自治的"
+        },
+        {
+          "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "soaring",
+          "w": "kenneth",
           "cn": "（查词典）"
         },
         {
-          "w": "earnings",
+          "w": "executive",
           "cn": "（查词典）"
         },
         {
-          "w": "confounding",
+          "w": "weapons",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
       "audio": ""
     },
     {
       "id": "rss-economist-3",
-      "title": "China’s mighty oil majors have had a rol…",
+      "title": "How to curb killer robots",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/how-to-curb-killer-robots",
       "sentences": [
-        "China’s mighty oil majors have had a rollercoaster year.",
-        "PetroChina and Sinopec are now riding high."
+        "How to curb killer robots.",
+        "A handpicked article read aloud from the latest issue of The Economist"
       ],
       "vocab": [
         {
-          "w": "rollercoaster",
+          "w": "handpicked",
           "cn": "（查词典）"
         },
         {
-          "w": "petrochina",
+          "w": "article",
           "cn": "（查词典）"
         },
         {
-          "w": "sinopec",
+          "w": "economist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
+      "link": "https://www.economist.com/podcasts/2026/12/08/how-to-curb-killer-robots",
       "audio": ""
     },
     {
       "id": "rss-economist-4",
-      "title": "Americans, anxious about costs, are spen…",
+      "title": "Stock markets are tuning out Trump on ta…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
       "sentences": [
-        "Consumers say living standards were better in the past.",
-        "Their choices suggest something different"
+        "Stock markets are tuning out Trump on tariffs.",
+        "But oil traders still watch the White House"
       ],
       "vocab": [
         {
-          "w": "consumers",
+          "w": "markets",
           "cn": "（查词典）"
         },
         {
-          "w": "standards",
+          "w": "tariffs",
           "cn": "（查词典）"
         },
         {
-          "w": "choices",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "something",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "different",
+          "w": "traders",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
       "audio": ""
     },
     {
       "id": "rss-economist-5",
-      "title": "India’s lawmakers have just made things …",
+      "title": "The screen-time theory of teenage mental…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
       "sentences": [
-        "India’s lawmakers have just made things worse.",
-        "An overhaul of parliament will weaken the country’s democracy"
+        "The screen-time theory of teenage mental health needs a rethink.",
+        "Our analysis suggests American teens are cheering up without logging off of social media"
       ],
       "vocab": [
         {
-          "w": "lawmakers",
+          "w": "screen-time",
           "cn": "（查词典）"
         },
         {
-          "w": "overhaul",
+          "w": "teenage",
           "cn": "（查词典）"
         },
         {
-          "w": "parliament",
+          "w": "rethink",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
+          "w": "analysis",
           "cn": "（查词典）"
         },
         {
-          "w": "democracy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Checks and Balance newsletter: Congress …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
-      "sentences": [
-        "Checks and Balance newsletter: Congress has stirred to life.",
-        "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill"
-      ],
-      "vocab": [
-        {
-          "w": "balance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stirred",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charlotte",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "assertiveness",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Plot Twist newsletter: How to tell the s…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
-      "sentences": [
-        "Plot Twist newsletter: How to tell the story of a city.",
-        "Rachel Lloyd, our Deputy culture editor, explores how to capture a bustling city in vitrines and wall texts"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explores",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "capture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bustling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vitrines",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "The mis-education of Lauren Southern",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
-      "sentences": [
-        "The mis-education of Lauren Southern.",
-        "How does a woman get radicalised into the manosphere?"
-      ],
-      "vocab": [
-        {
-          "w": "mis-education",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "southern",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "radicalised",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "manosphere",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Can ultra-processed foods be healthy?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
-      "sentences": [
-        "Can ultra-processed foods be healthy?.",
-        "A new definition from the American government clarifies how"
-      ],
-      "vocab": [
-        {
-          "w": "ultra-processed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "healthy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "definition",
+          "w": "suggests",
           "cn": "（查词典）"
         },
         {
           "w": "american",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Letterboxd has transformed how people wa…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+      "sentences": [
+        "Letterboxd has transformed how people watch movies.",
+        "Now the review-sharing app has a new owner in the New York Times"
+      ],
+      "vocab": [
+        {
+          "w": "letterboxd",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "transformed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "review-sharing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Café Europa newsletter: Kyiv, Hanoi and …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+      "sentences": [
+        "Café Europa newsletter: Kyiv, Hanoi and Europe’s soul.",
+        "Matt Steinglass, our Europe editor, on the destruction of the European city"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "steinglass",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "destruction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "european",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "Gadi Eisenkot’s bid to form Israel’s gov…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
+      "sentences": [
+        "Gadi Eisenkot’s bid to form Israel’s government is a gamble.",
+        "After weeks of coalition talks, he has a narrow path to power"
+      ],
+      "vocab": [
+        {
+          "w": "eisenkot",
           "cn": "（查词典）"
         },
         {
@@ -326,110 +265,167 @@
           "cn": "（查词典）"
         },
         {
-          "w": "clarifies",
+          "w": "coalition",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "K-Pop diplomacy: how Japan and South Kor…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+      "sentences": [
+        "K-Pop diplomacy: how Japan and South Korea are becoming friends.",
+        "Menacing neighbours, an unreliable ally, and generational change explain the new warmth"
+      ],
+      "vocab": [
+        {
+          "w": "diplomacy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "friends",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "menacing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "neighbours",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unreliable",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "Can Congress get its act together?",
+      "title": "China is opening up to the world, 30 day…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+      "intro": "原文：https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
       "sentences": [
-        "Our weekly podcast on America.",
-        "This week, the potential for bipartisanship in Washington"
+        "China is opening up to the world, 30 days at a time.",
+        "Visa-free travel is boosting tourism and, China hopes, its image"
       ],
       "vocab": [
         {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "podcast",
+          "w": "opening",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
+          "w": "visa-free",
           "cn": "（查词典）"
         },
         {
-          "w": "bipartisanship",
+          "w": "boosting",
           "cn": "（查词典）"
         },
         {
-          "w": "washington",
+          "w": "tourism",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/04/can-congress-get-its-act-together",
+      "link": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Well Informed newsletter: examining the …",
+      "title": "Bartleby newsletter: Agents are even mor…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+      "intro": "原文：https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
       "sentences": [
-        "Everyone agrees that exercise is good for you.",
-        "But Tim Cross, our senior science writer, asks whether you can overdo it"
+        "Bartleby newsletter: Agents are even more irritating than people.",
+        "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management"
       ],
       "vocab": [
         {
-          "w": "everyone",
+          "w": "bartleby",
           "cn": "（查词典）"
         },
         {
-          "w": "exercise",
+          "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "science",
+          "w": "irritating",
           "cn": "（查词典）"
         },
         {
-          "w": "whether",
+          "w": "columnist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justice",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "management",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/04/well-informed-newsletter-examining-the-extreme-exercise-hypothesis",
+      "link": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "Will the UN’s next leader be its last?",
+      "title": "Hoist by its own petard: MAGA’s obsessio…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+      "intro": "原文：https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
       "sentences": [
-        "Will the UN’s next leader be its last?.",
-        "With the old world order crumbling, the choice of secretary-general has never felt more consequential"
+        "Hoist by its own petard: MAGA’s obsession with civilisation.",
+        "Crusades that justify conflict abroad and violence at home have made Donald Trump’s tent much smaller, writes Sumantra Maitra"
       ],
       "vocab": [
         {
-          "w": "crumbling",
+          "w": "justify",
+          "cn": "证明…正当"
+        },
+        {
+          "w": "obsession",
           "cn": "（查词典）"
         },
         {
-          "w": "secretary-general",
+          "w": "civilisation",
           "cn": "（查词典）"
         },
         {
-          "w": "consequential",
+          "w": "crusades",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conflict",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "violence",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/interactive/1843/2026/12/04/will-the-uns-next-leader-be-its-last",
+      "link": "https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
       "audio": ""
     }
   ]

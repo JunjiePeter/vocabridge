@@ -1,48 +1,327 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-07",
+  "name": "BBC News · Business · 2026-12-08",
   "type": "passage",
-  "generatedAt": "2026-12-07T09:59:11.971Z",
+  "generatedAt": "2026-12-08T11:56:19.387Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "New 23-hour-a-day Wall Street trading ki…",
+      "title": "'Knock louder!' - Parcel delivery firms …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New 23-hour-a-day Wall Street trading kicks off in Asia.",
-        "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+        "'Knock louder!' - Parcel delivery firms face stricter rules.",
+        "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
       ],
       "vocab": [
         {
-          "w": "-hour-a-day",
+          "w": "delivery",
           "cn": "（查词典）"
         },
         {
-          "w": "trading",
+          "w": "stricter",
           "cn": "（查词典）"
         },
         {
-          "w": "investors",
+          "w": "regulator",
           "cn": "（查词典）"
         },
         {
-          "w": "financial",
+          "w": "customers",
           "cn": "（查词典）"
         },
         {
-          "w": "working",
+          "w": "experiencing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "difficulties",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
+      "title": "Nvidia made 'non-public' agreement with …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia made 'non-public' agreement with China, top lawyer tells Congress.",
+        "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      ],
+      "vocab": [
+        {
+          "w": "'non-public'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "agreement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "general",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "counsel",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "India to release bulk whisky held in tra…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "India to release bulk whisky held in trade tariff row.",
+        "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky."
+      ],
+      "vocab": [
+        {
+          "w": "release",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "centred",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whether",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "imports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bottled",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Social media to be banned for under-16s …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Social media to be banned for under-16s from May.",
+        "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
+      ],
+      "vocab": [
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "estimates",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criteria",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "youtube",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facebook",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Retail giant Woolworths and Australia Po…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks.",
+        "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
+      ],
+      "vocab": [
+        {
+          "w": "woolworths",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "million",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "compromised",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "More than 10,000 homes built on flood-ri…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "More than 10,000 homes built on flood-risk land this year.",
+        "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds."
+      ],
+      "vocab": [
+        {
+          "w": "flood-risk",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thousands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ordnance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Elon Musk's Tesla and SpaceX call off ta…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Elon Musk's Tesla and SpaceX call off talks over mega-merger.",
+        "A combination of the two companies would have marked one of the largest mergers in history."
+      ],
+      "vocab": [
+        {
+          "w": "mega-merger",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "combination",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mergers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Moment French billionaire is slapped in …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Moment French billionaire is slapped in the face as he arrives at court.",
+        "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
+      ],
+      "vocab": [
+        {
+          "w": "billionaire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "slapped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "arrives",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vincent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bystander",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "entered",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Warning ticket prices will rise if more …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -83,48 +362,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
-      "title": "Three ways to spend less this December",
+      "id": "rss-bbc-biz-10",
+      "title": "Nvidia shares fall further as Huang's af…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Three ways to spend less this December.",
-        "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
+        "Nvidia shares fall further as Huang's affair delays financial filing.",
+        "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
       ],
       "vocab": [
         {
-          "w": "december",
+          "w": "further",
           "cn": "（查词典）"
         },
         {
-          "w": "sticking",
+          "w": "huang's",
           "cn": "（查词典）"
         },
         {
-          "w": "doesn't",
+          "w": "financial",
           "cn": "（查词典）"
         },
         {
-          "w": "missing",
+          "w": "material",
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "weaknesses",
           "cn": "（查词典）"
         },
         {
-          "w": "spending",
+          "w": "internal",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-11",
       "title": "India wants to be a chip powerhouse. Wha…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -166,316 +445,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "Business secretary warns against laws to…",
+      "id": "rss-bbc-biz-12",
+      "title": "Are you already spending too much? Here'…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Business secretary warns against laws to slow AI development.",
-        "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+        "Are you already spending too much?",
+        "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
       ],
       "vocab": [
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "development",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jonathan",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reynolds",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "blocking",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Jensen Huang's Senate grilling may be ju…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Big Tech allied itself with Trump's Republicans.",
-        "Soon, the Democrats will control Congress - and executives are rethinking"
-      ],
-      "vocab": [
-        {
-          "w": "trump's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "republicans",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democrats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "control",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executives",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Do you need a back-up bank account? Why …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Do you need a back-up bank account?",
-        "Why millions of people already have one.",
-        "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account."
-      ],
-      "vocab": [
-        {
-          "w": "back-up",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "account",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
         {
           "w": "already",
           "cn": "（查词典）"
         },
         {
-          "w": "putting",
+          "w": "spending",
           "cn": "（查词典）"
         },
         {
-          "w": "budgeting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "The powerful figures and detail behind M…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The powerful figures and detail behind Man City deception - over 958 pages.",
-        "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches."
-      ],
-      "vocab": [
-        {
-          "w": "powerful",
+          "w": "sticking",
           "cn": "（查词典）"
         },
         {
-          "w": "figures",
+          "w": "doesn't",
           "cn": "（查词典）"
         },
         {
-          "w": "deception",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "judgement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "independent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commission",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Tax rises force distilleries to change h…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tax rises force distilleries to change how they work.",
-        "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February."
-      ],
-      "vocab": [
-        {
-          "w": "distilleries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warwickshire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "distillers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "february",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Two British men freed after 18 years in …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Two British men freed after 18 years in Dubai prison.",
-        "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
-      ],
-      "vocab": [
-        {
-          "w": "british",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cornelius",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "completed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentences",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "authorities",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Warren Buffett made billions - here's wh…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Warren Buffett made billions - here's what you can learn from his approach to money.",
-        "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
-      ],
-      "vocab": [
-        {
-          "w": "buffett",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approach",
+          "w": "missing",
           "cn": "（查词典）"
         },
         {
           "w": "experts",
           "cn": "（查词典）"
-        },
-        {
-          "w": "ordinary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buffett's",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Wall Street to launch all-night share tr…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Wall Street to launch all-night share trading.",
-        "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
-      ],
-      "vocab": [
-        {
-          "w": "all-night",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trading",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchanges",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tech-heavy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

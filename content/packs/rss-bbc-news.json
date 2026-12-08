@@ -1,65 +1,73 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-07",
+  "name": "BBC News · Top Stories · 2026-12-08",
   "type": "passage",
-  "generatedAt": "2026-12-07T09:59:11.933Z",
+  "generatedAt": "2026-12-08T11:56:19.075Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Hospitals given two years to eradicate '…",
+      "title": "Mother of Nowak killer detained under im…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hospitals given two years to eradicate 'distressing' corridor care.",
-        "Health secretary brings forward deadline to end practice of treating patients in make-shift areas."
+        "Mother of Nowak killer detained under immigration powers after early prison sentence release.",
+        "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
       ],
       "vocab": [
         {
-          "w": "deadline",
-          "cn": "截止时间"
-        },
-        {
-          "w": "hospitals",
+          "w": "detained",
           "cn": "（查词典）"
         },
         {
-          "w": "eradicate",
+          "w": "immigration",
           "cn": "（查词典）"
         },
         {
-          "w": "'distressing'",
+          "w": "sentence",
           "cn": "（查词典）"
         },
         {
-          "w": "corridor",
+          "w": "release",
           "cn": "（查词典）"
         },
         {
-          "w": "secretary",
+          "w": "national",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hearing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Eisenkot says he has formed a government…",
+      "title": "Far right takes power in German state fo…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM.",
-        "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition."
+        "Far right takes power in German state for first time since World War Two.",
+        "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
       ],
       "vocab": [
         {
-          "w": "eisenkot",
+          "w": "opponents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regional",
           "cn": "（查词典）"
         },
         {
@@ -67,413 +75,377 @@
           "cn": "（查词典）"
         },
         {
-          "w": "replace",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netanyahu",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "israeli",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "military",
+          "w": "saxony-anhalt",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Watch: What hurdles remain for Eisenkot …",
+      "title": "Watch: What we know about UK's under-16s…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government.",
-        "The BBC's Jon Donnison explains what hurdles remain."
+        "Watch: What we know about UK's under-16s social media ban.",
+        "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027."
       ],
       "vocab": [
         {
-          "w": "eisenkot",
+          "w": "technology",
           "cn": "（查词典）"
         },
         {
-          "w": "israel's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "donnison",
+          "w": "kleinman",
           "cn": "（查词典）"
         },
         {
           "w": "explains",
           "cn": "（查词典）"
+        },
+        {
+          "w": "enforced",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Zelensky warns UK that Russia 'hates you…",
+      "title": "Police officer who raped girl and woman …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Zelensky warns UK that Russia 'hates you'.",
-        "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets."
+        "Police officer who raped girl and woman in Shetland jailed for nine years.",
+        "Carmichael John Williamson, who committed the crimes between 2014 and 2022, will also be supervised for two years after his release."
       ],
       "vocab": [
         {
-          "w": "zelensky",
+          "w": "officer",
           "cn": "（查词典）"
         },
         {
-          "w": "ukraine's",
+          "w": "shetland",
           "cn": "（查词典）"
         },
         {
-          "w": "president",
+          "w": "carmichael",
           "cn": "（查词典）"
         },
         {
-          "w": "increase",
+          "w": "williamson",
           "cn": "（查词典）"
         },
         {
-          "w": "attacks",
+          "w": "committed",
           "cn": "（查词典）"
         },
         {
-          "w": "financial",
+          "w": "supervised",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Why reading to kids can boost their life…",
+      "title": "Girl awarded George Cross for heroism du…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Why reading to kids can boost their life chances.",
-        "Parents tell BBC News how a reading project is helping their children's chances of a healthy future."
+        "Girl awarded George Cross for heroism during Southport attack.",
+        "The girl will become only the second child to be awarded the UK's highest civilian bravery award."
       ],
       "vocab": [
         {
-          "w": "reading",
+          "w": "awarded",
           "cn": "（查词典）"
         },
         {
-          "w": "chances",
+          "w": "heroism",
           "cn": "（查词典）"
         },
         {
-          "w": "parents",
+          "w": "southport",
           "cn": "（查词典）"
         },
         {
-          "w": "project",
+          "w": "highest",
           "cn": "（查词典）"
         },
         {
-          "w": "helping",
+          "w": "civilian",
           "cn": "（查词典）"
         },
         {
-          "w": "children's",
+          "w": "bravery",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Harry Potter cast reassure fans over new…",
+      "title": "'Knock louder, wait longer': Parcel deli…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Harry Potter cast reassure fans over new TV show: 'We're not deleting the films'.",
-        "The BBC sits down on set with the stars of the new Harry Potter TV series."
+        "'Knock louder, wait longer': Parcel delivery firms face stricter rules.",
+        "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
       ],
       "vocab": [
         {
-          "w": "reassure",
+          "w": "longer'",
           "cn": "（查词典）"
         },
         {
-          "w": "deleting",
+          "w": "delivery",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stricter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experiencing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Sports Personality of the Year shortlist…",
+      "title": "Nasa publishes first images of the Unive…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Sports Personality of the Year shortlist announced.",
-        "Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December."
+        "Nasa publishes first images of the Universe from new space telescope.",
+        "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
       ],
       "vocab": [
         {
-          "w": "shortlist",
-          "cn": "入围名单"
-        },
-        {
-          "w": "personality",
+          "w": "publishes",
           "cn": "（查词典）"
         },
         {
-          "w": "announced",
+          "w": "universe",
           "cn": "（查词典）"
         },
         {
-          "w": "contenders",
+          "w": "telescope",
           "cn": "（查词典）"
         },
         {
-          "w": "shortlisted",
+          "w": "captured",
           "cn": "（查词典）"
         },
         {
-          "w": "december",
+          "w": "super-powerful",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Stonehenge to hold weddings from 2027",
+      "title": "AI told the BBC how to build and detonat…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Stonehenge to hold weddings from 2027.",
-        "English Heritage will open bookings for weddings at Stonehenge from January."
+        "AI told the BBC how to build and detonate a bomb.",
+        "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
       ],
       "vocab": [
         {
-          "w": "stonehenge",
+          "w": "detonate",
           "cn": "（查词典）"
         },
         {
-          "w": "weddings",
+          "w": "investigation",
           "cn": "（查词典）"
         },
         {
-          "w": "english",
+          "w": "step-by-step",
           "cn": "（查词典）"
         },
         {
-          "w": "heritage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bookings",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
+          "w": "details",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "The powerful figures and detail behind M…",
+      "title": "Double killer admits murdering security …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The powerful figures and detail behind Man City's financial deception - over 958 pages.",
-        "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules."
+        "Double killer admits murdering security guard.",
+        "Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes."
       ],
       "vocab": [
         {
-          "w": "powerful",
+          "w": "murdering",
           "cn": "（查词典）"
         },
         {
-          "w": "figures",
+          "w": "security",
           "cn": "（查词典）"
         },
         {
-          "w": "financial",
+          "w": "stanley",
           "cn": "（查词典）"
         },
         {
-          "w": "deception",
+          "w": "february",
           "cn": "（查词典）"
         },
         {
-          "w": "document",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "released",
+          "w": "stabbed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Search for missing MH370 plane resumes a…",
+      "title": "Michael Jackson's Thriller jacket sells …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Search for missing MH370 plane resumes as families cling to hope for answers.",
-        "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+        "Michael Jackson's Thriller jacket sells for $13.3m at auction.",
+        "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations."
       ],
       "vocab": [
         {
-          "w": "missing",
+          "w": "michael",
           "cn": "（查词典）"
         },
         {
-          "w": "resumes",
+          "w": "jackson's",
           "cn": "（查词典）"
         },
         {
-          "w": "families",
+          "w": "thriller",
           "cn": "（查词典）"
         },
         {
-          "w": "answers",
+          "w": "auction",
           "cn": "（查词典）"
         },
         {
-          "w": "malaysia",
+          "w": "illustrates",
           "cn": "（查词典）"
         },
         {
-          "w": "airlines",
+          "w": "enduring",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Bomb squad called in after suspicious pa…",
+      "title": "Watch: The harsh reality of life in Syri…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Bomb squad called in after suspicious package sent to Oxfordshire barracks.",
-        "Authorities say the area around the Vauxhall Barracks is now safe and police are investigating the incident."
+        "Watch: The harsh reality of life in Syria two years after the fall of Assad.",
+        "Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime."
       ],
       "vocab": [
         {
-          "w": "package",
-          "cn": "薪酬福利包"
-        },
-        {
-          "w": "suspicious",
+          "w": "reality",
           "cn": "（查词典）"
         },
         {
-          "w": "oxfordshire",
+          "w": "correspondent",
           "cn": "（查词典）"
         },
         {
-          "w": "barracks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "authorities",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vauxhall",
+          "w": "bachega",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm9307ky4ngpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "New 23-hour-a-day Wall Street trading ki…",
+      "title": "A conversion practices ban is long await…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "New 23-hour-a-day Wall Street trading kicks off in Asia.",
-        "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+        "A conversion practices ban is long awaited - why is there debate over what it should cover?.",
+        "If a ban on conversion practices becomes law, those guilty could face up to five years in jail."
       ],
       "vocab": [
         {
-          "w": "-hour-a-day",
+          "w": "conversion",
           "cn": "（查词典）"
         },
         {
-          "w": "trading",
+          "w": "practices",
           "cn": "（查词典）"
         },
         {
-          "w": "investors",
+          "w": "awaited",
           "cn": "（查词典）"
         },
         {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "working",
+          "w": "becomes",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

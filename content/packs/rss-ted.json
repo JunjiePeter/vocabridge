@@ -1,11 +1,52 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-07",
+  "name": "TED Talks · Daily · 2026-12-08",
   "type": "passage",
-  "generatedAt": "2026-12-07T09:59:12.728Z",
+  "generatedAt": "2026-12-08T11:56:19.921Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Ethereum's cofounder on the future of cr…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/vitalikbuterin",
+      "sentences": [
+        "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "vitalik",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buterin",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cofounded",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ethereum",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/vitalikbuterin",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Sunday Pick: Laverne Cox | from Design M…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -47,7 +88,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "AI broke cybersecurity — can it fix it? …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -88,7 +129,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "A comedian's plan to break out of the al…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -129,7 +170,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "The clean energy juggernaut you didn’t k…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -170,7 +211,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "How to build your support network | Raj …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -205,48 +246,6 @@
       ],
       "link": "http://go.ted.com/rajpanjabi26",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "How to squeeze all the juice out of reti…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：https://audiocollective.ted.com/",
-      "sentences": [
-        "Despite common belief, retirement takes more than financial planning.",
-        "And while you may be beyond ready to go on permanent vacation, you also have to psychologically prepare for when the novelty wears off.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retirement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "planning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "permanent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vacation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://audiocollective.ted.com/",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3"
     }
   ]
 }
