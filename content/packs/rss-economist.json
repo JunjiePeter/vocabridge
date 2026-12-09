@@ -1,24 +1,28 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-08",
+  "name": "The Economist · Latest · 2026-12-09",
   "type": "passage",
-  "generatedAt": "2026-12-08T11:56:19.465Z",
+  "generatedAt": "2026-12-09T12:58:38.331Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "How to tame your dragon: out-making Chin…",
+      "title": "Alternative vote: the AfD’s win in Saxon…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/how-to-tame-your-dragon-out-making-china",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/09/alternative-vote-the-afds-win-in-saxony-anhalt",
       "sentences": [
-        "How to tame your dragon: out-making China.",
-        "Also on the daily podcast: how Anthropic’s employees will splash all their cash and a look at “cycle-syncing” by female athletes"
+        "Alternative vote: the AfD’s win in Saxony-Anhalt.",
+        "Also on the daily podcast: the surprising effects of motherhood on mental health and cracking an eggshell mystery"
       ],
       "vocab": [
         {
-          "w": "out-making",
+          "w": "alternative",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "saxony-anhalt",
           "cn": "（查词典）"
         },
         {
@@ -26,75 +30,83 @@
           "cn": "（查词典）"
         },
         {
-          "w": "anthropic",
+          "w": "surprising",
           "cn": "（查词典）"
         },
         {
-          "w": "employees",
+          "w": "effects",
           "cn": "（查词典）"
         },
         {
-          "w": "cycle-syncing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "athletes",
+          "w": "motherhood",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/08/how-to-tame-your-dragon-out-making-china",
+      "link": "https://www.economist.com/podcasts/2026/12/09/alternative-vote-the-afds-win-in-saxony-anhalt",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "The War Room newsletter: Encode the laws…",
+      "title": "Middle East Dispatch newsletter: The qua…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
       "sentences": [
-        "The War Room newsletter: Encode the laws of war into killer robots.",
-        "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons"
+        "Middle East Dispatch newsletter: The quandary facing Gulf leaders.",
+        "Gregg Carlstrom, our Middle East correspondent, looks at the gap between public rhetoric and private sentiment in the region"
       ],
       "vocab": [
         {
-          "w": "autonomous",
-          "cn": "自治的"
+          "w": "dispatch",
+          "cn": "（查词典）"
         },
         {
           "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "kenneth",
+          "w": "quandary",
           "cn": "（查词典）"
         },
         {
-          "w": "executive",
+          "w": "leaders",
           "cn": "（查词典）"
         },
         {
-          "w": "weapons",
+          "w": "carlstrom",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondent",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
       "audio": ""
     },
     {
       "id": "rss-economist-3",
-      "title": "How to curb killer robots",
+      "title": "Why Europe loses startups to America",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/how-to-curb-killer-robots",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/09/why-europe-loses-startups-to-america",
       "sentences": [
-        "How to curb killer robots.",
+        "Why Europe loses startups to America.",
         "A handpicked article read aloud from the latest issue of The Economist"
       ],
       "vocab": [
+        {
+          "w": "startups",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
         {
           "w": "handpicked",
           "cn": "（查词典）"
@@ -108,259 +120,250 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/08/how-to-curb-killer-robots",
+      "link": "https://www.economist.com/podcasts/2026/12/09/why-europe-loses-startups-to-america",
       "audio": ""
     },
     {
       "id": "rss-economist-4",
-      "title": "Stock markets are tuning out Trump on ta…",
+      "title": "Gulf allies are angry with Donald Trump …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+      "intro": "原文：https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
       "sentences": [
-        "Stock markets are tuning out Trump on tariffs.",
-        "But oil traders still watch the White House"
+        "Gulf allies are angry with Donald Trump and Democrats alike.",
+        "They are furious with America, but also fear abandonment"
       ],
       "vocab": [
         {
-          "w": "markets",
+          "w": "democrats",
           "cn": "（查词典）"
         },
         {
-          "w": "tariffs",
+          "w": "furious",
           "cn": "（查词典）"
         },
         {
-          "w": "traders",
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "abandonment",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+      "link": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
       "audio": ""
     },
     {
       "id": "rss-economist-5",
-      "title": "The screen-time theory of teenage mental…",
+      "title": "Westminster is falling down",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
+      "intro": "原文：https://www.economist.com/britain/2026/12/08/westminster-is-falling-down",
       "sentences": [
-        "The screen-time theory of teenage mental health needs a rethink.",
-        "Our analysis suggests American teens are cheering up without logging off of social media"
+        "As MPs debate, endlessly, how to prop it up"
       ],
       "vocab": [
         {
-          "w": "screen-time",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "teenage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rethink",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysis",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggests",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
+          "w": "endlessly",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/graphic-detail/2026/12/07/the-screen-time-theory-of-teenage-mental-health-needs-a-rethink",
+      "link": "https://www.economist.com/britain/2026/12/08/westminster-is-falling-down",
       "audio": ""
     },
     {
       "id": "rss-economist-6",
-      "title": "Letterboxd has transformed how people wa…",
+      "title": "Is bitcoin dead, for real this time?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "sentences": [
-        "Letterboxd has transformed how people watch movies.",
-        "Now the review-sharing app has a new owner in the New York Times"
+        "Is bitcoin dead, for real this time?.",
+        "A cryptography breakthrough would be the final nail in the coffin"
       ],
       "vocab": [
         {
-          "w": "letterboxd",
+          "w": "bitcoin",
           "cn": "（查词典）"
         },
         {
-          "w": "transformed",
+          "w": "cryptography",
           "cn": "（查词典）"
         },
         {
-          "w": "review-sharing",
+          "w": "breakthrough",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "audio": ""
     },
     {
       "id": "rss-economist-7",
-      "title": "Café Europa newsletter: Kyiv, Hanoi and …",
+      "title": "The AfD is turning German politics upsid…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+      "intro": "原文：https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
       "sentences": [
-        "Café Europa newsletter: Kyiv, Hanoi and Europe’s soul.",
-        "Matt Steinglass, our Europe editor, on the destruction of the European city"
+        "The AfD is turning German politics upside-down.",
+        "Its capture of power in Saxony-Anhalt marks a turning point in the country’s history"
       ],
       "vocab": [
         {
-          "w": "newsletter",
+          "w": "turning",
           "cn": "（查词典）"
         },
         {
-          "w": "steinglass",
+          "w": "politics",
           "cn": "（查词典）"
         },
         {
-          "w": "destruction",
+          "w": "upside-down",
           "cn": "（查词典）"
         },
         {
-          "w": "european",
+          "w": "capture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "saxony-anhalt",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/12/07/cafe-europa-newsletter-kyiv-hanoi-and-europes-soul",
+      "link": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "Gadi Eisenkot’s bid to form Israel’s gov…",
+      "title": "Can a rudderless Substack thrive in the …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
+      "intro": "原文：https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
       "sentences": [
-        "Gadi Eisenkot’s bid to form Israel’s government is a gamble.",
-        "After weeks of coalition talks, he has a narrow path to power"
+        "Can a rudderless Substack thrive in the AI era?.",
+        "New creators are struggling to break through"
       ],
       "vocab": [
         {
-          "w": "eisenkot",
+          "w": "rudderless",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "substack",
           "cn": "（查词典）"
         },
         {
-          "w": "coalition",
+          "w": "creators",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggling",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble",
+      "link": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "K-Pop diplomacy: how Japan and South Kor…",
+      "title": "Blighty newsletter: Andy Burnham’s PR jo…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+      "intro": "原文：https://www.economist.com/britain/2026/12/08/blighty-newsletter-andy-burnhams-pr-job",
       "sentences": [
-        "K-Pop diplomacy: how Japan and South Korea are becoming friends.",
-        "Menacing neighbours, an unreliable ally, and generational change explain the new warmth"
+        "Could Britain switch to proportional representation?",
+        "Hugo Gye, our political correspondent, investigates"
       ],
       "vocab": [
         {
-          "w": "diplomacy",
+          "w": "britain",
           "cn": "（查词典）"
         },
         {
-          "w": "becoming",
+          "w": "proportional",
           "cn": "（查词典）"
         },
         {
-          "w": "friends",
+          "w": "representation",
           "cn": "（查词典）"
         },
         {
-          "w": "menacing",
+          "w": "political",
           "cn": "（查词典）"
         },
         {
-          "w": "neighbours",
+          "w": "correspondent",
           "cn": "（查词典）"
         },
         {
-          "w": "unreliable",
+          "w": "investigates",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+      "link": "https://www.economist.com/britain/2026/12/08/blighty-newsletter-andy-burnhams-pr-job",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "China is opening up to the world, 30 day…",
+      "title": "Reforms are making China’s courts more j…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
+      "intro": "原文：https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
       "sentences": [
-        "China is opening up to the world, 30 days at a time.",
-        "Visa-free travel is boosting tourism and, China hopes, its image"
+        "Reforms are making China’s courts more just.",
+        "But the legal system offers little protection to those who cross the Communist Party"
       ],
       "vocab": [
         {
-          "w": "opening",
+          "w": "reforms",
           "cn": "（查词典）"
         },
         {
-          "w": "visa-free",
+          "w": "protection",
           "cn": "（查词典）"
         },
         {
-          "w": "boosting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tourism",
+          "w": "communist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
+      "link": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Bartleby newsletter: Agents are even mor…",
+      "title": "Analysing Africa newsletter: Has Abiy Ah…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
       "sentences": [
-        "Bartleby newsletter: Agents are even more irritating than people.",
-        "Andrew Palmer, our Bartleby columnist, on the role of AI in justice and management"
+        "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?.",
+        "Tom Gardner, our Africa correspondent, on the prime minister’s sweeping reforms"
       ],
       "vocab": [
         {
-          "w": "bartleby",
+          "w": "analysing",
           "cn": "（查词典）"
         },
         {
@@ -368,64 +371,56 @@
           "cn": "（查词典）"
         },
         {
-          "w": "irritating",
+          "w": "constitutional",
           "cn": "（查词典）"
         },
         {
-          "w": "columnist",
+          "w": "power-grab",
           "cn": "（查词典）"
         },
         {
-          "w": "justice",
+          "w": "gardner",
           "cn": "（查词典）"
         },
         {
-          "w": "management",
+          "w": "correspondent",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "Hoist by its own petard: MAGA’s obsessio…",
+      "title": "China’s safety-net furore",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/chinas-safety-net-furore",
       "sentences": [
-        "Hoist by its own petard: MAGA’s obsession with civilisation.",
-        "Crusades that justify conflict abroad and violence at home have made Donald Trump’s tent much smaller, writes Sumantra Maitra"
+        "Our weekly podcast on China.",
+        "This week, why millions of Chinese aren’t sold on social security"
       ],
       "vocab": [
         {
-          "w": "justify",
-          "cn": "证明…正当"
-        },
-        {
-          "w": "obsession",
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "civilisation",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "crusades",
+          "w": "chinese",
           "cn": "（查词典）"
         },
         {
-          "w": "conflict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "violence",
+          "w": "security",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/by-invitation/2026/12/07/hoist-by-its-own-petard-magas-obsession-with-civilisation",
+      "link": "https://www.economist.com/podcasts/2026/12/08/chinas-safety-net-furore",
       "audio": ""
     }
   ]

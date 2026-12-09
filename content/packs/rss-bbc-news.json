@@ -1,73 +1,131 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-08",
+  "name": "BBC News · Top Stories · 2026-12-09",
   "type": "passage",
-  "generatedAt": "2026-12-08T11:56:19.075Z",
+  "generatedAt": "2026-12-09T12:58:38.164Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Mother of Nowak killer detained under im…",
+      "title": "Iran in public shutdown over flu outbrea…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Mother of Nowak killer detained under immigration powers after early prison sentence release.",
-        "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
+        "Iran in public shutdown over flu outbreak and gas shortages.",
+        "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
       ],
       "vocab": [
         {
-          "w": "detained",
+          "w": "infrastructure",
+          "cn": "基础设施"
+        },
+        {
+          "w": "shutdown",
           "cn": "（查词典）"
         },
         {
-          "w": "immigration",
+          "w": "outbreak",
           "cn": "（查词典）"
         },
         {
-          "w": "sentence",
+          "w": "shortages",
           "cn": "（查词典）"
         },
         {
-          "w": "release",
+          "w": "iranian",
           "cn": "（查词典）"
         },
         {
-          "w": "national",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hearing",
+          "w": "leaders",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Far right takes power in German state fo…",
+      "title": "Man charged with spying on UK Foreign Of…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Far right takes power in German state for first time since World War Two.",
-        "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+        "Man charged with spying on UK Foreign Office staff for Iran.",
+        "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran."
       ],
       "vocab": [
         {
-          "w": "opponents",
+          "w": "charged",
           "cn": "（查词典）"
         },
         {
-          "w": "forming",
+          "w": "foreign",
           "cn": "（查词典）"
         },
         {
-          "w": "regional",
+          "w": "alleged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "carried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "surveillance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Three charged with murder of woman hit b…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Three charged with murder of woman hit by brick on bus.",
+        "Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus."
+      ],
+      "vocab": [
+        {
+          "w": "charged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "teenagers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "TikTok first company to be fined under A…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "TikTok first company to be fined under Australia's social media ban.",
+        "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+      ],
+      "vocab": [
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australia's",
           "cn": "（查词典）"
         },
         {
@@ -75,254 +133,118 @@
           "cn": "（查词典）"
         },
         {
-          "w": "saxony-anhalt",
+          "w": "accuses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breaching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Watch: What we know about UK's under-16s…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: What we know about UK's under-16s social media ban.",
-        "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027."
-      ],
-      "vocab": [
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "kleinman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explains",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enforced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Police officer who raped girl and woman …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Police officer who raped girl and woman in Shetland jailed for nine years.",
-        "Carmichael John Williamson, who committed the crimes between 2014 and 2022, will also be supervised for two years after his release."
-      ],
-      "vocab": [
-        {
-          "w": "officer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shetland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "carmichael",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "williamson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "committed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supervised",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Girl awarded George Cross for heroism du…",
+      "title": "Burnham's Man City disclosures held up b…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Girl awarded George Cross for heroism during Southport attack.",
-        "The girl will become only the second child to be awarded the UK's highest civilian bravery award."
+        "Burnham's Man City disclosures held up by fears of missing meetings.",
+        "Concerns that some of the PM's dealings with the club were still missing has delayed publication."
       ],
       "vocab": [
         {
-          "w": "awarded",
+          "w": "burnham's",
           "cn": "（查词典）"
         },
         {
-          "w": "heroism",
+          "w": "disclosures",
           "cn": "（查词典）"
         },
         {
-          "w": "southport",
+          "w": "missing",
           "cn": "（查词典）"
         },
         {
-          "w": "highest",
+          "w": "meetings",
           "cn": "（查词典）"
         },
         {
-          "w": "civilian",
+          "w": "concerns",
           "cn": "（查词典）"
         },
         {
-          "w": "bravery",
+          "w": "dealings",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "'Knock louder, wait longer': Parcel deli…",
+      "title": "Boy, 14, denied mental health support be…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'Knock louder, wait longer': Parcel delivery firms face stricter rules.",
-        "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
+        "Boy, 14, denied mental health support before committing murder.",
+        "A review finds bodies do not always work as closely as they should in dealing with violent children."
       ],
       "vocab": [
         {
-          "w": "longer'",
+          "w": "support",
           "cn": "（查词典）"
         },
         {
-          "w": "delivery",
+          "w": "committing",
           "cn": "（查词典）"
         },
         {
-          "w": "stricter",
+          "w": "closely",
           "cn": "（查词典）"
         },
         {
-          "w": "regulator",
+          "w": "dealing",
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "violent",
           "cn": "（查词典）"
         },
         {
-          "w": "experiencing",
+          "w": "children",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Nasa publishes first images of the Unive…",
+      "title": "Anthropic tries to block Claude AI from …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Nasa publishes first images of the Universe from new space telescope.",
-        "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
+        "Anthropic tries to block Claude AI from being used to crack security systems.",
+        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
       ],
       "vocab": [
         {
-          "w": "publishes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "universe",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "telescope",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "captured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "super-powerful",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "AI told the BBC how to build and detonat…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "AI told the BBC how to build and detonate a bomb.",
-        "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
-      ],
-      "vocab": [
-        {
-          "w": "detonate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "step-by-step",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "details",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Double killer admits murdering security …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Double killer admits murdering security guard.",
-        "Gary Stanley died in February after he was stabbed at Centre:MK in Milton Keynes."
-      ],
-      "vocab": [
-        {
-          "w": "murdering",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
@@ -330,122 +252,208 @@
           "cn": "（查词典）"
         },
         {
-          "w": "stanley",
+          "w": "systems",
           "cn": "（查词典）"
         },
         {
-          "w": "february",
+          "w": "organisations",
           "cn": "（查词典）"
         },
         {
-          "w": "stabbed",
+          "w": "cyber-security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measures",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Two charged after girl, 11, dies crossin…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Two charged after girl, 11, dies crossing Channel.",
+        "The men remain in custody after appearing at Margate Magistrates' Court on Wednesday."
+      ],
+      "vocab": [
+        {
+          "w": "charged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crossing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "channel",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "custody",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appearing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "margate",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Houthi projectile hits Riyadh skyscraper…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say.",
+        "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+      ],
+      "vocab": [
+        {
+          "w": "projectile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "skyscraper",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "injuring",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officials",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "yemen's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "iran-backed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Michael Jackson's Thriller jacket sells …",
+      "title": "PM to hold cross-party talks on social c…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Michael Jackson's Thriller jacket sells for $13.3m at auction.",
-        "The auction illustrates the enduring popularity of Jackson - who died in 2009 - despite child sex abuse allegations."
+        "PM to hold cross-party talks on social care ahead of review.",
+        "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week."
       ],
       "vocab": [
         {
-          "w": "michael",
+          "w": "cross-party",
           "cn": "（查词典）"
         },
         {
-          "w": "jackson's",
+          "w": "government-commissioned",
           "cn": "（查词典）"
         },
         {
-          "w": "thriller",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "auction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "illustrates",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enduring",
+          "w": "expected",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2zl8l1kko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Watch: The harsh reality of life in Syri…",
+      "title": "Hacking suspects face online curbs in UK…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Watch: The harsh reality of life in Syria two years after the fall of Assad.",
-        "Middle East correspondent Hugo Bachega visits a family in Syria, two years on from the fall of the Assad regime."
+        "Hacking suspects face online curbs in UK cyber crime action plan.",
+        "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
       ],
       "vocab": [
         {
-          "w": "reality",
+          "w": "hacking",
           "cn": "（查词典）"
         },
         {
-          "w": "correspondent",
+          "w": "suspects",
           "cn": "（查词典）"
         },
         {
-          "w": "bachega",
+          "w": "anti-social",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behaviour",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/ck30g2py4yglo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "A conversion practices ban is long await…",
+      "title": "'It took over my brain': The hidden impa…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "A conversion practices ban is long awaited - why is there debate over what it should cover?.",
-        "If a ban on conversion practices becomes law, those guilty could face up to five years in jail."
+        "'It took over my brain': The hidden impact of neighbour noise.",
+        "More than 340 people are prosecuted for noise offences in last five years, an investigation finds."
       ],
       "vocab": [
         {
-          "w": "conversion",
+          "w": "neighbour",
           "cn": "（查词典）"
         },
         {
-          "w": "practices",
+          "w": "prosecuted",
           "cn": "（查词典）"
         },
         {
-          "w": "awaited",
+          "w": "offences",
           "cn": "（查词典）"
         },
         {
-          "w": "becomes",
+          "w": "investigation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

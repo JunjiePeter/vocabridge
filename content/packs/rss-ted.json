@@ -1,11 +1,58 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-08",
+  "name": "TED Talks · Daily · 2026-12-09",
   "type": "passage",
-  "generatedAt": "2026-12-08T11:56:19.921Z",
+  "generatedAt": "2026-12-09T12:58:38.851Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The 1-minute secret to forming a new hab…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/christinecarter",
+      "sentences": [
+        "You know how resolutions often go: you set a goal and start strong ...",
+        "then the motivation runs out and feelings of frustration and shame creep in.",
+        "The struggle is real — but what if it doesn't have to be?",
+        "Sociologist Christine Carter shares a simple step to shift your mindset and keep you on track to achieving your grandest ambitions.",
+        "Get AI tools for work.",
+        "Try Google Workspace with Gemini free for 14 days at goo.gle/workspacewithgemini .",
+        "#sponsored #GooglePartner Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "resolutions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "motivation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "feelings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "frustration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doesn't",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/christinecarter",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Ethereum's cofounder on the future of cr…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -46,7 +93,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Sunday Pick: Laverne Cox | from Design M…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -88,7 +135,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "AI broke cybersecurity — can it fix it? …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -129,7 +176,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "A comedian's plan to break out of the al…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -170,7 +217,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "The clean energy juggernaut you didn’t k…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -209,43 +256,6 @@
       ],
       "link": "http://go.ted.com/barrysmitherman",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "How to build your support network | Raj …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/rajpanjabi26",
-      "sentences": [
-        "How to build your support network | Raj Panjabi.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "support",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "network",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "panjabi",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/rajpanjabi26",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3"
     }
   ]
 }

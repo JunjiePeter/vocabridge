@@ -1,11 +1,335 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-08",
+  "name": "BBC News · Technology · 2026-12-09",
   "type": "passage",
-  "generatedAt": "2026-12-08T11:56:19.316Z",
+  "generatedAt": "2026-12-09T12:58:38.185Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "TikTok first company to be fined under A…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "TikTok first company to be fined under Australia's social media ban.",
+        "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+      ],
+      "vocab": [
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accuses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breaching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Hacking suspects face online curbs in UK…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hacking suspects face online curbs in UK cyber crime action plan.",
+        "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
+      ],
+      "vocab": [
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspects",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anti-social",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behaviour",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Anthropic tries to block Claude AI from …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic tries to block Claude AI from being used to crack security systems.",
+        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measures",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "AI warning from doctors as families blam…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "AI warning from doctors as families blame ChatGPT for sons' deaths.",
+        "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
+      ],
+      "vocab": [
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doctors",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "families",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chatgpt",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "teenagers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "awareness",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "'No timeline' for return of online shopp…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack.",
+        "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
+      ],
+      "vocab": [
+        {
+          "w": "timeline'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shopping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "A resurgence for the soap that grows on …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "A resurgence for the soap that grows on trees.",
+        "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
+      ],
+      "vocab": [
+        {
+          "w": "resurgence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "centuries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cleaning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "product",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "start-ups",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "soapnuts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
+      "title": "World on borrowed time with AI safety, M…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "World on borrowed time with AI safety, Microsoft warns.",
+        "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      ],
+      "vocab": [
+        {
+          "w": "borrowed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "microsoft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "something",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catastrophic",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-8",
+      "title": "Social media ban will be 'emergency brak…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Social media ban will be 'emergency brake' for online harm to children, government says.",
+        "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
+      ],
+      "vocab": [
+        {
+          "w": "'emergency",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "popular",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "platforms",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-9",
       "title": "Retail giant Woolworths and Australia Po…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +370,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-10",
       "title": "Nvidia made 'non-public' agreement with …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +411,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-11",
       "title": "Seven key questions about the UK's socia…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +440,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-12",
       "title": "Social media to be banned for under-16s …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -154,311 +478,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-5",
-      "title": "Nvidia shares fall further as Huang's af…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia shares fall further as Huang's affair delays financial filing.",
-        "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
-      ],
-      "vocab": [
-        {
-          "w": "further",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "material",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weaknesses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "internal",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-6",
-      "title": "OpenAI boss says US government wants clo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "OpenAI boss says US government wants closer ties with AI firms over security risks.",
-        "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "statement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "systems",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "India wants to be a chip powerhouse. Wha…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "India wants to be a chip powerhouse.",
-        "What's standing in its way?.",
-        "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
-      ],
-      "vocab": [
-        {
-          "w": "powerhouse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "standing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catching",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Hits, misses and hidden gems - the games…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hits, misses and hidden gems - the games that made 2026.",
-        "These are the games that caught our attention, and what they told us about the wider video game industry."
-      ],
-      "vocab": [
-        {
-          "w": "attention",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "OpenAI and Anthropic say their discovery…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "OpenAI and Anthropic say their discovery prompted US encryption warning.",
-        "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discovery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prompted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "encryption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "identified",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Keep AI under human control or risk exti…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Keep AI under human control or risk extinction, Anthropic investor warns.",
-        "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-      ],
-      "vocab": [
-        {
-          "w": "control",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extinction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tallinn",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Anthropic investor warns of 'human extin…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic investor warns of 'human extinction' threat from AI.",
-        "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it."
-      ],
-      "vocab": [
-        {
-          "w": "regulate",
-          "cn": "监管"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extinction'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founder",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Meet the face behind a viral AI chatbot",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meet the face behind a viral AI chatbot.",
-        "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times."
-      ],
-      "vocab": [
-        {
-          "w": "chatbot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "modelled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interactions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
