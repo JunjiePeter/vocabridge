@@ -1,24 +1,217 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-09",
+  "name": "BBC News · Technology · 2026-12-10",
   "type": "passage",
-  "generatedAt": "2026-12-09T12:58:38.185Z",
+  "generatedAt": "2026-12-10T15:29:30.648Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "TikTok first company to be fined under A…",
+      "title": "Hargreaves Lansdown customers struggle t…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hargreaves Lansdown customers struggle to access checking service after cyber-attack.",
+        "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
+      ],
+      "vocab": [
+        {
+          "w": "hargreaves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lansdown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "checking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "ChatGPT spots man is having stroke in ch…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "ChatGPT spots man is having stroke in chat about tech support.",
+        "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
+      ],
+      "vocab": [
+        {
+          "w": "chatgpt",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "support",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "noticed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jumbled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "messages",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "medical",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Data of 1.7 million passengers stolen in…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Data of 1.7 million passengers stolen in Singapore Changi airport hack.",
+        "The airport is now warning passengers to be on alert for scam calls or emails."
+      ],
+      "vocab": [
+        {
+          "w": "million",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "singapore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airport",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal.",
+        "Huang's conduct has led to several investigations into Nvidia's operations."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alleged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conduct",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "several",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Ofcom not 'shying away from fight' with …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban.",
+        "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
+      ],
+      "vocab": [
+        {
+          "w": "'shying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guidance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accessing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "More kids on Instagram and TikTok than b…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
       "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "TikTok first company to be fined under Australia's social media ban.",
-        "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s."
+        "More kids on Instagram and TikTok than before Australia's social media ban, survey shows.",
+        "More children reported using eight out of ten platforms than they did before the ban came into effect."
       ],
       "vocab": [
         {
-          "w": "company",
+          "w": "instagram",
           "cn": "（查词典）"
         },
         {
@@ -26,19 +219,15 @@
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "children",
           "cn": "（查词典）"
         },
         {
-          "w": "accuses",
+          "w": "reported",
           "cn": "（查词典）"
         },
         {
-          "w": "breaching",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "restrictions",
+          "w": "platforms",
           "cn": "（查词典）"
         }
       ],
@@ -46,65 +235,65 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
-      "title": "Hacking suspects face online curbs in UK…",
+      "id": "rss-bbc-tech-7",
+      "title": "NI numbers and account information stole…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hacking suspects face online curbs in UK cyber crime action plan.",
-        "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
+        "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack.",
+        "Other personal information including names and dates of birth was compromised in the incident."
       ],
       "vocab": [
         {
-          "w": "hacking",
+          "w": "numbers",
           "cn": "（查词典）"
         },
         {
-          "w": "suspects",
+          "w": "account",
           "cn": "（查词典）"
         },
         {
-          "w": "anti-social",
+          "w": "information",
           "cn": "（查词典）"
         },
         {
-          "w": "behaviour",
+          "w": "hargreaves",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "lansdown",
           "cn": "（查词典）"
         },
         {
-          "w": "details",
+          "w": "cyber-attack",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
-      "title": "Anthropic tries to block Claude AI from …",
+      "id": "rss-bbc-tech-8",
+      "title": "Businesses told to patch systems over vu…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Anthropic tries to block Claude AI from being used to crack security systems.",
-        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+        "Businesses told to patch systems over vulnerability in Microsoft software.",
+        "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
       ],
       "vocab": [
         {
-          "w": "anthropic",
-          "cn": "（查词典）"
+          "w": "weakness",
+          "cn": "短板"
         },
         {
-          "w": "security",
+          "w": "businesses",
           "cn": "（查词典）"
         },
         {
@@ -112,23 +301,64 @@
           "cn": "（查词典）"
         },
         {
-          "w": "organisations",
+          "w": "vulnerability",
           "cn": "（查词典）"
         },
         {
-          "w": "cyber-security",
+          "w": "microsoft",
           "cn": "（查词典）"
         },
         {
-          "w": "measures",
+          "w": "software",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-9",
+      "title": "Megaspeed denies links to man accused of…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Megaspeed denies links to man accused of diverting Nvidia chips to China.",
+        "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
+      ],
+      "vocab": [
+        {
+          "w": "megaspeed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accused",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diverting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "megaspeed's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "claiming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-10",
       "title": "AI warning from doctors as families blam…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,315 +399,85 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
-      "title": "'No timeline' for return of online shopp…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack.",
-        "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'."
-      ],
-      "vocab": [
-        {
-          "w": "timeline'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shopping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "largest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attack",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-6",
-      "title": "A resurgence for the soap that grows on …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "A resurgence for the soap that grows on trees.",
-        "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
-      ],
-      "vocab": [
-        {
-          "w": "resurgence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centuries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cleaning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "product",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "start-ups",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soapnuts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "World on borrowed time with AI safety, M…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "World on borrowed time with AI safety, Microsoft warns.",
-        "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
-      ],
-      "vocab": [
-        {
-          "w": "borrowed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "microsoft",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "something",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catastrophic",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Social media ban will be 'emergency brak…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Social media ban will be 'emergency brake' for online harm to children, government says.",
-        "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
-      ],
-      "vocab": [
-        {
-          "w": "'emergency",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "children",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "restrictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "popular",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platforms",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Retail giant Woolworths and Australia Po…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks.",
-        "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
-      ],
-      "vocab": [
-        {
-          "w": "woolworths",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compromised",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Nvidia made 'non-public' agreement with …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia made 'non-public' agreement with China, top lawyer tells Congress.",
-        "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-      ],
-      "vocab": [
-        {
-          "w": "'non-public'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "general",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "counsel",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
       "id": "rss-bbc-tech-11",
-      "title": "Seven key questions about the UK's socia…",
+      "title": "Anthropic tries to block Claude AI from …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Seven key questions about the UK's social media ban for under-16s.",
-        "When will the social media ban come in, what's included, how will age checks work and other questions answered."
+        "Anthropic tries to block Claude AI from being used to crack security systems.",
+        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
       ],
       "vocab": [
         {
-          "w": "questions",
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "included",
+          "w": "security",
           "cn": "（查词典）"
         },
         {
-          "w": "answered",
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measures",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-tech-12",
-      "title": "Social media to be banned for under-16s …",
+      "title": "Hacking suspects face online curbs in UK…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Social media to be banned for under-16s from May.",
-        "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
+        "Hacking suspects face online curbs in UK cyber-crime action plan.",
+        "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
       ],
       "vocab": [
         {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspects",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-crime",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anti-social",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behaviour",
+          "cn": "（查词典）"
+        },
+        {
           "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "estimates",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "criteria",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "youtube",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facebook",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-09",
+  "name": "TED Talks · Daily · 2026-12-10",
   "type": "passage",
-  "generatedAt": "2026-12-09T12:58:38.851Z",
+  "generatedAt": "2026-12-10T15:29:31.367Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "How AI agents could change online shoppi…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/tomgruber26",
+      "sentences": [
+        "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need.",
+        "What if there’s another way?",
+        "Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works only for you.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "e-commerce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "algorithms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advertisements",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "probably",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "another",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/tomgruber26",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "The 1-minute secret to forming a new hab…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -52,7 +95,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Ethereum's cofounder on the future of cr…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -93,7 +136,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Sunday Pick: Laverne Cox | from Design M…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -135,7 +178,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "AI broke cybersecurity — can it fix it? …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -176,7 +219,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "A comedian's plan to break out of the al…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -215,47 +258,6 @@
       ],
       "link": "http://go.ted.com/georgeciveris",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The clean energy juggernaut you didn’t k…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/barrysmitherman",
-      "sentences": [
-        "Texas pumps more oil and gas than any other state in America — yet on many days, more than half of its electricity comes from zero-carbon sources.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "electricity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "zero-carbon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sources",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/barrysmitherman",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3"
     }
   ]
 }

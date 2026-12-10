@@ -1,196 +1,140 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-09",
+  "name": "The Economist · Latest · 2026-12-10",
   "type": "passage",
-  "generatedAt": "2026-12-09T12:58:38.331Z",
+  "generatedAt": "2026-12-10T15:29:30.824Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Alternative vote: the AfD’s win in Saxon…",
+      "title": "Michael Caine rose from poor boy to star",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/09/alternative-vote-the-afds-win-in-saxony-anhalt",
+      "intro": "原文：https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
       "sentences": [
-        "Alternative vote: the AfD’s win in Saxony-Anhalt.",
-        "Also on the daily podcast: the surprising effects of motherhood on mental health and cracking an eggshell mystery"
+        "Michael Caine rose from poor boy to star.",
+        "Onr of the world’s best-loved actors died on December 1st, aged 93"
       ],
       "vocab": [
         {
-          "w": "alternative",
+          "w": "michael",
           "cn": "（查词典）"
         },
         {
-          "w": "saxony-anhalt",
+          "w": "best-loved",
           "cn": "（查词典）"
         },
         {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprising",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "effects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "motherhood",
+          "w": "december",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/09/alternative-vote-the-afds-win-in-saxony-anhalt",
+      "link": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "Middle East Dispatch newsletter: The qua…",
+      "title": "The best films of 2026, as picked by The…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
+      "intro": "原文：https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
       "sentences": [
-        "Middle East Dispatch newsletter: The quandary facing Gulf leaders.",
-        "Gregg Carlstrom, our Middle East correspondent, looks at the gap between public rhetoric and private sentiment in the region"
+        "The best films of 2026, as picked by The Economist.",
+        "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year"
       ],
       "vocab": [
         {
-          "w": "dispatch",
+          "w": "economist",
           "cn": "（查词典）"
         },
         {
-          "w": "newsletter",
+          "w": "soldiers",
           "cn": "（查词典）"
         },
         {
-          "w": "quandary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leaders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "carlstrom",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
+          "w": "starred",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/09/middle-east-dispatch-newsletter-the-quandary-facing-gulf-leaders",
+      "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
       "audio": ""
     },
     {
       "id": "rss-economist-3",
-      "title": "Why Europe loses startups to America",
+      "title": "Why J.R.R. Tolkien never goes out of dat…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/09/why-europe-loses-startups-to-america",
+      "intro": "原文：https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
       "sentences": [
-        "Why Europe loses startups to America.",
-        "A handpicked article read aloud from the latest issue of The Economist"
+        "Tolkien never goes out of date.",
+        "So long as power corrupts, evil rings will seem relevant"
       ],
       "vocab": [
         {
-          "w": "startups",
+          "w": "relevant",
+          "cn": "相关的"
+        },
+        {
+          "w": "tolkien",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
+          "w": "corrupts",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/09/why-europe-loses-startups-to-america",
+      "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
       "audio": ""
     },
     {
       "id": "rss-economist-4",
-      "title": "Gulf allies are angry with Donald Trump …",
+      "title": "Where can you find the world’s most unde…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+      "intro": "原文：https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
       "sentences": [
-        "Gulf allies are angry with Donald Trump and Democrats alike.",
-        "They are furious with America, but also fear abandonment"
+        "Where can you find the world’s most underrated museum?.",
+        "One of the largest collections of Van Goghs is tucked in a forest."
       ],
       "vocab": [
         {
-          "w": "democrats",
+          "w": "underrated",
           "cn": "（查词典）"
         },
         {
-          "w": "furious",
+          "w": "largest",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "abandonment",
+          "w": "collections",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
+      "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
       "audio": ""
     },
     {
       "id": "rss-economist-5",
-      "title": "Westminster is falling down",
+      "title": "AI has weakened the cryptography underpi…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/08/westminster-is-falling-down",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
       "sentences": [
-        "As MPs debate, endlessly, how to prop it up"
+        "AI has weakened the cryptography underpinning the digital economy.",
+        "The race to find provably secure alternatives has intensified"
       ],
       "vocab": [
         {
-          "w": "endlessly",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/08/westminster-is-falling-down",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Is bitcoin dead, for real this time?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "sentences": [
-        "Is bitcoin dead, for real this time?.",
-        "A cryptography breakthrough would be the final nail in the coffin"
-      ],
-      "vocab": [
-        {
-          "w": "bitcoin",
+          "w": "weakened",
           "cn": "（查词典）"
         },
         {
@@ -198,217 +142,126 @@
           "cn": "（查词典）"
         },
         {
-          "w": "breakthrough",
+          "w": "underpinning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "digital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "provably",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "link": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "The danger of giving your boss feedback",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
+      "sentences": [
+        "The danger of giving your boss feedback.",
+        "Lots of managers claim to welcome constructive criticism."
+      ],
+      "vocab": [
+        {
+          "w": "feedback",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "managers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "welcome",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "constructive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticism",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
       "audio": ""
     },
     {
       "id": "rss-economist-7",
-      "title": "The AfD is turning German politics upsid…",
+      "title": "The boss of Germany’s warship champion h…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
+      "intro": "原文：https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
       "sentences": [
-        "The AfD is turning German politics upside-down.",
-        "Its capture of power in Saxony-Anhalt marks a turning point in the country’s history"
+        "The boss of Germany’s warship champion has big ambitions.",
+        "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate"
       ],
       "vocab": [
         {
-          "w": "turning",
+          "w": "germany",
           "cn": "（查词典）"
         },
         {
-          "w": "politics",
+          "w": "warship",
           "cn": "（查词典）"
         },
         {
-          "w": "upside-down",
+          "w": "champion",
           "cn": "（查词典）"
         },
         {
-          "w": "capture",
+          "w": "ambitions",
           "cn": "（查词典）"
         },
         {
-          "w": "saxony-anhalt",
+          "w": "burkhard",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
+          "w": "shipyards",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down",
+      "link": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "Can a rudderless Substack thrive in the …",
+      "title": "China may have found a new way to steal …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
+      "intro": "原文：https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
       "sentences": [
-        "Can a rudderless Substack thrive in the AI era?.",
-        "New creators are struggling to break through"
+        "China may have found a new way to steal American AI.",
+        "Providers of training data are under fire for their work with Chinese customers"
       ],
       "vocab": [
         {
-          "w": "rudderless",
+          "w": "american",
           "cn": "（查词典）"
         },
         {
-          "w": "substack",
+          "w": "providers",
           "cn": "（查词典）"
         },
         {
-          "w": "creators",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggling",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Blighty newsletter: Andy Burnham’s PR jo…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/08/blighty-newsletter-andy-burnhams-pr-job",
-      "sentences": [
-        "Could Britain switch to proportional representation?",
-        "Hugo Gye, our political correspondent, investigates"
-      ],
-      "vocab": [
-        {
-          "w": "britain",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "proportional",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "representation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "political",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigates",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/08/blighty-newsletter-andy-burnhams-pr-job",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Reforms are making China’s courts more j…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "sentences": [
-        "Reforms are making China’s courts more just.",
-        "But the legal system offers little protection to those who cross the Communist Party"
-      ],
-      "vocab": [
-        {
-          "w": "reforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protection",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "communist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Analysing Africa newsletter: Has Abiy Ah…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
-      "sentences": [
-        "Analysing Africa newsletter: Has Abiy Ahmed staged a constitutional power-grab?.",
-        "Tom Gardner, our Africa correspondent, on the prime minister’s sweeping reforms"
-      ],
-      "vocab": [
-        {
-          "w": "analysing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "constitutional",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "power-grab",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gardner",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/08/analysing-africa-newsletter-has-abiy-ahmed-staged-a-constitutional-power-grab",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "China’s safety-net furore",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/08/chinas-safety-net-furore",
-      "sentences": [
-        "Our weekly podcast on China.",
-        "This week, why millions of Chinese aren’t sold on social security"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
+          "w": "training",
           "cn": "（查词典）"
         },
         {
@@ -416,11 +269,151 @@
           "cn": "（查词典）"
         },
         {
-          "w": "security",
+          "w": "customers",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/08/chinas-safety-net-furore",
+      "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "Space: The final frontier of war",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+      "sentences": [
+        "Space: The final frontier of war.",
+        "Countries are taking up arms in space"
+      ],
+      "vocab": [
+        {
+          "w": "frontier",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "countries",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
+      "title": "Chinese officials are taking a swing at …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
+      "sentences": [
+        "Chinese officials are taking a swing at golf.",
+        "The sport may be too bourgeois for the Communist Party"
+      ],
+      "vocab": [
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "officials",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bourgeois",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "communist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-11",
+      "title": "China shelters its universities and thei…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
+      "sentences": [
+        "China shelters its universities and their staff from outsiders.",
+        "The costs of a paranoid policy are becoming more apparent"
+      ],
+      "vocab": [
+        {
+          "w": "apparent",
+          "cn": "明显的"
+        },
+        {
+          "w": "shelters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "universities",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outsiders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "paranoid",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "The Nvidia scandal might be good for Sou…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
+      "sentences": [
+        "The Nvidia scandal might be good for South-East Asia.",
+        "Manic data-centre construction was overwhelming regulators"
+      ],
+      "vocab": [
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "south-east",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "data-centre",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "construction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overwhelming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulators",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
       "audio": ""
     }
   ]

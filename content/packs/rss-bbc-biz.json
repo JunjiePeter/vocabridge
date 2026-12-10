@@ -1,299 +1,110 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-09",
+  "name": "BBC News · Business · 2026-12-10",
   "type": "passage",
-  "generatedAt": "2026-12-09T12:58:38.209Z",
+  "generatedAt": "2026-12-10T15:29:30.684Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "JCB boss called before MPs over claims i…",
+      "title": "Iceland supermarket bought jet before bo…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "JCB boss called before MPs over claims its diggers are being sold to Russia.",
-        "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+        "Iceland supermarket bought jet before boss was made UK cost-of-living champion.",
+        "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
       ],
       "vocab": [
         {
-          "w": "diggers",
+          "w": "iceland",
           "cn": "（查词典）"
         },
         {
-          "w": "company",
+          "w": "supermarket",
           "cn": "（查词典）"
         },
         {
-          "w": "opposes",
+          "w": "cost-of-living",
           "cn": "（查词典）"
         },
         {
-          "w": "russia's",
+          "w": "champion",
           "cn": "（查词典）"
         },
         {
-          "w": "ukraine",
+          "w": "private",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "Anthropic tries to block Claude AI from …",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Anthropic tries to block Claude AI from being used to crack security systems.",
-        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
+        "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal.",
+        "Huang's conduct has led to several investigations into Nvidia's operations."
       ],
       "vocab": [
         {
-          "w": "anthropic",
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "huang's",
           "cn": "（查词典）"
         },
         {
-          "w": "security",
+          "w": "alleged",
           "cn": "（查词典）"
         },
         {
-          "w": "systems",
+          "w": "scandal",
           "cn": "（查词典）"
         },
         {
-          "w": "organisations",
+          "w": "conduct",
           "cn": "（查词典）"
         },
         {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "measures",
+          "w": "several",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
-      "title": "Are you one of the millions who will get…",
+      "title": "Royal Mail six-day delivery duty may nee…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Are you one of the millions who will get a £10 Christmas bonus?.",
-        "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas."
+        "Royal Mail six-day delivery duty may need to change, regulator says.",
+        "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation."
       ],
       "vocab": [
         {
-          "w": "millions",
+          "w": "six-day",
           "cn": "（查词典）"
         },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "receive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Executive linked to Megaspeed charged wi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China.",
-        "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
-      ],
-      "vocab": [
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "megaspeed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diverting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "singaporean",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "A resurgence for the soap that grows on …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "A resurgence for the soap that grows on trees.",
-        "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
-      ],
-      "vocab": [
-        {
-          "w": "resurgence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centuries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cleaning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "product",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "start-ups",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soapnuts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Ferrari boss says controversial EV was l…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ferrari boss says controversial EV was launched in wrong colour.",
-        "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May."
-      ],
-      "vocab": [
-        {
-          "w": "controversial",
-          "cn": "有争议的"
-        },
-        {
-          "w": "ferrari",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "launched",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "backlash",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unveiled",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "L&G confirms it will lose more than 300 …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "L&G confirms it will lose more than 300 staff.",
-        "The latest announcement is part of the company's job cuts plan unveiled in September."
-      ],
-      "vocab": [
-        {
-          "w": "confirms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "announcement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unveiled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "september",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "'Knock louder!' - Parcel delivery firms …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Knock louder!' - Parcel delivery firms may face stricter rules.",
-        "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries."
-      ],
-      "vocab": [
         {
           "w": "delivery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stricter",
           "cn": "（查词典）"
         },
         {
@@ -301,52 +112,283 @@
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "currently",
           "cn": "（查词典）"
         },
         {
-          "w": "experiencing",
+          "w": "deliver",
           "cn": "（查词典）"
         },
         {
-          "w": "difficulties",
+          "w": "letters",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
-      "title": "Call to speed up botched insulation repa…",
+      "id": "rss-bbc-biz-4",
+      "title": "Hargreaves Lansdown customers struggle t…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Call to speed up botched insulation repairs over fears it could take 10 years.",
-        "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year."
+        "Hargreaves Lansdown customers struggle to access checking service after cyber-attack.",
+        "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
       ],
       "vocab": [
         {
-          "w": "botched",
+          "w": "hargreaves",
           "cn": "（查词典）"
         },
         {
-          "w": "insulation",
+          "w": "lansdown",
           "cn": "（查词典）"
         },
         {
-          "w": "repairs",
+          "w": "customers",
           "cn": "（查词典）"
         },
         {
-          "w": "properties",
+          "w": "struggle",
           "cn": "（查词典）"
         },
         {
-          "w": "completed",
+          "w": "checking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Fake £21 foundation left a burning rash …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Fake £21 foundation left a burning rash minutes after applying it.",
+        "Here's how to avoid fakes.",
+        "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes."
+      ],
+      "vocab": [
+        {
+          "w": "foundation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minutes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "applying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "giorgia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "More teetotallers, more trade wars - the…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "More teetotallers, more trade wars - the woes facing California's wine industry.",
+        "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
+      ],
+      "vocab": [
+        {
+          "w": "teetotallers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "california's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "state's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "falling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dynamic",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "US inflation steady at 3.7% - here's wha…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US inflation steady at 3.7% - here's what is happening with prices.",
+        "US inflation eased slightly in November due to lower petrol prices."
+      ],
+      "vocab": [
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "slightly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "november",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Ofcom not 'shying away from fight' with …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban.",
+        "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
+      ],
+      "vocab": [
+        {
+          "w": "'shying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guidance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accessing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Gatwick Airport announces £7bn investmen…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Gatwick Airport announces £7bn investment.",
+        "The airport's chief executive says this is the largest investment in Gatwick's history."
+      ],
+      "vocab": [
+        {
+          "w": "gatwick",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airport",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announces",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airport's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "Federal Reserve hikes US interest rate a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Federal Reserve hikes US interest rate and signals further rises likely in 2027.",
+        "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      ],
+      "vocab": [
+        {
+          "w": "federal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reserve",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "signals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "further",
           "cn": "（查词典）"
         },
         {
@@ -354,24 +396,36 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-10",
-      "title": "World on borrowed time with AI safety, M…",
+      "id": "rss-bbc-biz-11",
+      "title": "Businesses told to patch systems over vu…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "World on borrowed time with AI safety, Microsoft warns.",
-        "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+        "Businesses told to patch systems over vulnerability in Microsoft software.",
+        "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
       ],
       "vocab": [
         {
-          "w": "borrowed",
+          "w": "weakness",
+          "cn": "短板"
+        },
+        {
+          "w": "businesses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vulnerability",
           "cn": "（查词典）"
         },
         {
@@ -379,101 +433,52 @@
           "cn": "（查词典）"
         },
         {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "something",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catastrophic",
+          "w": "software",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Nvidia made 'non-public' agreement with …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia made 'non-public' agreement with China, top lawyer tells Congress.",
-        "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-      ],
-      "vocab": [
-        {
-          "w": "'non-public'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "general",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "counsel",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Tories pledge to scrap stamp duty on sha…",
+      "title": "Chinese graduates are paying to secure o…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Tories pledge to scrap stamp duty on shares for most companies.",
-        "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
+        "Chinese graduates are paying to secure office jobs - only to find they are being scammed.",
+        "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
       ],
       "vocab": [
         {
-          "w": "companies",
+          "w": "chinese",
           "cn": "（查词典）"
         },
         {
-          "w": "received",
+          "w": "graduates",
           "cn": "（查词典）"
         },
         {
-          "w": "backing",
+          "w": "scammed",
           "cn": "（查词典）"
         },
         {
-          "w": "exchange",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "initially",
+          "w": "dollars",
           "cn": "（查词典）"
         },
         {
-          "w": "biggest",
+          "w": "recruitment",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
