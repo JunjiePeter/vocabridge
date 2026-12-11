@@ -1,466 +1,192 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-10",
+  "name": "BBC News · Top Stories · 2026-12-11",
   "type": "passage",
-  "generatedAt": "2026-12-10T15:29:30.623Z",
+  "generatedAt": "2026-12-11T16:37:02.590Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Eritrean nationals blocked from visiting…",
+      "title": "'No siren, no warning': At scene of Kyiv…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Eritrean nationals blocked from visiting UK after row over migrant returns."
+        "'No siren, no warning': At scene of Kyiv car bomb attack.",
+        "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter."
       ],
       "vocab": [
         {
-          "w": "eritrean",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nationals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "blocked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "visiting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "migrant",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returns",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Flu cases in hospital hit record high as…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Flu cases in hospital hit record high as NHS warns of tough winter.",
-        "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021."
-      ],
-      "vocab": [
-        {
-          "w": "hospital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "patients",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "UK life expectancy at highest-ever level…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK life expectancy at highest-ever level but north-south divide widens.",
-        "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives."
-      ],
-      "vocab": [
-        {
-          "w": "expectancy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highest-ever",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "north-south",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "average",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "although",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "glasgow",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Subject of 'real-life Truman Show' says …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed.",
-        "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
-      ],
-      "vocab": [
-        {
-          "w": "subject",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'real-life",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "embarrassed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comedian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wallbridge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "documentary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Apprentice star made 'millions' selling …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Apprentice star made 'millions' selling unproven treatment for illness and disease.",
-        "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\"."
-      ],
-      "vocab": [
-        {
-          "w": "apprentice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'millions'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "selling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unproven",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "treatment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "illness",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "2027 predicted to be world's hottest yea…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "2027 predicted to be world's hottest year on record, says Met Office.",
-        "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027."
-      ],
-      "vocab": [
-        {
-          "w": "predicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hottest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stacked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "human-induced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Why Met Office scientists are ‘truly sho…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast.",
-        "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
-      ],
-      "vocab": [
-        {
-          "w": "scientists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shocked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forecast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stacked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "human-induced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "climate",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Iceland supermarket bought jet before bo…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Iceland supermarket bought jet before boss was made UK cost-of-living champion.",
-        "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
-      ],
-      "vocab": [
-        {
-          "w": "iceland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cost-of-living",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "champion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "private",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Putin says conquest of east Ukraine 'ine…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end.",
-        "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
-      ],
-      "vocab": [
-        {
-          "w": "conquest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'inevitable'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "marathon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "phone-in",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Is it safe for teens to lift weights? Wh…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Is it safe for teens to lift weights?",
-        "A look at why gyms impose restrictions on under 16s - and whether the rules are justified."
-      ],
-      "vocab": [
-        {
-          "w": "weights",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "restrictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justified",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "'Just a brilliant broadcaster': Ian Robe…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Just a brilliant broadcaster': Ian Robertson remembered by his successor.",
-        "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones"
-      ],
-      "vocab": [
-        {
-          "w": "brilliant",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "broadcaster'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "robertson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "remembered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "successor",
+          "w": "warning'",
           "cn": "（查词典）"
         },
         {
           "w": "correspondent",
           "cn": "（查词典）"
+        },
+        {
+          "w": "johnson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reporting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explosion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainian",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-12",
-      "title": "Chinese graduates are paying to secure o…",
+      "id": "rss-bbc-news-2",
+      "title": "Worst A&Es for corridor care revealed - …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Chinese graduates are paying to secure office jobs - only to find they are being scammed.",
-        "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+        "Worst A&Es for corridor care revealed - is your local hospital one of them?.",
+        "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England."
       ],
       "vocab": [
         {
-          "w": "chinese",
+          "w": "corridor",
           "cn": "（查词典）"
         },
         {
-          "w": "graduates",
+          "w": "revealed",
           "cn": "（查词典）"
         },
         {
-          "w": "scammed",
+          "w": "hospital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "england",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Lyse Doucet: Ousted and in opposition, N…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback.",
+        "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent."
+      ],
+      "vocab": [
+        {
+          "w": "opposition",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netanyahu",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "already",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "plotting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comeback",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decades",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Scot convicted in Thailand after 'phone …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas.",
+        "Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist."
+      ],
+      "vocab": [
+        {
+          "w": "convicted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thailand",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mistake'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspended",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentence",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Punch, the internet-famous monkey, dies …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Punch, the internet-famous monkey, dies aged one at Japanese zoo.",
+        "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced."
+      ],
+      "vocab": [
+        {
+          "w": "internet-famous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "japanese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "macaque",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "captured",
           "cn": "（查词典）"
         },
         {
@@ -468,15 +194,286 @@
           "cn": "（查词典）"
         },
         {
-          "w": "dollars",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recruitment",
+          "w": "abandoned",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Hundreds of head-injury claims thrown ou…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hundreds of head-injury claims thrown out of landmark rugby case.",
+        "More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case."
+      ],
+      "vocab": [
+        {
+          "w": "hundreds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "head-injury",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "landmark",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "authorities",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "compensation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "injuries",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "School spent £10k on mentors trained in …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "School spent £10k on mentors trained in Apprentice star's unproven technique.",
+        "Longridge High School in Preston paid \"facilitators\" linked to the Belief Coding wellness brand."
+      ],
+      "vocab": [
+        {
+          "w": "mentors",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trained",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "apprentice",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unproven",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technique",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "longridge",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Fury v Joshua superfight sees atmosphere…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive.",
+        "Where can you watch the fight, will the bars be open, and will there be trains?"
+      ],
+      "vocab": [
+        {
+          "w": "superfight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "atmosphere",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cardiff",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Catherine to host annual royal carol ser…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Catherine to host annual royal carol service at Westminster Abbey.",
+        "The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert."
+      ],
+      "vocab": [
+        {
+          "w": "catherine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "westminster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "princess",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "workers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Eritreans flee to the mountains as milit…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Eritreans flee to the mountains as military call-up intensifies.",
+        "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+      ],
+      "vocab": [
+        {
+          "w": "eritreans",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mountains",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "call-up",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intensifies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "authorities",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "God, drugs and rock 'n' roll - the true …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie.",
+        "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death."
+      ],
+      "vocab": [
+        {
+          "w": "meanings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mclean's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sparked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fevered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "speculation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Gadi Eisenkot is Israel's new PM – how c…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Gadi Eisenkot is Israel's new PM – how could it change the country?.",
+        "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+      ],
+      "vocab": [
+        {
+          "w": "diverse",
+          "cn": "多样的"
+        },
+        {
+          "w": "eisenkot",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "israel's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "coalition",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

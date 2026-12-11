@@ -1,11 +1,336 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-10",
+  "name": "The Economist · Latest · 2026-12-11",
   "type": "passage",
-  "generatedAt": "2026-12-10T15:29:30.824Z",
+  "generatedAt": "2026-12-11T16:37:02.670Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "On a winter’s night 100 years ago, Agath…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
+      "sentences": [
+        "On a winter’s night 100 years ago, Agatha Christie vanished.",
+        "The scandal she ignited in 1926 became a mystery that has lasted a century"
+      ],
+      "vocab": [
+        {
+          "w": "christie",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vanished",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ignited",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mystery",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "century",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "What to watch this week",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/11/what-to-watch-this-week",
+      "sentences": [
+        "What to watch this week.",
+        "Speechwriters, divas and murderers feature on our list"
+      ],
+      "vocab": [
+        {
+          "w": "speechwriters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "murderers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "feature",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/11/what-to-watch-this-week",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Drum Tower newsletter: An arms race in s…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
+      "sentences": [
+        "Drum Tower newsletter: An arms race in space.",
+        "China is America’s new rival in orbit, writes Anton La Guardia, our diplomatic editor"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guardia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diplomatic",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Hasta la vista, Bibi: Israel gets a new …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/11/hasta-la-vista-bibi-israel-gets-a-new-government",
+      "sentences": [
+        "Hasta la vista, Bibi: Israel gets a new government.",
+        "Also on the daily podcast: a notorious Chinese prison expands and a tribute to a gold-flecked archaeologist"
+      ],
+      "vocab": [
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "notorious",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tribute",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/11/hasta-la-vista-bibi-israel-gets-a-new-government",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "2026 the year in photos",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
+      "sentences": [
+        "2026 the year in photos.",
+        "Images that defined the past 12 months"
+      ],
+      "vocab": [
+        {
+          "w": "defined",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "What the biggest and newest Guggenheim r…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
+      "sentences": [
+        "What the biggest and newest Guggenheim reveals.",
+        "Art museums are brands as well as buildings"
+      ],
+      "vocab": [
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guggenheim",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reveals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "museums",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buildings",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "The Ukraine war is among the deadliest i…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
+      "sentences": [
+        "The Ukraine war is among the deadliest in two centuries.",
+        "Our analysis of historical conflicts"
+      ],
+      "vocab": [
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deadliest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "centuries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "historical",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conflicts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "A trip to the home of IKEA",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
+      "sentences": [
+        "Our podcast on markets, the economy and business.",
+        "This week, we take a long sheet of paper, a tiny pencil and get lost in the flat-pack furniture business"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "flat-pack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "furniture",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "Essential India newsletter: What ails In…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
+      "sentences": [
+        "Essential India newsletter: What ails Indian aviation?.",
+        "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising"
+      ],
+      "vocab": [
+        {
+          "w": "essential",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "aviation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "columnist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passenger",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "numbers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
       "title": "Michael Caine rose from poor boy to star",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -14,7 +339,7 @@
       "intro": "原文：https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
       "sentences": [
         "Michael Caine rose from poor boy to star.",
-        "Onr of the world’s best-loved actors died on December 1st, aged 93"
+        "One of the world’s best-loved actors died on December 1st, aged 93"
       ],
       "vocab": [
         {
@@ -34,7 +359,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-11",
       "title": "The best films of 2026, as picked by The…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -63,7 +388,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-12",
       "title": "Why J.R.R. Tolkien never goes out of dat…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -89,331 +414,6 @@
         }
       ],
       "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Where can you find the world’s most unde…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
-      "sentences": [
-        "Where can you find the world’s most underrated museum?.",
-        "One of the largest collections of Van Goghs is tucked in a forest."
-      ],
-      "vocab": [
-        {
-          "w": "underrated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "largest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collections",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/10/where-can-you-find-the-worlds-most-underrated-museum",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "AI has weakened the cryptography underpi…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
-      "sentences": [
-        "AI has weakened the cryptography underpinning the digital economy.",
-        "The race to find provably secure alternatives has intensified"
-      ],
-      "vocab": [
-        {
-          "w": "weakened",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cryptography",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "underpinning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "digital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "provably",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "The danger of giving your boss feedback",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
-      "sentences": [
-        "The danger of giving your boss feedback.",
-        "Lots of managers claim to welcome constructive criticism."
-      ],
-      "vocab": [
-        {
-          "w": "feedback",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "managers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "welcome",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "constructive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "criticism",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The boss of Germany’s warship champion h…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
-      "sentences": [
-        "The boss of Germany’s warship champion has big ambitions.",
-        "Oliver Burkhard wants Europe’s shipyards to scale up—and consolidate"
-      ],
-      "vocab": [
-        {
-          "w": "germany",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "champion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ambitions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burkhard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shipyards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "China may have found a new way to steal …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
-      "sentences": [
-        "China may have found a new way to steal American AI.",
-        "Providers of training data are under fire for their work with Chinese customers"
-      ],
-      "vocab": [
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "providers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "training",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Space: The final frontier of war",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
-      "sentences": [
-        "Space: The final frontier of war.",
-        "Countries are taking up arms in space"
-      ],
-      "vocab": [
-        {
-          "w": "frontier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "countries",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Chinese officials are taking a swing at …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
-      "sentences": [
-        "Chinese officials are taking a swing at golf.",
-        "The sport may be too bourgeois for the Communist Party"
-      ],
-      "vocab": [
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "officials",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bourgeois",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "communist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "China shelters its universities and thei…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
-      "sentences": [
-        "China shelters its universities and their staff from outsiders.",
-        "The costs of a paranoid policy are becoming more apparent"
-      ],
-      "vocab": [
-        {
-          "w": "apparent",
-          "cn": "明显的"
-        },
-        {
-          "w": "shelters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "universities",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outsiders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "paranoid",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "The Nvidia scandal might be good for Sou…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
-      "sentences": [
-        "The Nvidia scandal might be good for South-East Asia.",
-        "Manic data-centre construction was overwhelming regulators"
-      ],
-      "vocab": [
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "south-east",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "data-centre",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "construction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overwhelming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulators",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
       "audio": ""
     }
   ]

@@ -1,52 +1,319 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-10",
+  "name": "BBC News · Technology · 2026-12-11",
   "type": "passage",
-  "generatedAt": "2026-12-10T15:29:30.648Z",
+  "generatedAt": "2026-12-11T16:37:02.605Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "Hargreaves Lansdown customers struggle t…",
+      "title": "Harry, Meghan and ex-PMs' passports appe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hargreaves Lansdown customers struggle to access checking service after cyber-attack.",
-        "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
+        "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach.",
+        "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
       ],
       "vocab": [
         {
-          "w": "hargreaves",
+          "w": "ex-pms'",
           "cn": "（查词典）"
         },
         {
-          "w": "lansdown",
+          "w": "passports",
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "exposed",
           "cn": "（查词典）"
         },
         {
-          "w": "struggle",
+          "w": "security",
           "cn": "（查词典）"
         },
         {
-          "w": "checking",
+          "w": "researcher",
           "cn": "（查词典）"
         },
         {
-          "w": "service",
+          "w": "countries'",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-tech-2",
+      "title": "Zoe Kleinman: The passport hacker was on…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time.",
+        "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
+      ],
+      "vocab": [
+        {
+          "w": "kleinman",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passport",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weaknesses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criminals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Acorn Computers co-founder Chris Curry d…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Acorn Computers co-founder Chris Curry dies aged 80.",
+        "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
+      ],
+      "vocab": [
+        {
+          "w": "computers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "co-founder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "developed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "introduced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Oil price falls to lowest since August o…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Oil price falls to lowest since August on US-Iran war peace hopes.",
+        "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
+      ],
+      "vocab": [
+        {
+          "w": "benchmark",
+          "cn": "基准"
+        },
+        {
+          "w": "us-iran",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hostilities",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Huang testimony angers US lawmakers desp…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales.",
+        "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      ],
+      "vocab": [
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overhaul",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "Who is Time Person of The Year Dario Amo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Who is Time Person of The Year Dario Amodei?.",
+        "It comes as advances made by AI are triggering increased concerns about the technology."
+      ],
+      "vocab": [
+        {
+          "w": "advances",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "triggering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increased",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "concerns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
+      "title": "Why packaging is becoming collectable",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why packaging is becoming collectable.",
+        "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
+      ],
+      "vocab": [
+        {
+          "w": "packaging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collectable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "elaborate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shoppers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "something",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-8",
+      "title": "AI firms want Australia to change copyri…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "AI firms want Australia to change copyright laws - artists are crying foul.",
+        "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
+      ],
+      "vocab": [
+        {
+          "w": "australia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "copyright",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "turning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-9",
       "title": "ChatGPT spots man is having stroke in ch…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +354,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-10",
+      "title": "Hargreaves Lansdown customers struggle t…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hargreaves Lansdown customers struggle to access checking service after cyber-attack.",
+        "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
+      ],
+      "vocab": [
+        {
+          "w": "hargreaves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lansdown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "checking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-11",
       "title": "Data of 1.7 million passengers stolen in…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-12",
       "title": "Nvidia cuts Jensen Huang's pay to $1 and…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -162,322 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-5",
-      "title": "Ofcom not 'shying away from fight' with …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban.",
-        "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
-      ],
-      "vocab": [
-        {
-          "w": "'shying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "guidance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accessing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-6",
-      "title": "More kids on Instagram and TikTok than b…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "More kids on Instagram and TikTok than before Australia's social media ban, survey shows.",
-        "More children reported using eight out of ten platforms than they did before the ban came into effect."
-      ],
-      "vocab": [
-        {
-          "w": "instagram",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "children",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reported",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platforms",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "NI numbers and account information stole…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack.",
-        "Other personal information including names and dates of birth was compromised in the incident."
-      ],
-      "vocab": [
-        {
-          "w": "numbers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "account",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hargreaves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lansdown",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attack",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Businesses told to patch systems over vu…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Businesses told to patch systems over vulnerability in Microsoft software.",
-        "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
-      ],
-      "vocab": [
-        {
-          "w": "weakness",
-          "cn": "短板"
-        },
-        {
-          "w": "businesses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "systems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vulnerability",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "microsoft",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "software",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Megaspeed denies links to man accused of…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Megaspeed denies links to man accused of diverting Nvidia chips to China.",
-        "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so."
-      ],
-      "vocab": [
-        {
-          "w": "megaspeed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accused",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diverting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "megaspeed's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "claiming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "AI warning from doctors as families blam…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "AI warning from doctors as families blame ChatGPT for sons' deaths.",
-        "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend."
-      ],
-      "vocab": [
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "doctors",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "families",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chatgpt",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "teenagers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "awareness",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Anthropic tries to block Claude AI from …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic tries to block Claude AI from being used to crack security systems.",
-        "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "systems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "organisations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "measures",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Hacking suspects face online curbs in UK…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hacking suspects face online curbs in UK cyber-crime action plan.",
-        "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan."
-      ],
-      "vocab": [
-        {
-          "w": "hacking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-crime",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anti-social",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "behaviour",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

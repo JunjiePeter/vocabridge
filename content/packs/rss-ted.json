@@ -1,11 +1,98 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-10",
+  "name": "TED Talks · Daily · 2026-12-11",
   "type": "passage",
-  "generatedAt": "2026-12-10T15:29:31.367Z",
+  "generatedAt": "2026-12-11T16:37:03.010Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Want someone to change? Ask this questio…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/philipjameson",
+      "sentences": [
+        "Why is it so hard to get someone to change?",
+        "Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get done.",
+        "He breaks down why people push back against change — and the one question that could help your next idea take flight.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "someone",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leadership",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jameson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "watching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "colleagues",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resistant",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/philipjameson",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "Clean energy got 99% cheaper. Why aren’t…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/steyerharder",
+      "sentences": [
+        "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world.",
+        "So why is the US racing to build natural gas plants to power the AI boom?",
+        "Investor and climate activist Tom Steyer sits down with energy journalist Amy Harder to talk about a fix to the grid that could keep data centers running without new gas.",
+        "Steyer also shares why the best way to get people to care about climate is to talk about their power bills.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "batteries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "undercuts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "natural",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "climate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "activist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/steyerharder",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "How AI agents could change online shoppi…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +135,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "The 1-minute secret to forming a new hab…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -95,7 +182,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "Ethereum's cofounder on the future of cr…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -136,7 +223,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "Sunday Pick: Laverne Cox | from Design M…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -176,88 +263,6 @@
       ],
       "link": "http://ted.com/podcasts",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "AI broke cybersecurity — can it fix it? …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/mikkohypponen",
-      "sentences": [
-        "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "cybersecurity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researcher",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hypponen",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hacking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "believed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "privacy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/mikkohypponen",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "A comedian's plan to break out of the al…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/georgeciveris",
-      "sentences": [
-        "In this quick-witted performance, comedian George Civeris offers his take on fixing American politics, breaking out of niche internet subcultures and getting back on the same page with your neighbors.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "quick-witted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "performance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comedian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "civeris",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/georgeciveris",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3"
     }
   ]
 }
