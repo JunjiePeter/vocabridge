@@ -1,479 +1,483 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-11",
+  "name": "BBC News · Top Stories · 2026-12-12",
   "type": "passage",
-  "generatedAt": "2026-12-11T16:37:02.590Z",
+  "generatedAt": "2026-12-12T15:41:24.717Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "'No siren, no warning': At scene of Kyiv…",
+      "title": "Moment blast rips through Serbia explosi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'No siren, no warning': At scene of Kyiv car bomb attack.",
-        "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter."
+        "Moment blast rips through Serbia explosives factory.",
+        "A number of people are dead and hundreds injured, local officials say."
       ],
       "vocab": [
         {
-          "w": "warning'",
+          "w": "explosives",
           "cn": "（查词典）"
         },
         {
-          "w": "correspondent",
+          "w": "factory",
           "cn": "（查词典）"
         },
-        {
-          "w": "johnson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reporting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explosion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukrainian",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Worst A&Es for corridor care revealed - …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Worst A&Es for corridor care revealed - is your local hospital one of them?.",
-        "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England."
-      ],
-      "vocab": [
-        {
-          "w": "corridor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revealed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hospital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Lyse Doucet: Ousted and in opposition, N…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback.",
-        "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent."
-      ],
-      "vocab": [
-        {
-          "w": "opposition",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netanyahu",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "already",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "plotting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comeback",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decades",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Scot convicted in Thailand after 'phone …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas.",
-        "Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist."
-      ],
-      "vocab": [
-        {
-          "w": "convicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thailand",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mistake'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspended",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentence",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Punch, the internet-famous monkey, dies …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Punch, the internet-famous monkey, dies aged one at Japanese zoo.",
-        "A Japanese macaque monkey that captured the hearts of millions after being abandoned by his mother has died, the zoo where he was kept has announced."
-      ],
-      "vocab": [
-        {
-          "w": "internet-famous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "japanese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "macaque",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "captured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "abandoned",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/c69w929ynr79o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Hundreds of head-injury claims thrown ou…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hundreds of head-injury claims thrown out of landmark rugby case.",
-        "More than 500 claims against rugby authorities for compensation for head injuries have been thrown out of a landmark case."
-      ],
-      "vocab": [
         {
           "w": "hundreds",
           "cn": "（查词典）"
         },
         {
-          "w": "head-injury",
+          "w": "injured",
           "cn": "（查词典）"
         },
         {
-          "w": "landmark",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "authorities",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compensation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "injuries",
+          "w": "officials",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Chris Mason: Burnham's Manchester City d…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Chris Mason: Burnham's Manchester City dealings are about much more than football.",
+        "The prime minister released a list of 54 events and meetings involving figures from the club on Friday"
+      ],
+      "vocab": [
+        {
+          "w": "burnham's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "manchester",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dealings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "football",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "released",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Gaza doctors save baby delivered from mo…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Gaza doctors save baby delivered from mother killed in Israeli air strike.",
+        "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+      ],
+      "vocab": [
+        {
+          "w": "doctors",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "delivered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "israeli",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shattered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cautious",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "UK set for exceptionally mild week as te…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK set for exceptionally mild week as temperatures could soar to 17C.",
+        "After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains."
+      ],
+      "vocab": [
+        {
+          "w": "exceptionally",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "temperatures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weekend",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explains",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Sports presenter Mike Bushell leaving BB…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Sports presenter Mike Bushell leaving BBC after 37 years.",
+        "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor"
+      ],
+      "vocab": [
+        {
+          "w": "presenter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bushell",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leaving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "present",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breakfast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "favourite",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "A psychiatrist who killed her husband es…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "A psychiatrist who killed her husband escaped jail by impersonating her daughter.",
+        "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+      ],
+      "vocab": [
+        {
+          "w": "psychiatrist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "husband",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "escaped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impersonating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "daughter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jessica",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "School spent £10k on mentors trained in …",
+      "title": "I tried to lower my biological age by 10…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "School spent £10k on mentors trained in Apprentice star's unproven technique.",
-        "Longridge High School in Preston paid \"facilitators\" linked to the Belief Coding wellness brand."
+        "I tried to lower my biological age by 10 years in 10 weeks - here's how.",
+        "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process."
       ],
       "vocab": [
         {
-          "w": "mentors",
+          "w": "biological",
           "cn": "（查词典）"
         },
         {
-          "w": "trained",
+          "w": "hayward",
           "cn": "（查词典）"
         },
         {
-          "w": "apprentice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unproven",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technique",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "longridge",
+          "w": "process",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Fury v Joshua superfight sees atmosphere…",
+      "title": "Nick Robinson: Burnham's big plan for Br…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive.",
-        "Where can you watch the fight, will the bars be open, and will there be trains?"
+        "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making.",
+        "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?"
       ],
       "vocab": [
         {
-          "w": "superfight",
+          "w": "robinson",
           "cn": "（查词典）"
         },
         {
-          "w": "atmosphere",
+          "w": "burnham's",
           "cn": "（查词典）"
         },
         {
-          "w": "cardiff",
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lifetime",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "published",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "credible",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Catherine to host annual royal carol ser…",
+      "title": "We said goodbye to our brothers and neve…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Catherine to host annual royal carol service at Westminster Abbey.",
-        "The Princess of Wales will be joined by senior royals, stars and charity workers for her carol concert."
+        "We said goodbye to our brothers and never saw them alive again.",
+        "Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out."
       ],
       "vocab": [
         {
-          "w": "catherine",
+          "w": "goodbye",
           "cn": "（查词典）"
         },
         {
-          "w": "service",
+          "w": "brothers",
           "cn": "（查词典）"
         },
         {
-          "w": "westminster",
+          "w": "seventeen",
           "cn": "（查词典）"
         },
         {
-          "w": "princess",
+          "w": "abducted",
           "cn": "（查词典）"
         },
         {
-          "w": "charity",
+          "w": "murdered",
           "cn": "（查词典）"
         },
         {
-          "w": "workers",
+          "w": "secretly",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Eritreans flee to the mountains as milit…",
+      "title": "Outdated 'no water' advice for surgery p…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Eritreans flee to the mountains as military call-up intensifies.",
-        "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+        "Outdated 'no water' advice for surgery patients scrapped by NHS.",
+        "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines."
       ],
       "vocab": [
         {
-          "w": "eritreans",
+          "w": "outdated",
           "cn": "（查词典）"
         },
         {
-          "w": "mountains",
+          "w": "surgery",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "patients",
           "cn": "（查词典）"
         },
         {
-          "w": "call-up",
+          "w": "scrapped",
           "cn": "（查词典）"
         },
         {
-          "w": "intensifies",
+          "w": "stopping",
           "cn": "（查词典）"
         },
         {
-          "w": "authorities",
+          "w": "allowed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "God, drugs and rock 'n' roll - the true …",
+      "title": "Burnham insists 10-year-plan will show h…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie.",
-        "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death."
+        "Burnham insists 10-year-plan will show he can face up to decisions.",
+        "The prime minister is due to set out his long-term vision for the country next week."
       ],
       "vocab": [
         {
-          "w": "meanings",
+          "w": "burnham",
           "cn": "（查词典）"
         },
         {
-          "w": "mclean's",
+          "w": "insists",
           "cn": "（查词典）"
         },
         {
-          "w": "american",
+          "w": "-year-plan",
           "cn": "（查词典）"
         },
         {
-          "w": "sparked",
+          "w": "decisions",
           "cn": "（查词典）"
         },
         {
-          "w": "fevered",
+          "w": "minister",
           "cn": "（查词典）"
         },
         {
-          "w": "speculation",
+          "w": "long-term",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Gadi Eisenkot is Israel's new PM – how c…",
+      "title": "Fury and Joshua - the end of an era, but…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Gadi Eisenkot is Israel's new PM – how could it change the country?.",
-        "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+        "Fury and Joshua - the end of an era, but not the farewell boxing wanted.",
+        "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad."
       ],
       "vocab": [
         {
-          "w": "diverse",
-          "cn": "多样的"
-        },
-        {
-          "w": "eisenkot",
+          "w": "farewell",
           "cn": "（查词典）"
         },
         {
-          "w": "israel's",
+          "w": "anthony",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
+          "w": "brought",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "curtain",
           "cn": "（查词典）"
         },
         {
-          "w": "coalition",
+          "w": "british",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "heavyweight",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

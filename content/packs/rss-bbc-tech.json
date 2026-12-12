@@ -1,11 +1,93 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-11",
+  "name": "BBC News · Technology · 2026-12-12",
   "type": "passage",
-  "generatedAt": "2026-12-11T16:37:02.605Z",
+  "generatedAt": "2026-12-12T15:41:24.732Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Ryanair and Jet2 hit by data breach on 5…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
+        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      ],
+      "vocab": [
+        {
+          "w": "ryanair",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "limited",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impacted",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Jensen Huang was unsure if he had securi…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Jensen Huang was unsure if he had security clearance.",
+        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      ],
+      "vocab": [
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approach",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
       "title": "Harry, Meghan and ex-PMs' passports appe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,36 +128,40 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
-      "title": "Zoe Kleinman: The passport hacker was on…",
+      "id": "rss-bbc-tech-4",
+      "title": "Flaws exposed by an 'ethical hacker' hig…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
       "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time.",
+        "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems.",
         "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
       ],
       "vocab": [
         {
-          "w": "kleinman",
+          "w": "exposed",
           "cn": "（查词典）"
         },
         {
-          "w": "passport",
+          "w": "'ethical",
           "cn": "（查词典）"
         },
         {
-          "w": "weaknesses",
+          "w": "hacker'",
           "cn": "（查词典）"
         },
         {
-          "w": "criminals",
+          "w": "highlight",
           "cn": "（查词典）"
         },
         {
-          "w": "changing",
+          "w": "increasingly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fragile-looking",
           "cn": "（查词典）"
         }
       ],
@@ -83,7 +169,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-5",
       "title": "Acorn Computers co-founder Chris Curry d…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +210,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Oil price falls to lowest since August o…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -153,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "Huang testimony angers US lawmakers desp…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -194,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Who is Time Person of The Year Dario Amo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -231,7 +317,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "Why packaging is becoming collectable",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -272,7 +358,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "AI firms want Australia to change copyri…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -313,7 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "ChatGPT spots man is having stroke in ch…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -354,7 +440,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "Hargreaves Lansdown customers struggle t…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -392,84 +478,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Data of 1.7 million passengers stolen in…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Data of 1.7 million passengers stolen in Singapore Changi airport hack.",
-        "The airport is now warning passengers to be on alert for scam calls or emails."
-      ],
-      "vocab": [
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "singapore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "airport",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal.",
-        "Huang's conduct has led to several investigations into Nvidia's operations."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "alleged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conduct",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "several",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

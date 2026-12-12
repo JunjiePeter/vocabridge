@@ -1,11 +1,93 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-11",
+  "name": "BBC News · Business · 2026-12-12",
   "type": "passage",
-  "generatedAt": "2026-12-11T16:37:02.619Z",
+  "generatedAt": "2026-12-12T15:41:24.749Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Ryanair and Jet2 hit by data breach on 5…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
+        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      ],
+      "vocab": [
+        {
+          "w": "ryanair",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "limited",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impacted",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Jensen Huang was unsure if he had securi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Jensen Huang was unsure if he had security clearance.",
+        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      ],
+      "vocab": [
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approach",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
       "title": "UK economy stalls in October but overall…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +124,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-4",
       "title": "Drivers charged up to 12p more per litre…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -80,76 +162,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "Oil price falls to lowest since August o…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Oil price falls to lowest since August on US-Iran war peace hopes.",
-        "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-      ],
-      "vocab": [
-        {
-          "w": "benchmark",
-          "cn": "基准"
-        },
-        {
-          "w": "us-iran",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hostilities",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Huang testimony angers US lawmakers desp…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales.",
-        "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-      ],
-      "vocab": [
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overhaul",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -236,6 +248,76 @@
     },
     {
       "id": "rss-bbc-biz-7",
+      "title": "Oil price falls to lowest since August o…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Oil price falls to lowest since August on US-Iran war peace hopes.",
+        "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
+      ],
+      "vocab": [
+        {
+          "w": "benchmark",
+          "cn": "基准"
+        },
+        {
+          "w": "us-iran",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hostilities",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Huang testimony angers US lawmakers desp…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales.",
+        "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      ],
+      "vocab": [
+        {
+          "w": "testimony",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overhaul",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "huang's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "NHS contract with Palantir to cost three…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -272,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-10",
       "title": "More than £9bn lost to Covid fraud still…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -313,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
+      "id": "rss-bbc-biz-11",
       "title": "What GWR renationalisation means for pas…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -354,7 +436,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-10",
+      "id": "rss-bbc-biz-12",
       "title": "Construction jobs shielded as visa rules…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -392,84 +474,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Who is Time Person of The Year Dario Amo…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Who is Time Person of The Year Dario Amodei?.",
-        "It comes as advances made by AI are triggering increased concerns about the technology."
-      ],
-      "vocab": [
-        {
-          "w": "advances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "triggering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increased",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Iceland supermarket bought jet before bo…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Iceland supermarket bought jet before boss was made UK cost-of-living champion.",
-        "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
-      ],
-      "vocab": [
-        {
-          "w": "iceland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cost-of-living",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "champion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "private",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

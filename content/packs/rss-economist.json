@@ -1,11 +1,241 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-11",
+  "name": "The Economist · Latest · 2026-12-12",
   "type": "passage",
-  "generatedAt": "2026-12-11T16:37:02.670Z",
+  "generatedAt": "2026-12-12T15:41:24.870Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Plot Twist newsletter: The best museums …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
+      "sentences": [
+        "Plot Twist newsletter: The best museums you’ve never heard of.",
+        "Alexandra Suich Bass, our culture editor, looks at the collections worth your time"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "museums",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alexandra",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "culture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "collections",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Checks and Balance newsletter: Medicare …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+      "sentences": [
+        "Checks and Balance newsletter: Medicare for Some.",
+        "John Prideaux, our executive editor, on what it would take to give all Americans health care"
+      ],
+      "vocab": [
+        {
+          "w": "balance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "medicare",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prideaux",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "americans",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Backstage in Amish Country",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
+      "sentences": [
+        "The small town where mega-concerts are made"
+      ],
+      "vocab": [
+        {
+          "w": "mega-concerts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Vladimir Putin’s conflict moves to Kyiv’…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
+      "sentences": [
+        "Vladimir Putin’s conflict moves to Kyiv’s streets.",
+        "A suspected car bomb suggests his agents are back at work in Ukraine"
+      ],
+      "vocab": [
+        {
+          "w": "vladimir",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conflict",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suggests",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Cover Story newsletter: How Putin’s war …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
+      "sentences": [
+        "Cover Story newsletter: How Putin’s war is wrecking Russia.",
+        "An exclusive look at how we designed our cover"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wrecking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exclusive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "How long should you leave food on the ta…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+      "sentences": [
+        "How long should you leave food on the table?.",
+        "Our holiday guide to keeping stomach bugs at bay"
+      ],
+      "vocab": [
+        {
+          "w": "holiday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "keeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stomach",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "The next chapter in the Middle East",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/11/the-next-chapter-in-the-middle-east",
+      "sentences": [
+        "Our weekly podcast on America.",
+        "This week, what politicians will do about Israel and Iran"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politicians",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/11/the-next-chapter-in-the-middle-east",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
       "title": "On a winter’s night 100 years ago, Agath…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +276,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-9",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +305,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-10",
       "title": "Drum Tower newsletter: An arms race in s…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -108,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-11",
       "title": "Hasta la vista, Bibi: Israel gets a new …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +379,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-12",
       "title": "2026 the year in photos",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -167,253 +397,6 @@
         }
       ],
       "link": "https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "What the biggest and newest Guggenheim r…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
-      "sentences": [
-        "What the biggest and newest Guggenheim reveals.",
-        "Art museums are brands as well as buildings"
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "guggenheim",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reveals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "museums",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buildings",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/10/what-the-biggest-and-newest-guggenheim-reveals",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The Ukraine war is among the deadliest i…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
-      "sentences": [
-        "The Ukraine war is among the deadliest in two centuries.",
-        "Our analysis of historical conflicts"
-      ],
-      "vocab": [
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deadliest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "centuries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysis",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "historical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conflicts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/graphic-detail/2026/12/10/the-ukraine-war-is-among-the-deadliest-in-two-centuries",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "A trip to the home of IKEA",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, we take a long sheet of paper, a tiny pencil and get lost in the flat-pack furniture business"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "flat-pack",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "furniture",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/10/a-trip-to-the-home-of-ikea",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Essential India newsletter: What ails In…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
-      "sentences": [
-        "Essential India newsletter: What ails Indian aviation?.",
-        "Leo Mirani, our Ashoka columnist, on why passenger numbers are dropping and ticket prices rising"
-      ],
-      "vocab": [
-        {
-          "w": "essential",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "aviation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "columnist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passenger",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "numbers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Michael Caine rose from poor boy to star",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
-      "sentences": [
-        "Michael Caine rose from poor boy to star.",
-        "One of the world’s best-loved actors died on December 1st, aged 93"
-      ],
-      "vocab": [
-        {
-          "w": "michael",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "best-loved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "december",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/obituary/2026/12/10/michael-caine-rose-from-poor-boy-to-star",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "The best films of 2026, as picked by The…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
-      "sentences": [
-        "The best films of 2026, as picked by The Economist.",
-        "Sheep and soldiers, chefs and CIA agents starred in the best movies of the year"
-      ],
-      "vocab": [
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soldiers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starred",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/10/the-best-films-of-2026-as-picked-by-the-economist",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Why J.R.R. Tolkien never goes out of dat…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "sentences": [
-        "Tolkien never goes out of date.",
-        "So long as power corrupts, evil rings will seem relevant"
-      ],
-      "vocab": [
-        {
-          "w": "relevant",
-          "cn": "相关的"
-        },
-        {
-          "w": "tolkien",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "corrupts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
       "audio": ""
     }
   ]
