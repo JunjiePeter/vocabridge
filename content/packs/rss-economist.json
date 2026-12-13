@@ -1,11 +1,245 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-12",
+  "name": "The Economist · Latest · 2026-12-13",
   "type": "passage",
-  "generatedAt": "2026-12-12T15:41:24.870Z",
+  "generatedAt": "2026-12-13T14:34:27.605Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "India is embarrassing itself with its ap…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+      "sentences": [
+        "India is embarrassing itself with its approach to Pakistan.",
+        "The bigger, more powerful country comes off as small-minded"
+      ],
+      "vocab": [
+        {
+          "w": "embarrassing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approach",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pakistan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "powerful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "small-minded",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "European banks lack continental scale. C…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+      "sentences": [
+        "European banks lack continental scale.",
+        "Consolidation is happening, but only country by country"
+      ],
+      "vocab": [
+        {
+          "w": "european",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continental",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consolidation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "A series of sordid scandals discredits A…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+      "sentences": [
+        "A series of sordid scandals discredits American sports betting.",
+        "They are making clear the social cost of increased gambling"
+      ],
+      "vocab": [
+        {
+          "w": "scandals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discredits",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "betting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increased",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "gambling",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Andy Burnham has failed to end rough sle…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/12/andy-burnham-has-failed-to-end-rough-sleeping-by-christmas",
+      "sentences": [
+        "Andy Burnham has failed to end rough sleeping by Christmas.",
+        "Charities fill what gaps they can"
+      ],
+      "vocab": [
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sleeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charities",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/12/andy-burnham-has-failed-to-end-rough-sleeping-by-christmas",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "A budget brawl exposed deep divides amon…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+      "sentences": [
+        "Congress avoided a government shutdown.",
+        "But a bigger fight is looming, and Democrats will have the upper hand"
+      ],
+      "vocab": [
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoided",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shutdown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "looming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democrats",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Binyamin Netanyahu divided and diminishe…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
+      "sentences": [
+        "Binyamin Netanyahu divided and diminished his country.",
+        "Even out of office he will continue to split Israelis"
+      ],
+      "vocab": [
+        {
+          "w": "binyamin",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netanyahu",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "divided",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diminished",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continue",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
       "title": "Plot Twist newsletter: The best museums …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +276,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-8",
       "title": "Checks and Balance newsletter: Medicare …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +317,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-9",
       "title": "Backstage in Amish Country",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -103,7 +337,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-10",
       "title": "Vladimir Putin’s conflict moves to Kyiv’…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -144,7 +378,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-11",
       "title": "Cover Story newsletter: How Putin’s war …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -177,7 +411,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-12",
       "title": "How long should you leave food on the ta…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -203,200 +437,6 @@
         }
       ],
       "link": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "The next chapter in the Middle East",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/11/the-next-chapter-in-the-middle-east",
-      "sentences": [
-        "Our weekly podcast on America.",
-        "This week, what politicians will do about Israel and Iran"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politicians",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/11/the-next-chapter-in-the-middle-east",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "On a winter’s night 100 years ago, Agath…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
-      "sentences": [
-        "On a winter’s night 100 years ago, Agatha Christie vanished.",
-        "The scandal she ignited in 1926 became a mystery that has lasted a century"
-      ],
-      "vocab": [
-        {
-          "w": "christie",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vanished",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ignited",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mystery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "century",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/11/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Speechwriters, divas and murderers feature on our list"
-      ],
-      "vocab": [
-        {
-          "w": "speechwriters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "murderers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feature",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/11/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Drum Tower newsletter: An arms race in s…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
-      "sentences": [
-        "Drum Tower newsletter: An arms race in space.",
-        "China is America’s new rival in orbit, writes Anton La Guardia, our diplomatic editor"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "guardia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diplomatic",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Hasta la vista, Bibi: Israel gets a new …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/11/hasta-la-vista-bibi-israel-gets-a-new-government",
-      "sentences": [
-        "Hasta la vista, Bibi: Israel gets a new government.",
-        "Also on the daily podcast: a notorious Chinese prison expands and a tribute to a gold-flecked archaeologist"
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "notorious",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tribute",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/11/hasta-la-vista-bibi-israel-gets-a-new-government",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "2026 the year in photos",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
-      "sentences": [
-        "2026 the year in photos.",
-        "Images that defined the past 12 months"
-      ],
-      "vocab": [
-        {
-          "w": "defined",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/1843/2026/12/11/2026-the-year-in-photos",
       "audio": ""
     }
   ]

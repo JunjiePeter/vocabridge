@@ -1,6 +1,6 @@
 {
-  "version": 267,
-  "updatedAt": "2026-12-12",
+  "version": 272,
+  "updatedAt": "2026-12-13",
   "minApp": 1,
   "packs": [
     {
@@ -33,38 +33,38 @@
     },
     {
       "id": "rss-bbc-news",
-      "name": "BBC News · Top Stories · 2026-12-12",
+      "name": "BBC News · Top Stories · 2026-12-13",
       "type": "passage",
       "file": "content/packs/rss-bbc-news.json",
-      "version": 54
+      "version": 55
     },
     {
       "id": "rss-bbc-tech",
-      "name": "BBC News · Technology · 2026-12-12",
+      "name": "BBC News · Technology · 2026-12-13",
       "type": "passage",
       "file": "content/packs/rss-bbc-tech.json",
-      "version": 53
+      "version": 54
     },
     {
       "id": "rss-bbc-biz",
-      "name": "BBC News · Business · 2026-12-12",
+      "name": "BBC News · Business · 2026-12-13",
       "type": "passage",
       "file": "content/packs/rss-bbc-biz.json",
-      "version": 53
+      "version": 54
     },
     {
       "id": "rss-economist",
-      "name": "The Economist · Latest · 2026-12-12",
+      "name": "The Economist · Latest · 2026-12-13",
       "type": "passage",
       "file": "content/packs/rss-economist.json",
-      "version": 53
+      "version": 54
     },
     {
       "id": "rss-ted",
-      "name": "TED Talks · Daily · 2026-12-12",
+      "name": "TED Talks · Daily · 2026-12-13",
       "type": "passage",
       "file": "content/packs/rss-ted.json",
-      "version": 53
+      "version": 54
     }
   ]
 }

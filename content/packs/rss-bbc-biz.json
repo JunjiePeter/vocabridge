@@ -1,11 +1,134 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-12",
+  "name": "BBC News · Business · 2026-12-13",
   "type": "passage",
-  "generatedAt": "2026-12-12T15:41:24.749Z",
+  "generatedAt": "2026-12-13T14:34:27.549Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Palace warning over Andrew bankers' Nort…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Palace warning over Andrew bankers' North Korea links.",
+        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      ],
+      "vocab": [
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bankers'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relayed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ex-prince",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "andrew's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "The hunt for missing flight MH370 is bac…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The Malaysia Airlines plane disappeared in 2014.",
+        "Even if the wreckage were found today, would it tell us anything about what happened?"
+      ],
+      "vocab": [
+        {
+          "w": "malaysia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airlines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disappeared",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wreckage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anything",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happened",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "How to keep your parcels safe from thiev…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How to keep your parcels safe from thieves ahead of Christmas.",
+        "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
+      ],
+      "vocab": [
+        {
+          "w": "parcels",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thieves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prevent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doorstep",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
       "title": "Ryanair and Jet2 hit by data breach on 5…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +169,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-5",
       "title": "Jensen Huang was unsure if he had securi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +210,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-6",
+      "title": "A £22 pigeon cap reveals how Britain's m…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'.",
+        "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
+      ],
+      "vocab": [
+        {
+          "w": "reveals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "britain's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "museums",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "embracing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'vibes'",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
       "title": "UK economy stalls in October but overall…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +288,36 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-8",
+      "title": "Lego owner set to take over UK theme par…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Lego owner set to take over UK theme park giant.",
+        "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own."
+      ],
+      "vocab": [
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "acquire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "already",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Drivers charged up to 12p more per litre…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +358,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-10",
       "title": "From Christmas parties to leaving dos: S…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -206,48 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Why packaging is becoming collectable",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why packaging is becoming collectable.",
-        "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
-      ],
-      "vocab": [
-        {
-          "w": "packaging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collectable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "elaborate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "something",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-11",
       "title": "Oil price falls to lowest since August o…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -276,7 +428,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-12",
       "title": "Huang testimony angers US lawmakers desp…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -314,166 +466,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "NHS contract with Palantir to cost three…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "NHS contract with Palantir to cost three times original estimate.",
-        "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
-      ],
-      "vocab": [
-        {
-          "w": "estimate",
-          "cn": "估计"
-        },
-        {
-          "w": "contract",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "palantir",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "original",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expects",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "More than £9bn lost to Covid fraud still…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "More than £9bn lost to Covid fraud still to be recovered, MPs warn.",
-        "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
-      ],
-      "vocab": [
-        {
-          "w": "recovered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "corruption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "favouritism",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "procurement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "contracts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "What GWR renationalisation means for pas…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "What GWR renationalisation means for passengers.",
-        "GWR is returning to public ownership, but will fares, delays and overcrowding improve?"
-      ],
-      "vocab": [
-        {
-          "w": "ownership",
-          "cn": "主人翁意识"
-        },
-        {
-          "w": "renationalisation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overcrowding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "improve",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Construction jobs shielded as visa rules…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Construction jobs shielded as visa rules tightened further.",
-        "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes."
-      ],
-      "vocab": [
-        {
-          "w": "construction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shielded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tightened",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "further",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "workers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changes",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

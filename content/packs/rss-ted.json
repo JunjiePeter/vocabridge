@@ -1,11 +1,101 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-12",
+  "name": "TED Talks · Daily · 2026-12-13",
   "type": "passage",
-  "generatedAt": "2026-12-12T15:41:25.472Z",
+  "generatedAt": "2026-12-13T14:34:28.020Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Sunday Pick: How to host a great dinner …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://ted.com/podcasts",
+      "sentences": [
+        "If you’re planning on hosting (or attending) a party for the holiday season, you might be feeling the pressure to create the perfect meal to impress your guests.",
+        "What if you could let go of expectations and embrace the joy of sharing food with others?",
+        "Phoebe Lapine is a cookbook author and novelist who also writes a newsletter about feeding young kids.",
+        "Phoebe shares tips and tricks for hosting a memorable dinner party without overworking yourself, and pushes back on the idea that foods can be “bad” or “good.” Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "planning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hosting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attending",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "holiday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "feeling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pressure",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "Embryo screening is advancing fast. Wher…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/noorsiddiqui26",
+      "sentences": [
+        "What if parents could know more about their future baby's health before a pregnancy even began?",
+        "Advances in reproductive technology are making it possible to screen embryos for thousands of genetic conditions, and raising urgent questions about where we draw the line between preventing disease and designing people.",
+        "Noor Siddiqui — whose company offers whole genome sequencing for embryos — digs into the science and the hard questions that come with building a technology this powerful.",
+        "(This conversation, hosted by TED's Whitney Pennington Rodgers, was part of an exclusive TED Membership event.",
+        "TED Membership is the best way to support and engage with the big ideas you love from TED.",
+        "To learn more, visit ted.com/membership.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "parents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pregnancy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advances",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reproductive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "possible",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/noorsiddiqui26",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "Want someone to change? Ask this questio…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +138,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "Clean energy got 99% cheaper. Why aren’t…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -92,7 +182,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "How AI agents could change online shoppi…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -135,7 +225,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "The 1-minute secret to forming a new hab…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -180,89 +270,6 @@
       ],
       "link": "http://go.ted.com/christinecarter",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "Ethereum's cofounder on the future of cr…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/vitalikbuterin",
-      "sentences": [
-        "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "vitalik",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buterin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cofounded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ethereum",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "largest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/vitalikbuterin",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Sunday Pick: Laverne Cox | from Design M…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://ted.com/podcasts",
-      "sentences": [
-        "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time.",
-        "Listen to more Design Matters at https://link.mgln.ai/nH7Uim Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "advocate",
-          "cn": "倡导；倡导者"
-        },
-        {
-          "w": "laverne",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "groundbreaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emmy-winning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "producer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defining",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://ted.com/podcasts",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3"
     }
   ]
 }
