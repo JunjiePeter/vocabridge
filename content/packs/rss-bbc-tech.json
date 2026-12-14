@@ -1,11 +1,126 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-13",
+  "name": "BBC News · Technology · 2026-12-14",
   "type": "passage",
-  "generatedAt": "2026-12-13T14:34:27.307Z",
+  "generatedAt": "2026-12-14T15:53:12.952Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Meta resolves outage after Instagram, Fa…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
+        "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
+      ],
+      "vocab": [
+        {
+          "w": "resolves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "instagram",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facebook",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whatsapp",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spokesperson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resolved",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Anthropic boss says 'we don't know how' …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic boss says 'we don't know how' AI models work.",
+        "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "partner",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Should India's bank customers be worried…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Should India's bank customers be worried about their money?.",
+        "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
+      ],
+      "vocab": [
+        {
+          "w": "india's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "worried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fuelling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customer",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
       "title": "Ryanair and Jet2 hit by data breach on 5…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +161,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-5",
       "title": "Jensen Huang was unsure if he had securi…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +202,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-6",
       "title": "Harry, Meghan and ex-PMs' passports appe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +243,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-7",
       "title": "Flaws exposed by an 'ethical hacker' hig…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +284,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-8",
       "title": "Acorn Computers co-founder Chris Curry d…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -210,7 +325,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-9",
       "title": "Oil price falls to lowest since August o…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-10",
       "title": "Huang testimony angers US lawmakers desp…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-11",
       "title": "Who is Time Person of The Year Dario Amo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -317,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-12",
       "title": "Why packaging is becoming collectable",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -355,129 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "AI firms want Australia to change copyri…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "AI firms want Australia to change copyright laws - artists are crying foul.",
-        "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
-      ],
-      "vocab": [
-        {
-          "w": "australia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "copyright",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "artists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "turning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "ChatGPT spots man is having stroke in ch…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "ChatGPT spots man is having stroke in chat about tech support.",
-        "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
-      ],
-      "vocab": [
-        {
-          "w": "chatgpt",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "support",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "noticed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jumbled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "messages",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "medical",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Hargreaves Lansdown customers struggle t…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hargreaves Lansdown customers struggle to access checking service after cyber-attack.",
-        "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
-      ],
-      "vocab": [
-        {
-          "w": "hargreaves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lansdown",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "checking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "service",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

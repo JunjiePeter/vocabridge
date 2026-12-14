@@ -1,216 +1,159 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-13",
+  "name": "BBC News · Business · 2026-12-14",
   "type": "passage",
-  "generatedAt": "2026-12-13T14:34:27.549Z",
+  "generatedAt": "2026-12-14T15:53:13.002Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Palace warning over Andrew bankers' Nort…",
+      "title": "Investment firm AJ Bell latest to be hit…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Palace warning over Andrew bankers' North Korea links.",
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+        "Investment firm AJ Bell latest to be hit by suspected cyber-attack.",
+        "The firm says it has \"identified a security incident\" and is contacting affected customers."
       ],
       "vocab": [
         {
-          "w": "warning",
+          "w": "investment",
           "cn": "（查词典）"
         },
         {
-          "w": "bankers'",
+          "w": "suspected",
           "cn": "（查词典）"
         },
         {
-          "w": "relayed",
+          "w": "cyber-attack",
           "cn": "（查词典）"
         },
         {
-          "w": "information",
+          "w": "identified",
           "cn": "（查词典）"
         },
-        {
-          "w": "ex-prince",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "andrew's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-2",
-      "title": "The hunt for missing flight MH370 is bac…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The Malaysia Airlines plane disappeared in 2014.",
-        "Even if the wreckage were found today, would it tell us anything about what happened?"
-      ],
-      "vocab": [
-        {
-          "w": "malaysia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "airlines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disappeared",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wreckage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anything",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happened",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "How to keep your parcels safe from thiev…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "How to keep your parcels safe from thieves ahead of Christmas.",
-        "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
-      ],
-      "vocab": [
-        {
-          "w": "parcels",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thieves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prevent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "doorstep",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Ryanair and Jet2 hit by data breach on 5…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
-        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
-      ],
-      "vocab": [
-        {
-          "w": "ryanair",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "limited",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "personal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impacted",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "Jensen Huang was unsure if he had securi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Jensen Huang was unsure if he had security clearance.",
-        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
-      ],
-      "vocab": [
         {
           "w": "security",
           "cn": "（查词典）"
         },
         {
-          "w": "clearance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approach",
+          "w": "incident",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-2",
+      "title": "BP agrees $3.6bn deal to exit North Sea …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "BP agrees $3.6bn deal to exit North Sea after 60 years.",
+        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+      ],
+      "vocab": [
+        {
+          "w": "strategy",
+          "cn": "战略"
+        },
+        {
+          "w": "trigger",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "britain's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Meta resolves outage after Instagram, Fa…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
+        "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
+      ],
+      "vocab": [
+        {
+          "w": "resolves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "instagram",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facebook",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whatsapp",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spokesperson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resolved",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Anthropic boss says 'we don't know how' …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic boss says 'we don't know how' AI models work.",
+        "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "partner",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
       "title": "A £22 pigeon cap reveals how Britain's m…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -251,195 +194,268 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
-      "title": "UK economy stalls in October but overall…",
+      "id": "rss-bbc-biz-6",
+      "title": "Should I ask my family to pay towards Ch…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "UK economy stalls in October but overall growth robust.",
-        "The economy failed to grow in October, which was weaker than analysts had expected."
+        "Should I ask my family to pay towards Christmas dinner?.",
+        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
       ],
       "vocab": [
         {
-          "w": "economy",
+          "w": "towards",
           "cn": "（查词典）"
         },
-        {
-          "w": "october",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overall",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Lego owner set to take over UK theme par…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Lego owner set to take over UK theme park giant.",
-        "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own."
-      ],
-      "vocab": [
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "acquire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "already",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Drivers charged up to 12p more per litre…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Drivers charged up to 12p more per litre for petrol in 'blackspots'.",
-        "The competition regulator said garages charged more in areas where there were fewer retailers competing."
-      ],
-      "vocab": [
-        {
-          "w": "drivers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'blackspots'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "competition",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "garages",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "From Christmas parties to leaving dos: S…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "From Christmas parties to leaving dos: Should you always go to work socials?.",
-        "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
-      ],
-      "vocab": [
         {
           "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "parties",
+          "w": "sharing",
           "cn": "（查词典）"
         },
         {
-          "w": "leaving",
+          "w": "financial",
           "cn": "（查词典）"
         },
         {
-          "w": "socials",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "informal",
+          "w": "awkward",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "The hunt for missing flight MH370 is bac…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The Malaysia Airlines plane disappeared in 2014.",
+        "Even if the wreckage were found today, would it tell us anything about what happened?"
+      ],
+      "vocab": [
+        {
+          "w": "malaysia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airlines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disappeared",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wreckage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anything",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happened",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Palace warning over Andrew bankers' Nort…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Palace warning over Andrew bankers' North Korea links.",
+        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+      ],
+      "vocab": [
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bankers'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relayed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ex-prince",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "andrew's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Should India's bank customers be worried…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Should India's bank customers be worried about their money?.",
+        "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
+      ],
+      "vocab": [
+        {
+          "w": "india's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "worried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fuelling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customer",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "How to keep your parcels safe from thiev…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How to keep your parcels safe from thieves ahead of Christmas.",
+        "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
+      ],
+      "vocab": [
+        {
+          "w": "parcels",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thieves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prevent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doorstep",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-11",
-      "title": "Oil price falls to lowest since August o…",
+      "title": "Ryanair and Jet2 hit by data breach on 5…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Oil price falls to lowest since August on US-Iran war peace hopes.",
-        "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
+        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
+        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
       ],
       "vocab": [
         {
-          "w": "benchmark",
-          "cn": "基准"
-        },
-        {
-          "w": "us-iran",
+          "w": "ryanair",
           "cn": "（查词典）"
         },
         {
-          "w": "hostilities",
+          "w": "passengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "limited",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impacted",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Huang testimony angers US lawmakers desp…",
+      "title": "Jensen Huang was unsure if he had securi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales.",
-        "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+        "Jensen Huang was unsure if he had security clearance.",
+        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
       ],
       "vocab": [
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearance",
+          "cn": "（查词典）"
+        },
         {
           "w": "testimony",
           "cn": "（查词典）"
@@ -449,23 +465,15 @@
           "cn": "（查词典）"
         },
         {
-          "w": "despite",
+          "w": "questions",
           "cn": "（查词典）"
         },
         {
-          "w": "overhaul",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
+          "w": "approach",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

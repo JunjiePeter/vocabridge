@@ -1,348 +1,315 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-13",
+  "name": "BBC News · Top Stories · 2026-12-14",
   "type": "passage",
-  "generatedAt": "2026-12-13T14:34:27.151Z",
+  "generatedAt": "2026-12-14T15:53:12.897Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Buckingham Palace issued warning over An…",
+      "title": "Russia likely to step up hybrid warfare …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Buckingham Palace issued warning over Andrew bankers’ North Korea links.",
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+        "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns.",
+        "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
       ],
       "vocab": [
         {
-          "w": "buckingham",
+          "w": "warfare",
           "cn": "（查词典）"
         },
         {
-          "w": "warning",
+          "w": "richard",
           "cn": "（查词典）"
         },
         {
-          "w": "bankers",
+          "w": "knighton",
           "cn": "（查词典）"
         },
         {
-          "w": "relayed",
+          "w": "intelligence",
           "cn": "（查词典）"
         },
         {
-          "w": "information",
+          "w": "suggests",
           "cn": "（查词典）"
         },
         {
-          "w": "ex-prince",
+          "w": "intensify",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Serbian town of Baric shows widespread d…",
+      "title": "Woman raped by strangers after husband d…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Serbian town of Baric shows widespread damage after factory explosion.",
-        "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people."
+        "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone.",
+        "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\"."
       ],
       "vocab": [
         {
-          "w": "widespread",
-          "cn": "普遍的"
-        },
-        {
-          "w": "serbian",
+          "w": "strangers",
           "cn": "（查词典）"
         },
         {
-          "w": "factory",
+          "w": "husband",
           "cn": "（查词典）"
         },
         {
-          "w": "explosion",
+          "w": "drugged",
           "cn": "（查词典）"
         },
         {
-          "w": "correspondent",
+          "w": "exclusive",
           "cn": "（查词典）"
         },
         {
-          "w": "reports",
+          "w": "interview",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsnight",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Sensible that BBC is funded by 'everyone…",
+      "title": "Watch Joanne Young in BBC interview: 'I …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Sensible that BBC is funded by 'everyone', director general says.",
-        "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee."
+        "Watch Joanne Young in BBC interview: 'I could have died'.",
+        "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\"."
       ],
       "vocab": [
         {
-          "w": "sensible",
+          "w": "interview",
           "cn": "（查词典）"
         },
         {
-          "w": "'everyone'",
+          "w": "newsnight",
           "cn": "（查词典）"
         },
         {
-          "w": "director",
+          "w": "suspected",
           "cn": "（查词典）"
         },
         {
-          "w": "general",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "preferred",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Christmas travel and last day for post: …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Christmas travel and last day for post: Your essential guide to the festive period.",
-        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
-      ],
-      "vocab": [
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "essential",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarkets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dentists",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Michael Palin 'not sure truce is possibl…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud.",
-        "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out."
-      ],
-      "vocab": [
-        {
-          "w": "michael",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comedians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starred",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "successful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reports",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Pride and Prejudice fans fired-up over '…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?.",
-        "\"Wrong, wrong, wrong,\" says one Austen biographer, as the new series faces backlash for rewriting some of the characters."
-      ],
-      "vocab": [
-        {
-          "w": "prejudice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fired-up",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'feminist'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reinventing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "classic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biographer",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "'We called it our morning coffee': The d…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'We called it our morning coffee': The deadly rise of cocaine in everyday life.",
-        "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks."
-      ],
-      "vocab": [
-        {
-          "w": "morning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "coffee'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cocaine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "everyday",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outstrip",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "related",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "The hunt for missing flight MH370 is bac…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The Malaysia Airlines plane disappeared in 2014.",
-        "Even if the wreckage were found today, would it tell us anything about what happened?"
-      ],
-      "vocab": [
-        {
-          "w": "malaysia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "airlines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disappeared",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wreckage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anything",
+          "w": "husband's",
           "cn": "（查词典）"
         },
         {
           "w": "happened",
           "cn": "（查词典）"
+        },
+        {
+          "w": "anybody",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-9",
-      "title": "A £22 pigeon cap reveals how Britain's m…",
+      "id": "rss-bbc-news-4",
+      "title": "Israel's new cabinet approves inquiry in…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'.",
-        "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
+        "Israel's new cabinet approves inquiry into 7 October 2023 attack.",
+        "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
       ],
       "vocab": [
         {
-          "w": "reveals",
+          "w": "israel's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cabinet",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approves",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inquiry",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "october",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investigate",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Investment firm AJ Bell latest to be hit…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Investment firm AJ Bell latest to be hit by suspected cyber-attack.",
+        "The firm says it has \"identified a security incident\" and is contacting affected customers."
+      ],
+      "vocab": [
+        {
+          "w": "investment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "identified",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incident",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Eamonn Holmes remembered as 'titan of br…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral.",
+        "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke."
+      ],
+      "vocab": [
+        {
+          "w": "remembered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "broadcasting'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "funeral",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "-year-old",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "belfast-born",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "broadcaster",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "Tommy Robinson denies failing to give ph…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tommy Robinson denies failing to give phone Pin code to police.",
+        "The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June."
+      ],
+      "vocab": [
+        {
+          "w": "robinson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "failing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "far-right",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "activist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accused",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "detained",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "BP agrees $3.6bn deal to exit North Sea …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "BP agrees $3.6bn deal to exit North Sea after 60 years.",
+        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+      ],
+      "vocab": [
+        {
+          "w": "strategy",
+          "cn": "战略"
+        },
+        {
+          "w": "trigger",
           "cn": "（查词典）"
         },
         {
@@ -350,44 +317,77 @@
           "cn": "（查词典）"
         },
         {
-          "w": "museums",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "embracing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'vibes'",
+          "w": "industry",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-10",
-      "title": "500 applications and no luck: A top stud…",
+      "id": "rss-bbc-news-9",
+      "title": "Ukrainian man jailed for Islamophobic at…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "500 applications and no luck: A top student's battle to find a job in China.",
-        "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+        "Ukrainian man jailed for Islamophobic attacks on east London mosques.",
+        "Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti."
       ],
       "vocab": [
         {
-          "w": "applications",
+          "w": "ukrainian",
           "cn": "（查词典）"
         },
         {
-          "w": "student's",
+          "w": "islamophobic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mosques",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "russian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "speaker",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Scores killed as earthquake strikes moun…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Scores killed as earthquake strikes mountainous Chinese region.",
+        "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west."
+      ],
+      "vocab": [
+        {
+          "w": "earthquake",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mountainous",
           "cn": "（查词典）"
         },
         {
@@ -395,97 +395,93 @@
           "cn": "（查词典）"
         },
         {
-          "w": "graduates",
+          "w": "working",
           "cn": "（查词典）"
         },
         {
-          "w": "degrees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "crumbling",
+          "w": "conditions",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Folic acid's addition to white flour may…",
+      "title": "Should I ask my family to pay towards Ch…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida.",
-        "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move."
+        "Should I ask my family to pay towards Christmas dinner?.",
+        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
       ],
       "vocab": [
         {
-          "w": "addition",
+          "w": "towards",
           "cn": "（查词典）"
         },
         {
-          "w": "producers",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "non-wholemeal",
+          "w": "sharing",
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "financial",
           "cn": "（查词典）"
         },
         {
-          "w": "recommended",
+          "w": "awkward",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Republicans win last two House seats of …",
+      "title": "What a £100m rocket part gathering dust …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Republicans win last two House seats of midterms following Louisiana runoffs.",
-        "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
+        "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma.",
+        "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag."
       ],
       "vocab": [
         {
-          "w": "candidate",
-          "cn": "候选人"
-        },
-        {
-          "w": "republicans",
+          "w": "gathering",
           "cn": "（查词典）"
         },
         {
-          "w": "midterms",
+          "w": "stevenage",
           "cn": "（查词典）"
         },
         {
-          "w": "following",
+          "w": "reveals",
           "cn": "（查词典）"
         },
         {
-          "w": "louisiana",
+          "w": "europe's",
           "cn": "（查词典）"
         },
         {
-          "w": "runoffs",
+          "w": "dilemma",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "europeans",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

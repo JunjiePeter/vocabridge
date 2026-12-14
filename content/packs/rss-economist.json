@@ -1,11 +1,272 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-13",
+  "name": "The Economist · Latest · 2026-12-14",
   "type": "passage",
-  "generatedAt": "2026-12-13T14:34:27.605Z",
+  "generatedAt": "2026-12-14T15:53:13.082Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Bartleby newsletter: Codename Amnesia",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+      "sentences": [
+        "Andrew Palmer, our Bartleby columnist, on the naming of projects"
+      ],
+      "vocab": [
+        {
+          "w": "bartleby",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "columnist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "projects",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "How Taiwan built a submarine from scratc…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+      "sentences": [
+        "How Taiwan built a submarine from scratch.",
+        "With plenty of foreign help, despite Chinese threats"
+      ],
+      "vocab": [
+        {
+          "w": "submarine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scratch",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foreign",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threats",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Europe’s growing hostility to Russians i…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/by-invitation/2026/12/14/europes-growing-hostility-to-russians-is-self-harming",
+      "sentences": [
+        "Europe’s growing hostility to Russians is self-harming.",
+        "The EU is, in effect, helping Vladimir Putin justify his dictatorship to the Russian people, writes Yulia Navalnaya"
+      ],
+      "vocab": [
+        {
+          "w": "justify",
+          "cn": "证明…正当"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hostility",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "russians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "self-harming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "helping",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/by-invitation/2026/12/14/europes-growing-hostility-to-russians-is-self-harming",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Cannes opener: Lisnard’s French-election…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/14/cannes-opener-lisnards-french-election-surge",
+      "sentences": [
+        "Cannes opener: Lisnard’s French-election surge.",
+        "Also on the daily podcast: The politics of Africa’s music and China’s changing beauty standards"
+      ],
+      "vocab": [
+        {
+          "w": "lisnard",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "french-election",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "standards",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/14/cannes-opener-lisnards-french-election-surge",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "How Putin wounds Russia",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/14/how-putin-wounds-russia",
+      "sentences": [
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/14/how-putin-wounds-russia",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "David Lisnard’s surge is upending France…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+      "sentences": [
+        "David Lisnard’s surge is upending France’s presidential race.",
+        "Lisnardmania is energising the centre of French politics, at last"
+      ],
+      "vocab": [
+        {
+          "w": "lisnard",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "upending",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presidential",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lisnardmania",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "energising",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "When will AI start improving itself recu…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+      "sentences": [
+        "When will AI start improving itself recursively?.",
+        "Researchers at the field’s biggest conference are divided"
+      ],
+      "vocab": [
+        {
+          "w": "improving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "recursively",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conference",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "divided",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
       "title": "India is embarrassing itself with its ap…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +307,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-9",
       "title": "European banks lack continental scale. C…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +344,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-10",
       "title": "A series of sordid scandals discredits A…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -124,15 +385,15 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
-      "title": "Andy Burnham has failed to end rough sle…",
+      "id": "rss-economist-11",
+      "title": "Andy Burnham’s drive to end rough sleepi…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/12/andy-burnham-has-failed-to-end-rough-sleeping-by-christmas",
+      "intro": "原文：https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
       "sentences": [
-        "Andy Burnham has failed to end rough sleeping by Christmas.",
+        "Andy Burnham’s drive to end rough sleeping is off to a bad start.",
         "Charities fill what gaps they can"
       ],
       "vocab": [
@@ -145,19 +406,15 @@
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
           "w": "charities",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/britain/2026/12/12/andy-burnham-has-failed-to-end-rough-sleeping-by-christmas",
+      "link": "https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-12",
       "title": "A budget brawl exposed deep divides amon…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -195,248 +452,6 @@
         }
       ],
       "link": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Binyamin Netanyahu divided and diminishe…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
-      "sentences": [
-        "Binyamin Netanyahu divided and diminished his country.",
-        "Even out of office he will continue to split Israelis"
-      ],
-      "vocab": [
-        {
-          "w": "binyamin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netanyahu",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "divided",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diminished",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continue",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/12/binyamin-netanyahu-divided-and-diminished-his-country",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Plot Twist newsletter: The best museums …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
-      "sentences": [
-        "Plot Twist newsletter: The best museums you’ve never heard of.",
-        "Alexandra Suich Bass, our culture editor, looks at the collections worth your time"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "museums",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "alexandra",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collections",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/12/plot-twist-newsletter-the-best-museums-youve-never-heard-of",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Checks and Balance newsletter: Medicare …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
-      "sentences": [
-        "Checks and Balance newsletter: Medicare for Some.",
-        "John Prideaux, our executive editor, on what it would take to give all Americans health care"
-      ],
-      "vocab": [
-        {
-          "w": "balance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "medicare",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prideaux",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "americans",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Backstage in Amish Country",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
-      "sentences": [
-        "The small town where mega-concerts are made"
-      ],
-      "vocab": [
-        {
-          "w": "mega-concerts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/12/backstage-in-amish-country",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Vladimir Putin’s conflict moves to Kyiv’…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
-      "sentences": [
-        "Vladimir Putin’s conflict moves to Kyiv’s streets.",
-        "A suspected car bomb suggests his agents are back at work in Ukraine"
-      ],
-      "vocab": [
-        {
-          "w": "vladimir",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conflict",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "streets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggests",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Cover Story newsletter: How Putin’s war …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
-      "sentences": [
-        "Cover Story newsletter: How Putin’s war is wrecking Russia.",
-        "An exclusive look at how we designed our cover"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wrecking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exclusive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "How long should you leave food on the ta…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
-      "sentences": [
-        "How long should you leave food on the table?.",
-        "Our holiday guide to keeping stomach bugs at bay"
-      ],
-      "vocab": [
-        {
-          "w": "holiday",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "keeping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stomach",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
       "audio": ""
     }
   ]
