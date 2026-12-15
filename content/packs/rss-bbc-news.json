@@ -1,155 +1,24 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-14",
+  "name": "BBC News · Top Stories · 2026-12-15",
   "type": "passage",
-  "generatedAt": "2026-12-14T15:53:12.897Z",
+  "generatedAt": "2026-12-15T20:27:46.545Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Russia likely to step up hybrid warfare …",
+      "title": "No 10 launches inquiry after leak of UK …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns.",
-        "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+        "No 10 launches inquiry after leak of UK ambassador's Trump memo.",
+        "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
       ],
       "vocab": [
         {
-          "w": "warfare",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "richard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "knighton",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intelligence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suggests",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intensify",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Woman raped by strangers after husband d…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone.",
-        "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\"."
-      ],
-      "vocab": [
-        {
-          "w": "strangers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "husband",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drugged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exclusive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interview",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsnight",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Watch Joanne Young in BBC interview: 'I …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch Joanne Young in BBC interview: 'I could have died'.",
-        "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\"."
-      ],
-      "vocab": [
-        {
-          "w": "interview",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsnight",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "husband's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happened",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anybody",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Israel's new cabinet approves inquiry in…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Israel's new cabinet approves inquiry into 7 October 2023 attack.",
-        "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-      ],
-      "vocab": [
-        {
-          "w": "israel's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cabinet",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approves",
+          "w": "launches",
           "cn": "（查词典）"
         },
         {
@@ -157,229 +26,278 @@
           "cn": "（查词典）"
         },
         {
-          "w": "october",
+          "w": "ambassador's",
           "cn": "（查词典）"
         },
         {
-          "w": "investigate",
+          "w": "reported",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "details",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Mother of Henry Nowak's killer to be dep…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Mother of Henry Nowak's killer to be deported on 9 January.",
+        "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January."
+      ],
+      "vocab": [
+        {
+          "w": "nowak's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deported",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "january",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vickrum",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Trump agrees to answer questions under o…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump agrees to answer questions under oath in BBC defamation lawsuit.",
+        "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      ],
+      "vocab": [
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defamation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawsuit",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deposition",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Watch: Crowds cross border in major Ukra…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Watch: Crowds cross border in major Ukraine-Russia prisoner swap.",
+        "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+      ],
+      "vocab": [
+        {
+          "w": "ukraine-russia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prisoner",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prisoners",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exchanged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tuesday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Investment firm AJ Bell latest to be hit…",
+      "title": "Point at which humans can no longer keep…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Investment firm AJ Bell latest to be hit by suspected cyber-attack.",
-        "The firm says it has \"identified a security incident\" and is contacting affected customers."
+        "Point at which humans can no longer keep pace with AI has begun, Anthropic says.",
+        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
       ],
       "vocab": [
         {
-          "w": "investment",
+          "w": "so-called",
+          "cn": "所谓的"
+        },
+        {
+          "w": "anthropic",
           "cn": "（查词典）"
         },
         {
-          "w": "suspected",
+          "w": "co-founder",
           "cn": "（查词典）"
         },
         {
-          "w": "cyber-attack",
+          "w": "singularity",
           "cn": "（查词典）"
         },
         {
-          "w": "identified",
+          "w": "predicted",
           "cn": "（查词典）"
         },
         {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incident",
+          "w": "leading",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Eamonn Holmes remembered as 'titan of br…",
+      "title": "Millions of drivers face possible paymen…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral.",
-        "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke."
+        "Millions of drivers face possible payment delays after car finance compensation scheme axed.",
+        "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
       ],
       "vocab": [
         {
-          "w": "remembered",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "broadcasting'",
+          "w": "drivers",
           "cn": "（查词典）"
         },
         {
-          "w": "funeral",
+          "w": "possible",
           "cn": "（查词典）"
         },
         {
-          "w": "-year-old",
+          "w": "payment",
           "cn": "（查词典）"
         },
         {
-          "w": "belfast-born",
+          "w": "finance",
           "cn": "（查词典）"
         },
         {
-          "w": "broadcaster",
+          "w": "compensation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Tommy Robinson denies failing to give ph…",
+      "title": "Sainsbury's hit by data breach as spate …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Tommy Robinson denies failing to give phone Pin code to police.",
-        "The far-right activist is accused of failing to hand over his Pin code after being detained at Heathrow Airport in June."
+        "Sainsbury's hit by data breach as spate of cyber incidents continues.",
+        "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
       ],
       "vocab": [
         {
-          "w": "robinson",
+          "w": "sainsbury's",
           "cn": "（查词典）"
         },
         {
-          "w": "failing",
+          "w": "incidents",
           "cn": "（查词典）"
         },
         {
-          "w": "far-right",
+          "w": "continues",
           "cn": "（查词典）"
         },
         {
-          "w": "activist",
+          "w": "numbers",
           "cn": "（查词典）"
         },
         {
-          "w": "accused",
+          "w": "addresses",
           "cn": "（查词典）"
         },
         {
-          "w": "detained",
+          "w": "thought",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "BP agrees $3.6bn deal to exit North Sea …",
+      "title": "Pre-Christmas Tube strikes called off af…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "BP agrees $3.6bn deal to exit North Sea after 60 years.",
-        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        "Pre-Christmas Tube strikes called off after talks.",
+        "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union."
       ],
       "vocab": [
         {
-          "w": "strategy",
-          "cn": "战略"
-        },
-        {
-          "w": "trigger",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "britain's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Ukrainian man jailed for Islamophobic at…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ukrainian man jailed for Islamophobic attacks on east London mosques.",
-        "Illia Bilyk told police a Russian speaker recruited him on Telegram and paid him for spraying graffiti."
-      ],
-      "vocab": [
-        {
-          "w": "ukrainian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "islamophobic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mosques",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "speaker",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Scores killed as earthquake strikes moun…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Scores killed as earthquake strikes mountainous Chinese region.",
-        "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west."
-      ],
-      "vocab": [
-        {
-          "w": "earthquake",
+          "w": "pre-christmas",
           "cn": "（查词典）"
         },
         {
@@ -387,101 +305,163 @@
           "cn": "（查词典）"
         },
         {
-          "w": "mountainous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "working",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conditions",
+          "w": "planned",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-11",
-      "title": "Should I ask my family to pay towards Ch…",
+      "id": "rss-bbc-news-9",
+      "title": "Grooming gang victim 'prosecuted rather …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Should I ask my family to pay towards Christmas dinner?.",
-        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
+        "Grooming gang victim 'prosecuted rather than protected', inquiry hears.",
+        "A grooming gang victim says she was \"raped more times than she can count\""
       ],
       "vocab": [
         {
-          "w": "towards",
+          "w": "grooming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'prosecuted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protected'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inquiry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Windsor Castle hosts silent disco as Kin…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely.",
+        "King Charles says too many people will feel isolated and lonely at Christmas."
+      ],
+      "vocab": [
+        {
+          "w": "windsor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "friendship'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "isolated",
           "cn": "（查词典）"
         },
         {
           "w": "christmas",
           "cn": "（查词典）"
-        },
-        {
-          "w": "sharing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "awkward",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-12",
-      "title": "What a £100m rocket part gathering dust …",
+      "id": "rss-bbc-news-11",
+      "title": "The teen sprinter whose unusual running …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma.",
-        "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag."
+        "The teen sprinter whose unusual running style went viral.",
+        "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names."
       ],
       "vocab": [
         {
-          "w": "gathering",
+          "w": "sprinter",
           "cn": "（查词典）"
         },
         {
-          "w": "stevenage",
+          "w": "unusual",
           "cn": "（查词典）"
         },
         {
-          "w": "reveals",
+          "w": "running",
           "cn": "（查词典）"
         },
         {
-          "w": "europe's",
+          "w": "teenager",
           "cn": "（查词典）"
         },
         {
-          "w": "dilemma",
+          "w": "bronson",
           "cn": "（查词典）"
         },
         {
-          "w": "europeans",
+          "w": "hearn-smith's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Car finance compensation scheme axed - h…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Car finance compensation scheme axed - how does it affect you?.",
+        "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers."
+      ],
+      "vocab": [
+        {
+          "w": "finance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "compensation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "entitled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commission",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "arrangements",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

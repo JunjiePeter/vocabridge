@@ -1,73 +1,270 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-14",
+  "name": "BBC News · Business · 2026-12-15",
   "type": "passage",
-  "generatedAt": "2026-12-14T15:53:13.002Z",
+  "generatedAt": "2026-12-15T20:27:46.637Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Investment firm AJ Bell latest to be hit…",
+      "title": "Sainsbury's hit by data breach as spate …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Investment firm AJ Bell latest to be hit by suspected cyber-attack.",
-        "The firm says it has \"identified a security incident\" and is contacting affected customers."
+        "Sainsbury's hit by data breach as spate of cyber incidents continues.",
+        "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
       ],
       "vocab": [
         {
-          "w": "investment",
+          "w": "sainsbury's",
           "cn": "（查词典）"
         },
         {
-          "w": "suspected",
+          "w": "incidents",
           "cn": "（查词典）"
         },
         {
-          "w": "cyber-attack",
+          "w": "continues",
           "cn": "（查词典）"
         },
         {
-          "w": "identified",
+          "w": "numbers",
           "cn": "（查词典）"
         },
         {
-          "w": "security",
+          "w": "addresses",
           "cn": "（查词典）"
         },
         {
-          "w": "incident",
+          "w": "thought",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "BP agrees $3.6bn deal to exit North Sea …",
+      "title": "Millions of drivers face possible paymen…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "BP agrees $3.6bn deal to exit North Sea after 60 years.",
-        "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry."
+        "Millions of drivers face possible payment delays after car finance compensation scheme axed.",
+        "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
       ],
       "vocab": [
         {
-          "w": "strategy",
-          "cn": "战略"
-        },
-        {
-          "w": "trigger",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "britain's",
+          "w": "drivers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "possible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "payment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "finance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "compensation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Pay growth fails to outstrip price rises…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Pay growth fails to outstrip price rises for first time in more than three years.",
+        "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
+      ],
+      "vocab": [
+        {
+          "w": "outstrip",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regular",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "earnings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "october",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unchanged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Tesla's self-driving system approved for…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tesla's self-driving system approved for whole of EU.",
+        "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
+      ],
+      "vocab": [
+        {
+          "w": "tesla's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "self-driving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approval",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "positive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Meet the supermarket bargain hunters doi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meet the supermarket bargain hunters doing Christmas dinner for under £20.",
+        "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items."
+      ],
+      "vocab": [
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bargain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hunters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "shoppers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "turning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Will the Nvidia scandal help rival chip …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Will the Nvidia scandal help rival chip makers?.",
+        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
+      ],
+      "vocab": [
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Water firms to cut bills by £209m over p…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Water firms to cut bills by £209m over poor performance, Ofwat says.",
+        "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat."
+      ],
+      "vocab": [
+        {
+          "w": "performance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "england",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "receive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
           "cn": "（查词典）"
         },
         {
@@ -75,405 +272,204 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "Meta resolves outage after Instagram, Fa…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
-        "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
-      ],
-      "vocab": [
-        {
-          "w": "resolves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instagram",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facebook",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whatsapp",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "spokesperson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resolved",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Anthropic boss says 'we don't know how' …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic boss says 'we don't know how' AI models work.",
-        "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "partner",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "A £22 pigeon cap reveals how Britain's m…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'.",
-        "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
-      ],
-      "vocab": [
-        {
-          "w": "reveals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "britain's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "museums",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "embracing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'vibes'",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Should I ask my family to pay towards Ch…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Should I ask my family to pay towards Christmas dinner?.",
-        "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward."
-      ],
-      "vocab": [
-        {
-          "w": "towards",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sharing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "financial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "awkward",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "The hunt for missing flight MH370 is bac…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The Malaysia Airlines plane disappeared in 2014.",
-        "Even if the wreckage were found today, would it tell us anything about what happened?"
-      ],
-      "vocab": [
-        {
-          "w": "malaysia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "airlines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disappeared",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wreckage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anything",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happened",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-8",
-      "title": "Palace warning over Andrew bankers' Nort…",
+      "title": "Car finance compensation scheme axed - h…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Palace warning over Andrew bankers' North Korea links.",
-        "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+        "Car finance compensation scheme axed - how does it affect you?.",
+        "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers."
       ],
       "vocab": [
         {
-          "w": "warning",
+          "w": "finance",
           "cn": "（查词典）"
         },
         {
-          "w": "bankers'",
+          "w": "compensation",
           "cn": "（查词典）"
         },
         {
-          "w": "relayed",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "information",
+          "w": "entitled",
           "cn": "（查词典）"
         },
         {
-          "w": "ex-prince",
+          "w": "commission",
           "cn": "（查词典）"
         },
         {
-          "w": "andrew's",
+          "w": "arrangements",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-9",
-      "title": "Should India's bank customers be worried…",
+      "title": "UK electric vehicle sales target to be c…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Should India's bank customers be worried about their money?.",
-        "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
+        "UK electric vehicle sales target to be cut by government.",
+        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
       ],
       "vocab": [
         {
-          "w": "india's",
+          "w": "electric",
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "vehicle",
           "cn": "（查词典）"
         },
         {
-          "w": "worried",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fuelling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customer",
+          "w": "emission",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-10",
-      "title": "How to keep your parcels safe from thiev…",
+      "title": "Billionaire Warren Buffett leaves millio…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How to keep your parcels safe from thieves ahead of Christmas.",
-        "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen."
+        "Billionaire Warren Buffett leaves millions for longtime employees.",
+        "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
       ],
       "vocab": [
         {
-          "w": "parcels",
+          "w": "billionaire",
           "cn": "（查词典）"
         },
         {
-          "w": "thieves",
+          "w": "buffett",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "longtime",
           "cn": "（查词典）"
         },
         {
-          "w": "prevent",
+          "w": "employees",
           "cn": "（查词典）"
         },
         {
-          "w": "doorstep",
+          "w": "legendary",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-11",
-      "title": "Ryanair and Jet2 hit by data breach on 5…",
+      "title": "First major redesign of euro banknotes r…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
-        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+        "First major redesign of euro banknotes revealed.",
+        "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s."
       ],
       "vocab": [
         {
-          "w": "ryanair",
+          "w": "redesign",
           "cn": "（查词典）"
         },
         {
-          "w": "passengers",
+          "w": "banknotes",
           "cn": "（查词典）"
         },
         {
-          "w": "customers",
+          "w": "revealed",
           "cn": "（查词典）"
         },
         {
-          "w": "limited",
+          "w": "feature",
           "cn": "（查词典）"
         },
         {
-          "w": "personal",
+          "w": "overhaul",
           "cn": "（查词典）"
         },
         {
-          "w": "impacted",
+          "w": "pan-european",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "Jensen Huang was unsure if he had securi…",
+      "title": "US signs trade deals with Vietnam and In…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Jensen Huang was unsure if he had security clearance.",
-        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+        "US signs trade deals with Vietnam and India at G20.",
+        "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
       ],
       "vocab": [
         {
-          "w": "security",
+          "w": "vietnam",
           "cn": "（查词典）"
         },
         {
-          "w": "clearance",
+          "w": "agreements",
           "cn": "（查词典）"
         },
         {
-          "w": "testimony",
+          "w": "tariffs",
           "cn": "（查词典）"
         },
         {
-          "w": "lawmakers",
+          "w": "exports",
           "cn": "（查词典）"
         },
         {
-          "w": "questions",
+          "w": "american",
           "cn": "（查词典）"
         },
         {
-          "w": "approach",
+          "w": "agriculture",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

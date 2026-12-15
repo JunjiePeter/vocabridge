@@ -1,64 +1,205 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-14",
+  "name": "The Economist · Latest · 2026-12-15",
   "type": "passage",
-  "generatedAt": "2026-12-14T15:53:13.082Z",
+  "generatedAt": "2026-12-15T20:27:46.738Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Bartleby newsletter: Codename Amnesia",
+      "title": "Europe’s banks measure up to America’s b…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
       "sentences": [
-        "Andrew Palmer, our Bartleby columnist, on the naming of projects"
+        "Europe’s banks measure up to America’s better than you might think.",
+        "Their Wall St envy is misplaced"
       ],
       "vocab": [
         {
-          "w": "bartleby",
+          "w": "measure",
           "cn": "（查词典）"
         },
         {
-          "w": "columnist",
+          "w": "america",
           "cn": "（查词典）"
         },
         {
-          "w": "projects",
+          "w": "misplaced",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "How Taiwan built a submarine from scratc…",
+      "title": "Donald Trump’s seized tankers are absurd…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
       "sentences": [
-        "How Taiwan built a submarine from scratch.",
-        "With plenty of foreign help, despite Chinese threats"
+        "Donald Trump’s seized tankers are absurdly costly.",
+        "Grabbing them turns out to be the easy part"
       ],
       "vocab": [
         {
-          "w": "submarine",
+          "w": "tankers",
           "cn": "（查词典）"
         },
         {
-          "w": "scratch",
+          "w": "absurdly",
           "cn": "（查词典）"
         },
         {
-          "w": "foreign",
+          "w": "grabbing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Asia Bulletin: Takaichi Sanae’s costly g…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
+      "sentences": [
+        "Asia Bulletin: Takaichi Sanae’s costly gamble.",
+        "Aaron Connelly, Asia diplomatic editor, asks whether Japan’s prime minister is squandering her popularity"
+      ],
+      "vocab": [
+        {
+          "w": "bulletin",
           "cn": "（查词典）"
         },
         {
-          "w": "despite",
+          "w": "takaichi",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "connelly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diplomatic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "whether",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Blighty newsletter: Fancy a pint of Carn…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/15/blighty-newsletter-fancy-a-pint-of-carnnn-cern",
+      "sentences": [
+        "Blighty newsletter: Fancy a pint of Carnnn Cern?.",
+        "Britain is covered in AI-generated posters, writes Hugo Gye, our political correspondent"
+      ],
+      "vocab": [
+        {
+          "w": "blighty",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "covered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ai-generated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "posters",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/15/blighty-newsletter-fancy-a-pint-of-carnnn-cern",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Analysing Africa newsletter: Is there an…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
+      "sentences": [
+        "Analysing Africa newsletter: Is there an African country of the year?.",
+        "John McDermott, our chief Africa correspondent, considers the continent’s candidates"
+      ],
+      "vocab": [
+        {
+          "w": "analysing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "african",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mcdermott",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondent",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "China’s latest nostalgia boom",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/chinas-latest-nostalgia-boom",
+      "sentences": [
+        "Our weekly podcast on China.",
+        "This week: young Chinese are hankering after the China of their childhood"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
@@ -66,103 +207,25 @@
           "cn": "（查词典）"
         },
         {
-          "w": "threats",
+          "w": "hankering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "childhood",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+      "link": "https://www.economist.com/podcasts/2026/12/15/chinas-latest-nostalgia-boom",
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
-      "title": "Europe’s growing hostility to Russians i…",
+      "id": "rss-economist-7",
+      "title": "Is Bitcoin really dead?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/by-invitation/2026/12/14/europes-growing-hostility-to-russians-is-self-harming",
-      "sentences": [
-        "Europe’s growing hostility to Russians is self-harming.",
-        "The EU is, in effect, helping Vladimir Putin justify his dictatorship to the Russian people, writes Yulia Navalnaya"
-      ],
-      "vocab": [
-        {
-          "w": "justify",
-          "cn": "证明…正当"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hostility",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "self-harming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "helping",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/by-invitation/2026/12/14/europes-growing-hostility-to-russians-is-self-harming",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Cannes opener: Lisnard’s French-election…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/14/cannes-opener-lisnards-french-election-surge",
-      "sentences": [
-        "Cannes opener: Lisnard’s French-election surge.",
-        "Also on the daily podcast: The politics of Africa’s music and China’s changing beauty standards"
-      ],
-      "vocab": [
-        {
-          "w": "lisnard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "french-election",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "standards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/14/cannes-opener-lisnards-french-election-surge",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "How Putin wounds Russia",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/14/how-putin-wounds-russia",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/is-bitcoin-really-dead",
       "sentences": [
         "A handpicked article read aloud from the latest issue of The Economist"
       ],
@@ -180,278 +243,196 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/podcasts/2026/12/14/how-putin-wounds-russia",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "David Lisnard’s surge is upending France…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
-      "sentences": [
-        "David Lisnard’s surge is upending France’s presidential race.",
-        "Lisnardmania is energising the centre of French politics, at last"
-      ],
-      "vocab": [
-        {
-          "w": "lisnard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "upending",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presidential",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lisnardmania",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "energising",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/12/13/david-lisnards-surge-is-upending-frances-presidential-race",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "When will AI start improving itself recu…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
-      "sentences": [
-        "When will AI start improving itself recursively?.",
-        "Researchers at the field’s biggest conference are divided"
-      ],
-      "vocab": [
-        {
-          "w": "improving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recursively",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conference",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "divided",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+      "link": "https://www.economist.com/podcasts/2026/12/15/is-bitcoin-really-dead",
       "audio": ""
     },
     {
       "id": "rss-economist-8",
-      "title": "India is embarrassing itself with its ap…",
+      "title": "Cyber-attacks surged in “Black October”.…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/15/cyber-attacks-surged-in-black-october-november-was-blacker",
       "sentences": [
-        "India is embarrassing itself with its approach to Pakistan.",
-        "The bigger, more powerful country comes off as small-minded"
+        "Cyber-attacks surged in “Black October”.",
+        "The recent wave of reported incidents is only the beginning"
       ],
       "vocab": [
         {
-          "w": "embarrassing",
+          "w": "cyber-attacks",
           "cn": "（查词典）"
         },
         {
-          "w": "approach",
+          "w": "october",
           "cn": "（查词典）"
         },
         {
-          "w": "pakistan",
+          "w": "reported",
           "cn": "（查词典）"
         },
         {
-          "w": "powerful",
+          "w": "incidents",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "small-minded",
+          "w": "beginning",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
+      "link": "https://www.economist.com/graphic-detail/2026/12/15/cyber-attacks-surged-in-black-october-november-was-blacker",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "European banks lack continental scale. C…",
+      "title": "Promises land: an inquiry into October 7…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/promises-land-an-inquiry-into-october-7th",
       "sentences": [
-        "European banks lack continental scale.",
-        "Consolidation is happening, but only country by country"
+        "Promises land: an inquiry into October 7th.",
+        "Also on the daily podcast: a classical-musical haven and our word of the year"
       ],
       "vocab": [
         {
-          "w": "european",
+          "w": "promises",
           "cn": "（查词典）"
         },
         {
-          "w": "continental",
+          "w": "inquiry",
           "cn": "（查词典）"
         },
         {
-          "w": "consolidation",
+          "w": "october",
           "cn": "（查词典）"
         },
         {
-          "w": "happening",
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
+          "w": "classical-musical",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+      "link": "https://www.economist.com/podcasts/2026/12/15/promises-land-an-inquiry-into-october-7th",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "A series of sordid scandals discredits A…",
+      "title": "Is Oracle betting the house on OpenAI?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+      "intro": "原文：https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
       "sentences": [
-        "A series of sordid scandals discredits American sports betting.",
-        "They are making clear the social cost of increased gambling"
+        "Is Oracle betting the house on OpenAI?.",
+        "Investors worry about Larry Ellison’s expensive push into cloud computing"
       ],
       "vocab": [
-        {
-          "w": "scandals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discredits",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
         {
           "w": "betting",
           "cn": "（查词典）"
         },
         {
-          "w": "increased",
+          "w": "investors",
           "cn": "（查词典）"
         },
         {
-          "w": "gambling",
+          "w": "ellison",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expensive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "computing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+      "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "Andy Burnham’s drive to end rough sleepi…",
+      "title": "Sabotage or no, the explosion in Serbia …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
+      "intro": "原文：https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
       "sentences": [
-        "Andy Burnham’s drive to end rough sleeping is off to a bad start.",
-        "Charities fill what gaps they can"
+        "Sabotage or no, the explosion in Serbia is all about Russia.",
+        "It is a disaster for the new democratic government, and for NATO"
       ],
       "vocab": [
         {
-          "w": "burnham",
+          "w": "sabotage",
           "cn": "（查词典）"
         },
         {
-          "w": "sleeping",
+          "w": "explosion",
           "cn": "（查词典）"
         },
         {
-          "w": "charities",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/12/andy-burnhams-drive-to-end-rough-sleeping-is-off-to-a-bad-start",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "A budget brawl exposed deep divides amon…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-      "sentences": [
-        "Congress avoided a government shutdown.",
-        "But a bigger fight is looming, and Democrats will have the upper hand"
-      ],
-      "vocab": [
-        {
-          "w": "congress",
+          "w": "disaster",
           "cn": "（查词典）"
         },
         {
-          "w": "avoided",
+          "w": "democratic",
           "cn": "（查词典）"
         },
         {
           "w": "government",
           "cn": "（查词典）"
-        },
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
+      "title": "El Boletín newsletter: An interview with…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/12/14/el-boletin-newsletter-an-interview-with-maria-corina-machado",
+      "sentences": [
+        "El Boletín newsletter: An interview with María Corina Machado.",
+        "Kinley Salmon, our Latin America correspondent, speaks to the Venezuelan opposition leader"
+      ],
+      "vocab": [
         {
-          "w": "shutdown",
+          "w": "newsletter",
           "cn": "（查词典）"
         },
         {
-          "w": "looming",
+          "w": "interview",
           "cn": "（查词典）"
         },
         {
-          "w": "democrats",
+          "w": "machado",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "venezuelan",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
+      "link": "https://www.economist.com/the-americas/2026/12/14/el-boletin-newsletter-an-interview-with-maria-corina-machado",
       "audio": ""
     }
   ]

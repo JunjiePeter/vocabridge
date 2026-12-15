@@ -1,11 +1,229 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-14",
+  "name": "BBC News · Technology · 2026-12-15",
   "type": "passage",
-  "generatedAt": "2026-12-14T15:53:12.952Z",
+  "generatedAt": "2026-12-15T20:27:46.581Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Point at which humans can no longer keep…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Point at which humans can no longer keep pace with AI has begun, Anthropic says.",
+        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+      ],
+      "vocab": [
+        {
+          "w": "so-called",
+          "cn": "所谓的"
+        },
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "co-founder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "singularity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "predicted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leading",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Tesla's self-driving system approved for…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tesla's self-driving system approved for whole of EU.",
+        "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
+      ],
+      "vocab": [
+        {
+          "w": "tesla's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "self-driving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "approval",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "positive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Dangerous AI incident could be weeks awa…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Dangerous AI incident could be weeks away, warns PM.",
+        "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+      ],
+      "vocab": [
+        {
+          "w": "dangerous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incident",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sidelines",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Karan Johar on ending 'Koffee', single p…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Karan Johar on ending 'Koffee', single parenting and AI.",
+        "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films."
+      ],
+      "vocab": [
+        {
+          "w": "'koffee'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "parenting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vaidyanathan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "director-producer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "romance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Will the Nvidia scandal help rival chip …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Will the Nvidia scandal help rival chip makers?.",
+        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
+      ],
+      "vocab": [
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "UK must build more data centres to suppo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK must build more data centres to support AI, says ex-PM Blair.",
+        "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
+      ],
+      "vocab": [
+        {
+          "w": "centres",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "support",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industrial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revolution",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
       "title": "Meta resolves outage after Instagram, Fa…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +264,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-8",
       "title": "Anthropic boss says 'we don't know how' …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +297,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-9",
       "title": "Should India's bank customers be worried…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-10",
       "title": "Ryanair and Jet2 hit by data breach on 5…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +379,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-11",
       "title": "Jensen Huang was unsure if he had securi…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +420,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-12",
       "title": "Harry, Meghan and ex-PMs' passports appe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -240,236 +458,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "Flaws exposed by an 'ethical hacker' hig…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems.",
-        "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
-      ],
-      "vocab": [
-        {
-          "w": "exposed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'ethical",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hacker'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highlight",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increasingly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fragile-looking",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Acorn Computers co-founder Chris Curry d…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Acorn Computers co-founder Chris Curry dies aged 80.",
-        "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
-      ],
-      "vocab": [
-        {
-          "w": "computers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "developed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "introduced",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "british",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Oil price falls to lowest since August o…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Oil price falls to lowest since August on US-Iran war peace hopes.",
-        "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East."
-      ],
-      "vocab": [
-        {
-          "w": "benchmark",
-          "cn": "基准"
-        },
-        {
-          "w": "us-iran",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hostilities",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Huang testimony angers US lawmakers desp…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales.",
-        "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-      ],
-      "vocab": [
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overhaul",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "huang's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Who is Time Person of The Year Dario Amo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Who is Time Person of The Year Dario Amodei?.",
-        "It comes as advances made by AI are triggering increased concerns about the technology."
-      ],
-      "vocab": [
-        {
-          "w": "advances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "triggering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increased",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Why packaging is becoming collectable",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why packaging is becoming collectable.",
-        "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
-      ],
-      "vocab": [
-        {
-          "w": "packaging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "collectable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "elaborate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "something",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

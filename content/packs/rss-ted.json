@@ -1,11 +1,97 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-14",
+  "name": "TED Talks · Daily · 2026-12-15",
   "type": "passage",
-  "generatedAt": "2026-12-14T15:53:13.536Z",
+  "generatedAt": "2026-12-15T20:27:47.142Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The 4-billion-year history of sound on E…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/davidandmatt",
+      "sentences": [
+        "What did Earth sound like before life emerged?",
+        "Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean.",
+        "Tune in to see what we can learn about our world — and ourselves — when we stop to listen.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "emerged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biologist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "haskell",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "recordist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "matthew",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mikkelsen",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/davidandmatt",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "What we can learn from parents with disa…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/marjorieaunos",
+      "sentences": [
+        "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different.",
+        "Disability researcher Marjorie Aunos believes that’s because they’re offering the right answers to the wrong questions.",
+        "After years studying parents with disabilities (and then becoming one herself), she shares an approach to finding creative solutions that every parent can learn from.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "parents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "best-selling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "popular",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "raising",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "something",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "different",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/marjorieaunos",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "Sunday Pick: How to host a great dinner …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +135,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "Embryo screening is advancing fast. Wher…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -95,7 +181,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "Want someone to change? Ask this questio…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -138,7 +224,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "Clean energy got 99% cheaper. Why aren’t…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -180,96 +266,6 @@
       ],
       "link": "http://go.ted.com/steyerharder",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "How AI agents could change online shoppi…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/tomgruber26",
-      "sentences": [
-        "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need.",
-        "What if there’s another way?",
-        "Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works only for you.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "e-commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "algorithms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advertisements",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "probably",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "another",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/tomgruber26",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The 1-minute secret to forming a new hab…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/christinecarter",
-      "sentences": [
-        "You know how resolutions often go: you set a goal and start strong ...",
-        "then the motivation runs out and feelings of frustration and shame creep in.",
-        "The struggle is real — but what if it doesn't have to be?",
-        "Sociologist Christine Carter shares a simple step to shift your mindset and keep you on track to achieving your grandest ambitions.",
-        "Get AI tools for work.",
-        "Try Google Workspace with Gemini free for 14 days at goo.gle/workspacewithgemini .",
-        "#sponsored #GooglePartner Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "resolutions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "motivation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feelings",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "frustration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "doesn't",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/christinecarter",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3"
     }
   ]
 }
