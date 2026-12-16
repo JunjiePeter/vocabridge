@@ -1,11 +1,175 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-15",
+  "name": "BBC News · Technology · 2026-12-16",
   "type": "passage",
-  "generatedAt": "2026-12-15T20:27:46.581Z",
+  "generatedAt": "2026-12-16T12:34:37.834Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Australian retail giant Woolworths says …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Australian retail giant Woolworths says hacked websites will be down until next year.",
+        "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
+      ],
+      "vocab": [
+        {
+          "w": "australian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "woolworths",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "websites",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organisations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incidents",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "'Deepfake' among 100 new AI terms develo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Deepfake' among 100 new AI terms developed for BSL users.",
+        "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
+      ],
+      "vocab": [
+        {
+          "w": "'deepfake'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "developed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dedicated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artificial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intelligence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "british",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "The key questions US Commerce Secretary …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
+        "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+      ],
+      "vocab": [
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commerce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lutnick",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testify",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Watch: Trying out South Korea's free off…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Watch: Trying out South Korea's free official AI chatbot.",
+        "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
+      ],
+      "vocab": [
+        {
+          "w": "korea's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "official",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chatbot",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government-backed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
       "title": "Point at which humans can no longer keep…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +210,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-6",
       "title": "Tesla's self-driving system approved for…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +251,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-7",
       "title": "Dangerous AI incident could be weeks awa…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +292,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-8",
       "title": "Karan Johar on ending 'Koffee', single p…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +329,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-9",
       "title": "Will the Nvidia scandal help rival chip …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -190,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-10",
       "title": "UK must build more data centres to suppo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -223,7 +387,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-11",
       "title": "Meta resolves outage after Instagram, Fa…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -264,7 +428,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-12",
       "title": "Anthropic boss says 'we don't know how' …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -294,170 +458,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Should India's bank customers be worried…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Should India's bank customers be worried about their money?.",
-        "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
-      ],
-      "vocab": [
-        {
-          "w": "india's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worried",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fuelling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customer",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Ryanair and Jet2 hit by data breach on 5…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Ryanair and Jet2 hit by data breach on 575,000 passengers.",
-        "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
-      ],
-      "vocab": [
-        {
-          "w": "ryanair",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "limited",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "personal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impacted",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Jensen Huang was unsure if he had securi…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Jensen Huang was unsure if he had security clearance.",
-        "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
-      ],
-      "vocab": [
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "clearance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approach",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Harry, Meghan and ex-PMs' passports appe…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach.",
-        "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-      ],
-      "vocab": [
-        {
-          "w": "ex-pms'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exposed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researcher",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "countries'",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

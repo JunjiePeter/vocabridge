@@ -1,467 +1,495 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-15",
+  "name": "BBC News · Top Stories · 2026-12-16",
   "type": "passage",
-  "generatedAt": "2026-12-15T20:27:46.545Z",
+  "generatedAt": "2026-12-16T12:34:37.641Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "No 10 launches inquiry after leak of UK …",
+      "title": "Katie Razzall: The new £150 fee for the …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "No 10 launches inquiry after leak of UK ambassador's Trump memo.",
-        "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
+        "Katie Razzall: The new £150 fee for the BBC will be a tough sell.",
+        "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public."
       ],
       "vocab": [
         {
-          "w": "launches",
+          "w": "razzall",
           "cn": "（查词典）"
         },
         {
-          "w": "inquiry",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "ambassador's",
+          "w": "mountain",
           "cn": "（查词典）"
         },
         {
-          "w": "reported",
+          "w": "overhauled",
           "cn": "（查词典）"
         },
         {
-          "w": "details",
+          "w": "licence",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "West Ham co-owner David Sullivan faces n…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women.",
+        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+      ],
+      "vocab": [
+        {
+          "w": "co-owner",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sullivan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "misconduct",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "billionaire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "businessman",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "predatory",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "UK inflation rate holds steady as cheape…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK inflation rate holds steady as cheaper fuel offsets higher food costs.",
+        "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+      ],
+      "vocab": [
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cheaper",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offsets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clothing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "national",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "statistics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Tommy Robinson given suspended jail sent…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tommy Robinson given suspended jail sentence for harassing journalists.",
+        "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber."
+      ],
+      "vocab": [
+        {
+          "w": "robinson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspended",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "harassing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "journalists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bully-boy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Banksy unveils mysterious new artwork in…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Banksy unveils mysterious new artwork in Wales.",
+        "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport."
+      ],
+      "vocab": [
+        {
+          "w": "unveils",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mysterious",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "artwork",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appeared",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "skinner",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newport",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Burnham warns AI-led cyber attacks could…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Burnham warns AI-led cyber attacks could target bank accounts.",
+        "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety."
+      ],
+      "vocab": [
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accounts",
           "cn": "（查词典）"
         },
         {
           "w": "minister",
           "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Mother of Henry Nowak's killer to be dep…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Mother of Henry Nowak's killer to be deported on 9 January.",
-        "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January."
-      ],
-      "vocab": [
+        },
         {
-          "w": "nowak's",
+          "w": "britain's",
           "cn": "（查词典）"
         },
         {
-          "w": "deported",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vickrum",
+          "w": "presidency",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Trump agrees to answer questions under o…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump agrees to answer questions under oath in BBC defamation lawsuit.",
-        "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
-      ],
-      "vocab": [
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defamation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawsuit",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deposition",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Watch: Crowds cross border in major Ukra…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: Crowds cross border in major Ukraine-Russia prisoner swap.",
-        "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
-      ],
-      "vocab": [
-        {
-          "w": "ukraine-russia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prisoner",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prisoners",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchanged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tuesday",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Point at which humans can no longer keep…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Point at which humans can no longer keep pace with AI has begun, Anthropic says.",
-        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
-      ],
-      "vocab": [
-        {
-          "w": "so-called",
-          "cn": "所谓的"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "singularity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leading",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Millions of drivers face possible paymen…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Millions of drivers face possible payment delays after car finance compensation scheme axed.",
-        "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
-      ],
-      "vocab": [
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drivers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "payment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compensation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Sainsbury's hit by data breach as spate …",
+      "title": "Clashes erupt in Beirut amid Hezbollah c…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Sainsbury's hit by data breach as spate of cyber incidents continues.",
-        "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
+        "Clashes erupt in Beirut amid Hezbollah crackdown threat.",
+        "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut."
       ],
       "vocab": [
         {
-          "w": "sainsbury's",
+          "w": "clashes",
           "cn": "（查词典）"
         },
         {
-          "w": "incidents",
+          "w": "hezbollah",
           "cn": "（查词典）"
         },
         {
-          "w": "continues",
+          "w": "crackdown",
           "cn": "（查词典）"
         },
         {
-          "w": "numbers",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "addresses",
+          "w": "lebanon",
           "cn": "（查词典）"
         },
         {
-          "w": "thought",
+          "w": "militia",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Pre-Christmas Tube strikes called off af…",
+      "title": "Harry and Meghan share Christmas card wi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Pre-Christmas Tube strikes called off after talks.",
-        "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union."
+        "Harry and Meghan share Christmas card with Archie and Lilibet at their home.",
+        "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home."
       ],
       "vocab": [
         {
-          "w": "pre-christmas",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "strikes",
+          "w": "lilibet",
           "cn": "（查词典）"
         },
         {
-          "w": "planned",
+          "w": "couple's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wedding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "photographer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "allerton",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Grooming gang victim 'prosecuted rather …",
+      "title": "Trump closes G20 summit saying Putin wan…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Grooming gang victim 'prosecuted rather than protected', inquiry hears.",
-        "A grooming gang victim says she was \"raped more times than she can count\""
+        "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not.",
+        "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
       ],
       "vocab": [
         {
-          "w": "grooming",
+          "w": "zelensky",
           "cn": "（查词典）"
         },
         {
-          "w": "'prosecuted",
+          "w": "two-day",
           "cn": "（查词典）"
         },
         {
-          "w": "protected'",
+          "w": "ukraine",
           "cn": "（查词典）"
         },
         {
-          "w": "inquiry",
+          "w": "dominated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discussions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "progress",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Windsor Castle hosts silent disco as Kin…",
+      "title": "The Range, Wilko and Homebase warn custo…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely.",
-        "King Charles says too many people will feel isolated and lonely at Christmas."
+        "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
+        "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
       ],
       "vocab": [
         {
-          "w": "windsor",
+          "w": "homebase",
           "cn": "（查词典）"
         },
         {
-          "w": "friendship'",
+          "w": "customer",
           "cn": "（查词典）"
         },
         {
-          "w": "charles",
+          "w": "accessed",
           "cn": "（查词典）"
         },
         {
-          "w": "isolated",
+          "w": "company",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "retailers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unauthorised",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "The teen sprinter whose unusual running …",
+      "title": "What does the £150 'household fee' mean …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The teen sprinter whose unusual running style went viral.",
-        "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names."
+        "What does the £150 'household fee' mean for the BBC?.",
+        "Andy Burnham has said the government plans to introduce a £150 yearly \"universal fee\" for households to fund the BBC, replacing the current TV licence."
       ],
       "vocab": [
         {
-          "w": "sprinter",
+          "w": "'household",
           "cn": "（查词典）"
         },
         {
-          "w": "unusual",
+          "w": "burnham",
           "cn": "（查词典）"
         },
         {
-          "w": "running",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "teenager",
+          "w": "introduce",
           "cn": "（查词典）"
         },
         {
-          "w": "bronson",
+          "w": "universal",
           "cn": "（查词典）"
         },
         {
-          "w": "hearn-smith's",
+          "w": "households",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Car finance compensation scheme axed - h…",
+      "title": "Watch: Burnham on importance of BBC in '…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Car finance compensation scheme axed - how does it affect you?.",
-        "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers."
+        "Watch: Burnham on importance of BBC in 'an era of misinformation'.",
+        "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC."
       ],
       "vocab": [
         {
-          "w": "finance",
+          "w": "burnham",
           "cn": "（查词典）"
         },
         {
-          "w": "compensation",
+          "w": "importance",
           "cn": "（查词典）"
         },
         {
-          "w": "millions",
+          "w": "misinformation'",
           "cn": "（查词典）"
         },
         {
-          "w": "entitled",
+          "w": "minister",
           "cn": "（查词典）"
         },
         {
-          "w": "commission",
+          "w": "political",
           "cn": "（查词典）"
         },
         {
-          "w": "arrangements",
+          "w": "discuss",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

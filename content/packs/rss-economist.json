@@ -1,11 +1,217 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-15",
+  "name": "The Economist · Latest · 2026-12-16",
   "type": "passage",
-  "generatedAt": "2026-12-15T20:27:46.738Z",
+  "generatedAt": "2026-12-16T12:34:38.039Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "The great stall: China’s growth challeng…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/16/the-great-stall-chinas-growth-challenges",
+      "sentences": [
+        "The great stall: China’s growth challenges.",
+        "Also on the daily podcast: internet anonymity and Abu Dhabi’s Guggenheim"
+      ],
+      "vocab": [
+        {
+          "w": "challenges",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "internet",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "anonymity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "guggenheim",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/16/the-great-stall-chinas-growth-challenges",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "What to do about an orbital arms race",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/16/what-to-do-about-an-orbital-arms-race",
+      "sentences": [
+        "What to do about an orbital arms race.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "orbital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/16/what-to-do-about-an-orbital-arms-race",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Disney World and the paradox at the hear…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+      "sentences": [
+        "Disney World and the paradox at the heart of America’s economy.",
+        "The park also offers a lesson in price discrimination (and a lot of fun)"
+      ],
+      "vocab": [
+        {
+          "w": "paradox",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discrimination",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Despite high-tech successes, China’s eco…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+      "sentences": [
+        "Despite high-tech successes, China’s economy will struggle in 2027.",
+        "Trade wars and weak employment are compounding gloom"
+      ],
+      "vocab": [
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "high-tech",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "successes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employment",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "The big mouths of Donald Trump and Vladi…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+      "sentences": [
+        "The big mouths of Donald Trump and Vladimir Putin.",
+        "From world leaders to weekly columnists, everyone does better with a word limit"
+      ],
+      "vocab": [
+        {
+          "w": "vladimir",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leaders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "columnists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "everyone",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Before we reveal our country of the year…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
+      "sentences": [
+        "Before we reveal our country of the year, we assess past winners.",
+        "We sometimes hope a bit too much"
+      ],
+      "vocab": [
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "winners",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sometimes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
       "title": "Europe’s banks measure up to America’s b…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -34,7 +240,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-8",
       "title": "Donald Trump’s seized tankers are absurd…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -63,7 +269,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-9",
       "title": "Asia Bulletin: Takaichi Sanae’s costly g…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -104,7 +310,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-10",
       "title": "Blighty newsletter: Fancy a pint of Carn…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -145,7 +351,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-11",
       "title": "Analysing Africa newsletter: Is there an…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -186,7 +392,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-12",
       "title": "China’s latest nostalgia boom",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -216,223 +422,6 @@
         }
       ],
       "link": "https://www.economist.com/podcasts/2026/12/15/chinas-latest-nostalgia-boom",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Is Bitcoin really dead?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/is-bitcoin-really-dead",
-      "sentences": [
-        "A handpicked article read aloud from the latest issue of The Economist"
-      ],
-      "vocab": [
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/15/is-bitcoin-really-dead",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Cyber-attacks surged in “Black October”.…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/15/cyber-attacks-surged-in-black-october-november-was-blacker",
-      "sentences": [
-        "Cyber-attacks surged in “Black October”.",
-        "The recent wave of reported incidents is only the beginning"
-      ],
-      "vocab": [
-        {
-          "w": "cyber-attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "october",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reported",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incidents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beginning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/graphic-detail/2026/12/15/cyber-attacks-surged-in-black-october-november-was-blacker",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Promises land: an inquiry into October 7…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/promises-land-an-inquiry-into-october-7th",
-      "sentences": [
-        "Promises land: an inquiry into October 7th.",
-        "Also on the daily podcast: a classical-musical haven and our word of the year"
-      ],
-      "vocab": [
-        {
-          "w": "promises",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inquiry",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "october",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "classical-musical",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/15/promises-land-an-inquiry-into-october-7th",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Is Oracle betting the house on OpenAI?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
-      "sentences": [
-        "Is Oracle betting the house on OpenAI?.",
-        "Investors worry about Larry Ellison’s expensive push into cloud computing"
-      ],
-      "vocab": [
-        {
-          "w": "betting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investors",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ellison",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expensive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "computing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Sabotage or no, the explosion in Serbia …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
-      "sentences": [
-        "Sabotage or no, the explosion in Serbia is all about Russia.",
-        "It is a disaster for the new democratic government, and for NATO"
-      ],
-      "vocab": [
-        {
-          "w": "sabotage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explosion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disaster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democratic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "El Boletín newsletter: An interview with…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/12/14/el-boletin-newsletter-an-interview-with-maria-corina-machado",
-      "sentences": [
-        "El Boletín newsletter: An interview with María Corina Machado.",
-        "Kinley Salmon, our Latin America correspondent, speaks to the Venezuelan opposition leader"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "interview",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "machado",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "venezuelan",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/12/14/el-boletin-newsletter-an-interview-with-maria-corina-machado",
       "audio": ""
     }
   ]

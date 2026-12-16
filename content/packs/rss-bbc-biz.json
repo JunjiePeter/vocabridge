@@ -1,11 +1,307 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-15",
+  "name": "BBC News · Business · 2026-12-16",
   "type": "passage",
-  "generatedAt": "2026-12-15T20:27:46.637Z",
+  "generatedAt": "2026-12-16T12:34:37.880Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "UK inflation rate holds steady as cheape…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK inflation rate holds steady as cheaper fuel offsets higher food costs.",
+        "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+      ],
+      "vocab": [
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cheaper",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "offsets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clothing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "national",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "statistics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "What is happening to UK prices?",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "What is happening to UK prices?.",
+        "UK inflation rose in September, pushed up by higher petrol and diesel prices."
+      ],
+      "vocab": [
+        {
+          "w": "happening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "september",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "The Range, Wilko and Homebase warn custo…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
+        "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
+      ],
+      "vocab": [
+        {
+          "w": "homebase",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "customer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accessed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unauthorised",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Government to propose £150 fee on all ho…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Government to propose £150 fee on all households to fund BBC.",
+        "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
+      ],
+      "vocab": [
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "propose",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "households",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "everybody",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contribute",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "The key questions US Commerce Secretary …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
+        "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+      ],
+      "vocab": [
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commerce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lutnick",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "testify",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Will the Nvidia scandal help rival chip …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Will the Nvidia scandal help rival chip makers?.",
+        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
+      ],
+      "vocab": [
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Tesco plans grocery deliveries by drone",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tesco plans grocery deliveries by drone.",
+        "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
+      ],
+      "vocab": [
+        {
+          "w": "grocery",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deliveries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "go-ahead",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "important",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "towards",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Kourtney Kardashian Barker's Lemme suppl…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal.",
+        "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
+      ],
+      "vocab": [
+        {
+          "w": "kourtney",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "kardashian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "barker's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supplement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reported",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "co-founded",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Sainsbury's hit by data breach as spate …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +342,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-10",
       "title": "Millions of drivers face possible paymen…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +383,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-11",
       "title": "Pay growth fails to outstrip price rises…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -128,48 +424,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
-      "title": "Tesla's self-driving system approved for…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tesla's self-driving system approved for whole of EU.",
-        "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-      ],
-      "vocab": [
-        {
-          "w": "tesla's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "self-driving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approval",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "positive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "towards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-12",
       "title": "Meet the supermarket bargain hunters doi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -207,269 +462,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Will the Nvidia scandal help rival chip …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Will the Nvidia scandal help rival chip makers?.",
-        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
-      ],
-      "vocab": [
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Water firms to cut bills by £209m over p…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Water firms to cut bills by £209m over poor performance, Ofwat says.",
-        "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat."
-      ],
-      "vocab": [
-        {
-          "w": "performance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "receive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Car finance compensation scheme axed - h…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Car finance compensation scheme axed - how does it affect you?.",
-        "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers."
-      ],
-      "vocab": [
-        {
-          "w": "finance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compensation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "entitled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commission",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "arrangements",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "UK electric vehicle sales target to be c…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK electric vehicle sales target to be cut by government.",
-        "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
-      ],
-      "vocab": [
-        {
-          "w": "electric",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vehicle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emission",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Billionaire Warren Buffett leaves millio…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Billionaire Warren Buffett leaves millions for longtime employees.",
-        "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
-      ],
-      "vocab": [
-        {
-          "w": "billionaire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buffett",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "longtime",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employees",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "legendary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "First major redesign of euro banknotes r…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "First major redesign of euro banknotes revealed.",
-        "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s."
-      ],
-      "vocab": [
-        {
-          "w": "redesign",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "banknotes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revealed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feature",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overhaul",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pan-european",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "US signs trade deals with Vietnam and In…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US signs trade deals with Vietnam and India at G20.",
-        "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
-      ],
-      "vocab": [
-        {
-          "w": "vietnam",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agreements",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tariffs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "agriculture",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
