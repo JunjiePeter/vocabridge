@@ -1,11 +1,417 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-16",
+  "name": "The Economist · Latest · 2026-12-17",
   "type": "passage",
-  "generatedAt": "2026-12-16T12:34:38.039Z",
+  "generatedAt": "2026-12-17T07:25:35.986Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "How the Big Apple came to loathe Big Tec…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+      "sentences": [
+        "How the Big Apple came to loathe Big Tech.",
+        "New rules aimed at Amazon’s delivery system are only the latest scuffle"
+      ],
+      "vocab": [
+        {
+          "w": "delivery",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scuffle",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Should you be afraid of mirror life?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/16/should-you-be-afraid-of-mirror-life",
+      "sentences": [
+        "Our podcast on science and technology.",
+        "This week, why creating mirror-image cells from scratch could be devastating"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "creating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mirror-image",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scratch",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/16/should-you-be-afraid-of-mirror-life",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Seven days on Haiti’s gang-riddled stree…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets",
+      "sentences": [
+        "Seven days on Haiti’s gang-riddled streets.",
+        "Salvadoran soldiers and a UN-backed force are reclaiming chunks of the capital"
+      ],
+      "vocab": [
+        {
+          "w": "gang-riddled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "salvadoran",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "soldiers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "un-backed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reclaiming",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Why nobody wants luxury stocks this Chri…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
+      "sentences": [
+        "Why nobody wants luxury stocks this Christmas."
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "The Economist Pro newsletter: A world of…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/16/the-economist-pro-newsletter-a-world-of-suffering-from-continually-updated-encryption",
+      "sentences": [
+        "The Economist Pro newsletter: A world of suffering from continually updated encryption.",
+        "Kenn Cukier, our deputy executive editor, on the race between cryptographers and hackers"
+      ],
+      "vocab": [
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suffering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continually",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "updated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "encryption",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/16/the-economist-pro-newsletter-a-world-of-suffering-from-continually-updated-encryption",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Britain, inventor of the licence fee, ab…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/16/britain-inventor-of-the-licence-fee-abandons-it-to-fund-the-bbc",
+      "sentences": [
+        "Britain, inventor of the licence fee, abandons it to fund the BBC.",
+        "That solves the immediate problem, but not the big one"
+      ],
+      "vocab": [
+        {
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inventor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "licence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "abandons",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "immediate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problem",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/16/britain-inventor-of-the-licence-fee-abandons-it-to-fund-the-bbc",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "A newly discovered material superconduct…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "sentences": [
+        "A newly discovered material superconducts at a record-breaking 0°C.",
+        "But only under colossal amounts of pressure"
+      ],
+      "vocab": [
+        {
+          "w": "discovered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "material",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "superconducts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "record-breaking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "colossal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "amounts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "BepiColombo will uncover the mysteries o…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/16/bepicolombo-will-uncover-the-mysteries-of-mercury",
+      "sentences": [
+        "BepiColombo will uncover the mysteries of Mercury.",
+        "There is more to the solar system’s smallest planet than meets the eye"
+      ],
+      "vocab": [
+        {
+          "w": "bepicolombo",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "uncover",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mysteries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mercury",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "smallest",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/16/bepicolombo-will-uncover-the-mysteries-of-mercury",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "How the Grinch stole China’s consumer sp…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+      "sentences": [
+        "How the Grinch stole China’s consumer spending.",
+        "A crackdown on fun is hurting the economy"
+      ],
+      "vocab": [
+        {
+          "w": "consumer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spending",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crackdown",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hurting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
+      "title": "Looking for something to do over Christm…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/letters/2026/12/16/looking-for-something-to-do-over-christmas",
+      "sentences": [
+        "Looking for something to do over Christmas?.",
+        "Readers seek out hidden gems in lesser known galleries and exhibitions"
+      ],
+      "vocab": [
+        {
+          "w": "looking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "something",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "readers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "galleries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exhibitions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/letters/2026/12/16/looking-for-something-to-do-over-christmas",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-11",
+      "title": "The case for a Canadian-led multilateral…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/by-invitation/2026/12/16/the-case-for-a-canadian-led-multilateral-defence-bank",
+      "sentences": [
+        "The case for a Canadian-led multilateral defence bank.",
+        "The new institution will help thousands of smaller military contractors, argue the finance ministers of Canada and Luxembourg"
+      ],
+      "vocab": [
+        {
+          "w": "canadian-led",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "multilateral",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "institution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thousands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "smaller",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/by-invitation/2026/12/16/the-case-for-a-canadian-led-multilateral-defence-bank",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-12",
       "title": "The great stall: China’s growth challeng…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -39,389 +445,6 @@
         }
       ],
       "link": "https://www.economist.com/podcasts/2026/12/16/the-great-stall-chinas-growth-challenges",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-2",
-      "title": "What to do about an orbital arms race",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/16/what-to-do-about-an-orbital-arms-race",
-      "sentences": [
-        "What to do about an orbital arms race.",
-        "A handpicked article read aloud from the latest issue of The Economist"
-      ],
-      "vocab": [
-        {
-          "w": "orbital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/16/what-to-do-about-an-orbital-arms-race",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "Disney World and the paradox at the hear…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
-      "sentences": [
-        "Disney World and the paradox at the heart of America’s economy.",
-        "The park also offers a lesson in price discrimination (and a lot of fun)"
-      ],
-      "vocab": [
-        {
-          "w": "paradox",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discrimination",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Despite high-tech successes, China’s eco…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
-      "sentences": [
-        "Despite high-tech successes, China’s economy will struggle in 2027.",
-        "Trade wars and weak employment are compounding gloom"
-      ],
-      "vocab": [
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "high-tech",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "successes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "employment",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "The big mouths of Donald Trump and Vladi…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
-      "sentences": [
-        "The big mouths of Donald Trump and Vladimir Putin.",
-        "From world leaders to weekly columnists, everyone does better with a word limit"
-      ],
-      "vocab": [
-        {
-          "w": "vladimir",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leaders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "columnists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "everyone",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Before we reveal our country of the year…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
-      "sentences": [
-        "Before we reveal our country of the year, we assess past winners.",
-        "We sometimes hope a bit too much"
-      ],
-      "vocab": [
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "winners",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sometimes",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Europe’s banks measure up to America’s b…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-      "sentences": [
-        "Europe’s banks measure up to America’s better than you might think.",
-        "Their Wall St envy is misplaced"
-      ],
-      "vocab": [
-        {
-          "w": "measure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "misplaced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Donald Trump’s seized tankers are absurd…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
-      "sentences": [
-        "Donald Trump’s seized tankers are absurdly costly.",
-        "Grabbing them turns out to be the easy part"
-      ],
-      "vocab": [
-        {
-          "w": "tankers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "absurdly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "grabbing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Asia Bulletin: Takaichi Sanae’s costly g…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
-      "sentences": [
-        "Asia Bulletin: Takaichi Sanae’s costly gamble.",
-        "Aaron Connelly, Asia diplomatic editor, asks whether Japan’s prime minister is squandering her popularity"
-      ],
-      "vocab": [
-        {
-          "w": "bulletin",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "takaichi",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "connelly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "diplomatic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Blighty newsletter: Fancy a pint of Carn…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/15/blighty-newsletter-fancy-a-pint-of-carnnn-cern",
-      "sentences": [
-        "Blighty newsletter: Fancy a pint of Carnnn Cern?.",
-        "Britain is covered in AI-generated posters, writes Hugo Gye, our political correspondent"
-      ],
-      "vocab": [
-        {
-          "w": "blighty",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "britain",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "covered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ai-generated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "posters",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/15/blighty-newsletter-fancy-a-pint-of-carnnn-cern",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Analysing Africa newsletter: Is there an…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
-      "sentences": [
-        "Analysing Africa newsletter: Is there an African country of the year?.",
-        "John McDermott, our chief Africa correspondent, considers the continent’s candidates"
-      ],
-      "vocab": [
-        {
-          "w": "analysing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "african",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mcdermott",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/15/analysing-africa-newsletter-is-there-an-african-country-of-the-year",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "China’s latest nostalgia boom",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/15/chinas-latest-nostalgia-boom",
-      "sentences": [
-        "Our weekly podcast on China.",
-        "This week: young Chinese are hankering after the China of their childhood"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chinese",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hankering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "childhood",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/15/chinas-latest-nostalgia-boom",
       "audio": ""
     }
   ]

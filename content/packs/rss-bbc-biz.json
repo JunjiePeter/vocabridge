@@ -1,11 +1,294 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-16",
+  "name": "BBC News · Business · 2026-12-17",
   "type": "passage",
-  "generatedAt": "2026-12-16T12:34:37.880Z",
+  "generatedAt": "2026-12-17T07:25:35.920Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Interest rate vote on knife-edge ahead o…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Interest rate vote on knife-edge ahead of decision.",
+        "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on."
+      ],
+      "vocab": [
+        {
+          "w": "interest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "knife-edge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thursday",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "My £83 a year pension forecast was a sho…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "My £83 a year pension forecast was a shock - it's never too late to start saving.",
+        "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life."
+      ],
+      "vocab": [
+        {
+          "w": "pension",
+          "cn": "养老金"
+        },
+        {
+          "w": "forecast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "playing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catch-up",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increasing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Burnham to unveil 10-year plan to 'put p…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Burnham to unveil 10-year plan to 'put power back into people's hands'.",
+        "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\"."
+      ],
+      "vocab": [
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "people's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "blueprint",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "running",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "India and EU sign 'mother of all deals' …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "India and EU sign 'mother of all deals' as Trump reshapes global trade.",
+        "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
+      ],
+      "vocab": [
+        {
+          "w": "'mother",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reshapes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "landmark",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "opening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reshaping",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Microsoft and Amazon join Trump's AI pac…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks.",
+        "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
+      ],
+      "vocab": [
+        {
+          "w": "microsoft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trump's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mounting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
+      "title": "Google to pay record $1bn over 'pushing'…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Google to pay record $1bn over 'pushing' AI tools on children and schools.",
+        "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
+      ],
+      "vocab": [
+        {
+          "w": "'pushing'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "schools",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "allowed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reversal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announcement",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-7",
+      "title": "Nvidia boss Huang admitted more sexual e…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress.",
+        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      ],
+      "vocab": [
+        {
+          "w": "admitted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "encounters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foreigners",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "members",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intensify",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
       "title": "UK inflation rate holds steady as cheape…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +329,122 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-9",
+      "title": "New BBC £150 licence fee plan for every …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "New BBC £150 licence fee plan for every household set out by culture secretary.",
+        "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
+      ],
+      "vocab": [
+        {
+          "w": "licence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "household",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "culture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "director",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "general",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "US states sue OpenAI, Anthropic and Goog…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI.",
+        "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'ultrahazardous'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mandated",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
+      "title": "Travelodge criticised for ending booking…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Travelodge criticised for ending bookings for rough sleepers.",
+        "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\"."
+      ],
+      "vocab": [
+        {
+          "w": "travelodge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bookings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sleepers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suitable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "brought",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "What is happening to UK prices?",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -72,396 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "The Range, Wilko and Homebase warn custo…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
-        "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
-      ],
-      "vocab": [
-        {
-          "w": "homebase",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accessed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retailers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unauthorised",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Government to propose £150 fee on all ho…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Government to propose £150 fee on all households to fund BBC.",
-        "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "propose",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "households",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "everybody",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "contribute",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "The key questions US Commerce Secretary …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
-        "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
-      ],
-      "vocab": [
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testify",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Will the Nvidia scandal help rival chip …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Will the Nvidia scandal help rival chip makers?.",
-        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
-      ],
-      "vocab": [
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
-      "title": "Tesco plans grocery deliveries by drone",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tesco plans grocery deliveries by drone.",
-        "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
-      ],
-      "vocab": [
-        {
-          "w": "grocery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deliveries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "go-ahead",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "important",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "towards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Kourtney Kardashian Barker's Lemme suppl…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal.",
-        "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
-      ],
-      "vocab": [
-        {
-          "w": "kourtney",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "kardashian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "barker's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supplement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reported",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founded",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Sainsbury's hit by data breach as spate …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Sainsbury's hit by data breach as spate of cyber incidents continues.",
-        "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website."
-      ],
-      "vocab": [
-        {
-          "w": "sainsbury's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incidents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continues",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "numbers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "addresses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thought",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Millions of drivers face possible paymen…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Millions of drivers face possible payment delays after car finance compensation scheme axed.",
-        "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
-      ],
-      "vocab": [
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drivers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "payment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compensation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Pay growth fails to outstrip price rises…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pay growth fails to outstrip price rises for first time in more than three years.",
-        "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account."
-      ],
-      "vocab": [
-        {
-          "w": "outstrip",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regular",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "earnings",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "october",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unchanged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Meet the supermarket bargain hunters doi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meet the supermarket bargain hunters doing Christmas dinner for under £20.",
-        "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items."
-      ],
-      "vocab": [
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bargain",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hunters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "shoppers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "turning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

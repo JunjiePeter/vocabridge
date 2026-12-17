@@ -1,11 +1,249 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-16",
+  "name": "BBC News · Technology · 2026-12-17",
   "type": "passage",
-  "generatedAt": "2026-12-16T12:34:37.834Z",
+  "generatedAt": "2026-12-17T07:25:35.906Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Microsoft and Amazon join Trump's AI pac…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks.",
+        "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
+      ],
+      "vocab": [
+        {
+          "w": "microsoft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trump's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mounting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "The key questions US Commerce Secretary …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
+        "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+      ],
+      "vocab": [
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commerce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lutnick",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "senators",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "US states sue OpenAI, Anthropic and Goog…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI.",
+        "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+      ],
+      "vocab": [
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'ultrahazardous'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mandated",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Nvidia boss Huang admitted more sexual e…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress.",
+        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      ],
+      "vocab": [
+        {
+          "w": "admitted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "encounters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foreigners",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "members",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intensify",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Google to pay record $1bn over 'pushing'…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Google to pay record $1bn over 'pushing' AI tools on children and schools.",
+        "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
+      ],
+      "vocab": [
+        {
+          "w": "'pushing'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "schools",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "allowed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reversal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announcement",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "Meta launches changes for teens in US fo…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta launches changes for teens in US following $18bn settlement.",
+        "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
+      ],
+      "vocab": [
+        {
+          "w": "launches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "changes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "settlement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "parents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "control",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
       "title": "Australian retail giant Woolworths says …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +284,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-8",
       "title": "'Deepfake' among 100 new AI terms develo…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,48 +325,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
-      "title": "The key questions US Commerce Secretary …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
-        "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
-      ],
-      "vocab": [
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testify",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-9",
       "title": "Watch: Trying out South Korea's free off…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +366,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-10",
       "title": "Point at which humans can no longer keep…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -210,7 +407,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-11",
       "title": "Tesla's self-driving system approved for…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -251,7 +448,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-12",
       "title": "Dangerous AI incident could be weeks awa…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -289,175 +486,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "Karan Johar on ending 'Koffee', single p…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Karan Johar on ending 'Koffee', single parenting and AI.",
-        "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films."
-      ],
-      "vocab": [
-        {
-          "w": "'koffee'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "parenting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vaidyanathan",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "director-producer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "romance",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Will the Nvidia scandal help rival chip …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Will the Nvidia scandal help rival chip makers?.",
-        "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
-      ],
-      "vocab": [
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "UK must build more data centres to suppo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK must build more data centres to support AI, says ex-PM Blair.",
-        "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
-      ],
-      "vocab": [
-        {
-          "w": "centres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "support",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industrial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revolution",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Meta resolves outage after Instagram, Fa…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meta resolves outage after Instagram, Facebook and WhatsApp go down.",
-        "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users."
-      ],
-      "vocab": [
-        {
-          "w": "resolves",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instagram",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facebook",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whatsapp",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "spokesperson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resolved",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Anthropic boss says 'we don't know how' …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic boss says 'we don't know how' AI models work.",
-        "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "partner",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

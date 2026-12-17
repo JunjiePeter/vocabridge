@@ -1,495 +1,476 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-16",
+  "name": "BBC News · Top Stories · 2026-12-17",
   "type": "passage",
-  "generatedAt": "2026-12-16T12:34:37.641Z",
+  "generatedAt": "2026-12-17T07:25:35.836Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Katie Razzall: The new £150 fee for the …",
+      "title": "UK had its warmest year in 2026, Met Off…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Katie Razzall: The new £150 fee for the BBC will be a tough sell.",
-        "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public."
+        "UK had its warmest year in 2026, Met Office says data will show.",
+        "This year is expected to beat the record average annual temperature for the second year in a row."
       ],
       "vocab": [
         {
-          "w": "razzall",
+          "w": "warmest",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "expected",
           "cn": "（查词典）"
         },
         {
-          "w": "mountain",
+          "w": "average",
           "cn": "（查词典）"
         },
         {
-          "w": "overhauled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "licence",
+          "w": "temperature",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "West Ham co-owner David Sullivan faces n…",
+      "title": "Trump vetoes Epstein files bill minutes …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women.",
-        "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+        "Trump vetoes Epstein files bill minutes before deadline.",
+        "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
       ],
       "vocab": [
         {
-          "w": "co-owner",
+          "w": "deadline",
+          "cn": "截止时间"
+        },
+        {
+          "w": "epstein",
           "cn": "（查词典）"
         },
         {
-          "w": "sullivan",
+          "w": "minutes",
           "cn": "（查词典）"
         },
         {
-          "w": "misconduct",
+          "w": "compelling",
           "cn": "（查词典）"
         },
         {
-          "w": "billionaire",
+          "w": "administration",
           "cn": "（查词典）"
         },
         {
-          "w": "businessman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predatory",
+          "w": "release",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "UK inflation rate holds steady as cheape…",
+      "title": "Britain's tap water is overwhelmingly sa…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "UK inflation rate holds steady as cheaper fuel offsets higher food costs.",
-        "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+        "Britain's tap water is overwhelmingly safe.",
+        "So why are some people worried?.",
+        "Concerns about tap water are believed to be fuelling Britain's thirst for bottled."
       ],
       "vocab": [
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cheaper",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "offsets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "clothing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "national",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "statistics",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Tommy Robinson given suspended jail sent…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tommy Robinson given suspended jail sentence for harassing journalists.",
-        "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber."
-      ],
-      "vocab": [
-        {
-          "w": "robinson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspended",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "harassing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "journalists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bully-boy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Banksy unveils mysterious new artwork in…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Banksy unveils mysterious new artwork in Wales.",
-        "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport."
-      ],
-      "vocab": [
-        {
-          "w": "unveils",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mysterious",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "artwork",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appeared",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "skinner",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newport",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Burnham warns AI-led cyber attacks could…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Burnham warns AI-led cyber attacks could target bank accounts.",
-        "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety."
-      ],
-      "vocab": [
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accounts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
         {
           "w": "britain's",
           "cn": "（查词典）"
         },
         {
-          "w": "presidency",
+          "w": "overwhelmingly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "worried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "concerns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fuelling",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Interest rate vote on knife-edge ahead o…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Interest rate vote on knife-edge ahead of decision.",
+        "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on."
+      ],
+      "vocab": [
+        {
+          "w": "interest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "knife-edge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thursday",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Miscarriage of justice victims deserve p…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Miscarriage of justice victims deserve payouts for failings, report urges.",
+        "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says."
+      ],
+      "vocab": [
+        {
+          "w": "miscarriage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justice",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "victims",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deserve",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "payouts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "failings",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "'We had a great chat': New Harry Potter …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe.",
+        "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day."
+      ],
+      "vocab": [
+        {
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "radcliffe",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "episodes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "adaptation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "released",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Clashes erupt in Beirut amid Hezbollah c…",
+      "title": "New BBC £150 licence fee plan for every …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Clashes erupt in Beirut amid Hezbollah crackdown threat.",
-        "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut."
+        "New BBC £150 licence fee plan for every household set out by culture secretary.",
+        "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
       ],
       "vocab": [
         {
-          "w": "clashes",
+          "w": "licence",
           "cn": "（查词典）"
         },
         {
-          "w": "hezbollah",
+          "w": "household",
           "cn": "（查词典）"
         },
         {
-          "w": "crackdown",
+          "w": "culture",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "secretary",
           "cn": "（查词典）"
         },
         {
-          "w": "lebanon",
+          "w": "director",
           "cn": "（查词典）"
         },
         {
-          "w": "militia",
+          "w": "general",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Harry and Meghan share Christmas card wi…",
+      "title": "Blair was keen to build relationship wit…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Harry and Meghan share Christmas card with Archie and Lilibet at their home.",
-        "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home."
+        "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal.",
+        "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
       ],
       "vocab": [
         {
-          "w": "christmas",
+          "w": "relationship",
           "cn": "（查词典）"
         },
         {
-          "w": "lilibet",
+          "w": "containing",
           "cn": "（查词典）"
         },
         {
-          "w": "couple's",
+          "w": "documents",
           "cn": "（查词典）"
         },
         {
-          "w": "wedding",
+          "w": "released",
           "cn": "（查词典）"
         },
         {
-          "w": "photographer",
+          "w": "cabinet",
           "cn": "（查词典）"
         },
         {
-          "w": "allerton",
+          "w": "blair's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Trump closes G20 summit saying Putin wan…",
+      "title": "Nvidia boss Huang admitted more sexual e…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not.",
-        "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+        "Nvidia boss Huang admitted more sexual encounters to US Congress.",
+        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
       ],
       "vocab": [
         {
-          "w": "zelensky",
+          "w": "admitted",
           "cn": "（查词典）"
         },
         {
-          "w": "two-day",
+          "w": "encounters",
           "cn": "（查词典）"
         },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intensify",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scrutiny",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reinstated",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Trump remark that Ukraine doesn't want p…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says.",
+        "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+      ],
+      "vocab": [
         {
           "w": "ukraine",
           "cn": "（查词典）"
         },
         {
-          "w": "dominated",
+          "w": "doesn't",
           "cn": "（查词典）"
         },
         {
-          "w": "discussions",
+          "w": "'nonsense'",
           "cn": "（查词典）"
         },
         {
-          "w": "progress",
+          "w": "zelensky",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "The Range, Wilko and Homebase warn custo…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
-        "The parent company of the High Street retailers said an unauthorised third party accessed its systems."
-      ],
-      "vocab": [
-        {
-          "w": "homebase",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "customer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accessed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retailers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unauthorised",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "What does the £150 'household fee' mean …",
+      "title": "NHS warns 'critically low' blood stocks …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "What does the £150 'household fee' mean for the BBC?.",
-        "Andy Burnham has said the government plans to introduce a £150 yearly \"universal fee\" for households to fund the BBC, replacing the current TV licence."
+        "NHS warns 'critically low' blood stocks could lead to surgery cancellations.",
+        "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments."
       ],
       "vocab": [
         {
-          "w": "'household",
+          "w": "'critically",
           "cn": "（查词典）"
         },
         {
-          "w": "burnham",
+          "w": "surgery",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "cancellations",
           "cn": "（查词典）"
         },
         {
-          "w": "introduce",
+          "w": "negative",
           "cn": "（查词典）"
         },
         {
-          "w": "universal",
+          "w": "officials",
           "cn": "（查词典）"
         },
         {
-          "w": "households",
+          "w": "appointments",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Watch: Burnham on importance of BBC in '…",
+      "title": "How much money will the BBC get from the…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Watch: Burnham on importance of BBC in 'an era of misinformation'.",
-        "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC."
+        "How much money will the BBC get from the new licence fee?.",
+        "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income."
       ],
       "vocab": [
         {
-          "w": "burnham",
+          "w": "licence",
           "cn": "（查词典）"
         },
         {
-          "w": "importance",
+          "w": "government's",
           "cn": "（查词典）"
         },
         {
-          "w": "misinformation'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minister",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "political",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discuss",
+          "w": "proposed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

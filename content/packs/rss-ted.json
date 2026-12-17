@@ -1,11 +1,53 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-16",
+  "name": "TED Talks · Daily · 2026-12-17",
   "type": "passage",
-  "generatedAt": "2026-12-16T12:34:38.572Z",
+  "generatedAt": "2026-12-17T07:25:36.406Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Meet the chemists saving endangered anim…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/timcernak",
+      "sentences": [
+        "We’re living in a golden age of science, so why are so many animal species still going extinct?",
+        "After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea turtles, Panamanian golden frogs and other species facing extinction.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "species",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extinct",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inventing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "medicines",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chemist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/timcernak",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "The 4-billion-year history of sound on E…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +90,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "What we can learn from parents with disa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -91,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Sunday Pick: How to host a great dinner …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -135,7 +177,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "Embryo screening is advancing fast. Wher…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -181,7 +223,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Want someone to change? Ask this questio…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -222,50 +264,6 @@
       ],
       "link": "http://go.ted.com/philipjameson",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Clean energy got 99% cheaper. Why aren’t…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/steyerharder",
-      "sentences": [
-        "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world.",
-        "So why is the US racing to build natural gas plants to power the AI boom?",
-        "Investor and climate activist Tom Steyer sits down with energy journalist Amy Harder to talk about a fix to the grid that could keep data centers running without new gas.",
-        "Steyer also shares why the best way to get people to care about climate is to talk about their power bills.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "batteries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "undercuts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "natural",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "climate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "activist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/steyerharder",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3"
     }
   ]
 }
