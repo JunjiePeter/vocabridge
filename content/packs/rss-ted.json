@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-17",
+  "name": "TED Talks · Daily · 2026-12-18",
   "type": "passage",
-  "generatedAt": "2026-12-17T07:25:36.406Z",
+  "generatedAt": "2026-12-18T06:49:25.003Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "What countries with young democracies ca…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/janelleanpersaud",
+      "sentences": [
+        "Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers.",
+        "She explores what it takes for young democracies to thrive, offering insights on where democracy bends, where it breaks and how to shape it.",
+        "(Followed by a short Q&A with TED’s Kelly Stoetzel) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "persaud",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "freedom",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fragile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exactly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "established",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "democracies",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/janelleanpersaud",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Meet the chemists saving endangered anim…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -47,7 +90,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "The 4-billion-year history of sound on E…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "What we can learn from parents with disa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +176,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "Sunday Pick: How to host a great dinner …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -177,7 +220,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Embryo screening is advancing fast. Wher…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -221,49 +264,6 @@
       ],
       "link": "http://go.ted.com/noorsiddiqui26",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Want someone to change? Ask this questio…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/philipjameson",
-      "sentences": [
-        "Why is it so hard to get someone to change?",
-        "Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get done.",
-        "He breaks down why people push back against change — and the one question that could help your next idea take flight.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "someone",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leadership",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jameson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "watching",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "colleagues",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "resistant",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/philipjameson",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3"
     }
   ]
 }

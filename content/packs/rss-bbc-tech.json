@@ -1,11 +1,323 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-17",
+  "name": "BBC News · Technology · 2026-12-18",
   "type": "passage",
-  "generatedAt": "2026-12-17T07:25:35.906Z",
+  "generatedAt": "2026-12-18T06:49:24.457Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Anthropic unveils hundreds of potential …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic unveils hundreds of potential biological AI discoveries.",
+        "The tech giant is offering scientists up to $100m in grants to investigate its findings."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "anthropic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unveils",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hundreds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biological",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discoveries",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Crypto thefts soar past $9bn to new high…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Crypto thefts soar past $9bn to new high, researchers say.",
+        "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
+      ],
+      "vocab": [
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unprecedented",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "binance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exchange",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "'Chaos phase of cyber-security is here' …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking.",
+        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      ],
+      "vocab": [
+        {
+          "w": "cyber-security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supercharging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explosion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hitting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Amazon versus Walmart – the race for fas…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Amazon versus Walmart – the race for faster delivery.",
+        "The two retail giants are investing billions of dollars in speeding up delivery."
+      ],
+      "vocab": [
+        {
+          "w": "walmart",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "delivery",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "billions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dollars",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "speeding",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
+      "title": "Lutnick faces calls to quit as he reject…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
+        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      ],
+      "vocab": [
+        {
+          "w": "lutnick",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rejects",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "smuggling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hearing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commerce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-6",
+      "title": "TikTok fined €1.9bn and told to stop 'ad…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "TikTok fined €1.9bn and told to stop 'addictive features'.",
+        "The social media platform said it strongly disagreed with the decision and would be appealing."
+      ],
+      "vocab": [
+        {
+          "w": "'addictive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "features'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "platform",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "strongly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disagreed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-7",
+      "title": "England's esports team crowned champions…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "England's esports team crowned champions of Europe.",
+        "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
+      ],
+      "vocab": [
+        {
+          "w": "england's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "esports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crowned",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "champions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "individual",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "donovan",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-8",
+      "title": "A company has been hacked and my data ha…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "A company has been hacked and my data has been stolen - what should I do?.",
+        "As more firms fall victim to data breaches, here's what you can do to protect yourself."
+      ],
+      "vocab": [
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breaches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "yourself",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-9",
       "title": "Microsoft and Amazon join Trump's AI pac…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +358,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-10",
       "title": "The key questions US Commerce Secretary …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-11",
       "title": "US states sue OpenAI, Anthropic and Goog…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-12",
       "title": "Nvidia boss Huang admitted more sexual e…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -158,334 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-5",
-      "title": "Google to pay record $1bn over 'pushing'…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Google to pay record $1bn over 'pushing' AI tools on children and schools.",
-        "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
-      ],
-      "vocab": [
-        {
-          "w": "'pushing'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "children",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "schools",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "allowed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reversal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "announcement",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-6",
-      "title": "Meta launches changes for teens in US fo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meta launches changes for teens in US following $18bn settlement.",
-        "Teens will be told to take screen breaks and parents will be able to partly control their feeds."
-      ],
-      "vocab": [
-        {
-          "w": "launches",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "changes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "settlement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "parents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "control",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-7",
-      "title": "Australian retail giant Woolworths says …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Australian retail giant Woolworths says hacked websites will be down until next year.",
-        "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks."
-      ],
-      "vocab": [
-        {
-          "w": "australian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "woolworths",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "websites",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "organisations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incidents",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-8",
-      "title": "'Deepfake' among 100 new AI terms develo…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Deepfake' among 100 new AI terms developed for BSL users.",
-        "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)."
-      ],
-      "vocab": [
-        {
-          "w": "'deepfake'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "developed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dedicated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "artificial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intelligence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "british",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Watch: Trying out South Korea's free off…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: Trying out South Korea's free official AI chatbot.",
-        "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go."
-      ],
-      "vocab": [
-        {
-          "w": "korea's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "official",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chatbot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government-backed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "service",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Point at which humans can no longer keep…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Point at which humans can no longer keep pace with AI has begun, Anthropic says.",
-        "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
-      ],
-      "vocab": [
-        {
-          "w": "so-called",
-          "cn": "所谓的"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "co-founder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "singularity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predicted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "leading",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Tesla's self-driving system approved for…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tesla's self-driving system approved for whole of EU.",
-        "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-      ],
-      "vocab": [
-        {
-          "w": "tesla's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "self-driving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "approval",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "positive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "towards",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Dangerous AI incident could be weeks awa…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Dangerous AI incident could be weeks away, warns PM.",
-        "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
-      ],
-      "vocab": [
-        {
-          "w": "dangerous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incident",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "meeting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sidelines",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

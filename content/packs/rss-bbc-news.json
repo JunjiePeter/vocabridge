@@ -1,345 +1,65 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-17",
+  "name": "BBC News · Top Stories · 2026-12-18",
   "type": "passage",
-  "generatedAt": "2026-12-17T07:25:35.836Z",
+  "generatedAt": "2026-12-18T06:49:24.440Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "UK had its warmest year in 2026, Met Off…",
+      "title": "'Judge me on the cost of living' says Bu…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "UK had its warmest year in 2026, Met Office says data will show.",
-        "This year is expected to beat the record average annual temperature for the second year in a row."
+        "'Judge me on the cost of living' says Burnham.",
+        "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living."
       ],
       "vocab": [
         {
-          "w": "warmest",
+          "w": "living'",
           "cn": "（查词典）"
         },
         {
-          "w": "expected",
+          "w": "burnham",
           "cn": "（查词典）"
         },
         {
-          "w": "average",
+          "w": "minister",
           "cn": "（查词典）"
         },
         {
-          "w": "temperature",
+          "w": "pointed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "policies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capping",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Trump vetoes Epstein files bill minutes …",
+      "title": "Trump says he has 'nothing to hide' afte…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump vetoes Epstein files bill minutes before deadline.",
-        "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
+        "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto.",
+        "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
       ],
       "vocab": [
         {
-          "w": "deadline",
-          "cn": "截止时间"
-        },
-        {
-          "w": "epstein",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "minutes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "compelling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "release",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Britain's tap water is overwhelmingly sa…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Britain's tap water is overwhelmingly safe.",
-        "So why are some people worried?.",
-        "Concerns about tap water are believed to be fuelling Britain's thirst for bottled."
-      ],
-      "vocab": [
-        {
-          "w": "britain's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overwhelmingly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worried",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "believed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fuelling",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Interest rate vote on knife-edge ahead o…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Interest rate vote on knife-edge ahead of decision.",
-        "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on."
-      ],
-      "vocab": [
-        {
-          "w": "interest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "knife-edge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thursday",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Miscarriage of justice victims deserve p…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Miscarriage of justice victims deserve payouts for failings, report urges.",
-        "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says."
-      ],
-      "vocab": [
-        {
-          "w": "miscarriage",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "victims",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deserve",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "payouts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "failings",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "'We had a great chat': New Harry Potter …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe.",
-        "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day."
-      ],
-      "vocab": [
-        {
-          "w": "meeting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "radcliffe",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episodes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "adaptation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "New BBC £150 licence fee plan for every …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "New BBC £150 licence fee plan for every household set out by culture secretary.",
-        "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
-      ],
-      "vocab": [
-        {
-          "w": "licence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "household",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "director",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "general",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Blair was keen to build relationship wit…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal.",
-        "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
-      ],
-      "vocab": [
-        {
-          "w": "relationship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "containing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "documents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cabinet",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "blair's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Nvidia boss Huang admitted more sexual e…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia boss Huang admitted more sexual encounters to US Congress.",
-        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-      ],
-      "vocab": [
-        {
-          "w": "admitted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "encounters",
+          "w": "'nothing",
           "cn": "（查词典）"
         },
         {
@@ -347,130 +67,380 @@
           "cn": "（查词典）"
         },
         {
-          "w": "intensify",
+          "w": "overrides",
           "cn": "（查词典）"
         },
         {
-          "w": "scrutiny",
+          "w": "epstein",
           "cn": "（查词典）"
         },
         {
-          "w": "reinstated",
+          "w": "arguing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "victims'",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Analysis: Trump faces onslaught from Con…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Analysis: Trump faces onslaught from Congress in preview of what's to come."
+      ],
+      "vocab": [
+        {
+          "w": "analysis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "onslaught",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "preview",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Drivers risking lives for online views a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Car meets where people take huge risks can have lethal consequences.",
+        "The police say they must be stopped."
+      ],
+      "vocab": [
+        {
+          "w": "consequences",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stopped",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "'Chaos phase of cyber security is here':…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Chaos phase of cyber security is here': How one AI tool is supercharging hacking.",
+        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      ],
+      "vocab": [
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supercharging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explosion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hitting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "How MI5 stopped an Iran 'assassination' …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "How MI5 stopped an Iran 'assassination' plot in London.",
+        "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK."
+      ],
+      "vocab": [
+        {
+          "w": "stopped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'assassination'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mostafa",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sepahvand",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convicted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assisting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "Luigi Mangione faces up to life in priso…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Luigi Mangione faces up to life in prison at Friday sentencing.",
+        "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+      ],
+      "vocab": [
+        {
+          "w": "mangione",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentencing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chapter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dominated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "headlines",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Tragedy of a social media moderator in S…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tragedy of a social media moderator in Spain and her family's fight for justice.",
+        "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator."
+      ],
+      "vocab": [
+        {
+          "w": "tragedy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "moderator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "family's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justice",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mendoza's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suffered",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "With one week to go will it be a white C…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not?",
+        "BBC Weather Presenter Matt Taylor offers his expertise."
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forecast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presenter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expertise",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Trump remark that Ukraine doesn't want p…",
+      "title": "Board of Peace and Cairo sign deal to tr…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says.",
-        "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+        "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt.",
+        "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
       ],
       "vocab": [
         {
-          "w": "ukraine",
+          "w": "civilian",
           "cn": "（查词典）"
         },
         {
-          "w": "doesn't",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'nonsense'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "zelensky",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukrainian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
+          "w": "transfer",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "NHS warns 'critically low' blood stocks …",
+      "title": "Medics viewed tiger attack victim's body…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "NHS warns 'critically low' blood stocks could lead to surgery cancellations.",
-        "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments."
+        "Medics viewed tiger attack victim's body without permission, inquest told.",
+        "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park."
       ],
       "vocab": [
         {
-          "w": "'critically",
+          "w": "victim's",
           "cn": "（查词典）"
         },
         {
-          "w": "surgery",
+          "w": "permission",
           "cn": "（查词典）"
         },
         {
-          "w": "cancellations",
+          "w": "inquest",
           "cn": "（查词典）"
         },
         {
-          "w": "negative",
+          "w": "william",
           "cn": "（查词典）"
         },
         {
-          "w": "officials",
+          "w": "chapman",
           "cn": "（查词典）"
         },
         {
-          "w": "appointments",
+          "w": "climbing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "How much money will the BBC get from the…",
+      "title": "Why some cyclists run red lights - and w…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How much money will the BBC get from the new licence fee?.",
-        "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income."
+        "Why some cyclists run red lights - and what could stop them.",
+        "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
       ],
       "vocab": [
         {
-          "w": "licence",
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "cyclists",
           "cn": "（查词典）"
         },
         {
-          "w": "government's",
+          "w": "evidence",
           "cn": "（查词典）"
         },
         {
-          "w": "proposed",
+          "w": "behavioural",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
