@@ -1,11 +1,53 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-18",
+  "name": "TED Talks · Daily · 2026-12-19",
   "type": "passage",
-  "generatedAt": "2026-12-18T06:49:25.003Z",
+  "generatedAt": "2026-12-19T06:32:02.974Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Why your best investment choice is to go…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/emmanuellagarrigue",
+      "sentences": [
+        "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost.",
+        "As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and shows how going green can be better, faster, cheaper and profitable too.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "climate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emmanuel",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lagarrigue",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "solving",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "multibillion-dollar",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/emmanuellagarrigue",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "What countries with young democracies ca…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +90,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Meet the chemists saving endangered anim…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +132,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "The 4-billion-year history of sound on E…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +175,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "What we can learn from parents with disa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -176,7 +218,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Sunday Pick: How to host a great dinner …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -218,52 +260,6 @@
       ],
       "link": "http://ted.com/podcasts",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Embryo screening is advancing fast. Wher…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/noorsiddiqui26",
-      "sentences": [
-        "What if parents could know more about their future baby's health before a pregnancy even began?",
-        "Advances in reproductive technology are making it possible to screen embryos for thousands of genetic conditions, and raising urgent questions about where we draw the line between preventing disease and designing people.",
-        "Noor Siddiqui — whose company offers whole genome sequencing for embryos — digs into the science and the hard questions that come with building a technology this powerful.",
-        "(This conversation, hosted by TED's Whitney Pennington Rodgers, was part of an exclusive TED Membership event.",
-        "TED Membership is the best way to support and engage with the big ideas you love from TED.",
-        "To learn more, visit ted.com/membership.) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "parents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pregnancy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reproductive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/noorsiddiqui26",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1acc9d3dff61dae238dc78/media.mp3"
     }
   ]
 }

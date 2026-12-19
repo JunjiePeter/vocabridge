@@ -1,11 +1,85 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-18",
+  "name": "BBC News · Business · 2026-12-19",
   "type": "passage",
-  "generatedAt": "2026-12-18T06:49:24.467Z",
+  "generatedAt": "2026-12-19T06:32:02.326Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Cartel of building firms overcharged for…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Cartel of building firms overcharged for schools and hospitals, regulator says.",
+        "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
+      ],
+      "vocab": [
+        {
+          "w": "building",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overcharged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "schools",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hospitals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "illegal",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Huge demand for Grand Theft Auto VI driv…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Huge demand for Grand Theft Auto VI drives up shop sales.",
+        "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
+      ],
+      "vocab": [
+        {
+          "w": "discounts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "volumes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "november",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "previous",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
       "title": "Why some cyclists run red lights - and w…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -42,131 +116,58 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "House of Lords to be scrapped in Burnham…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details.",
-        "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
-      ],
-      "vocab": [
-        {
-          "w": "scrapped",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "assurances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "details",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confident",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "address",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-3",
-      "title": "Housing, health and welfare: BBC reporte…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Housing, health and welfare: BBC reporters on what PM's plan means for you.",
-        "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
-      ],
-      "vocab": [
-        {
-          "w": "welfare",
-          "cn": "福利"
-        },
-        {
-          "w": "housing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reporters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "announcements",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
       "id": "rss-bbc-biz-4",
-      "title": "Crypto thefts soar past $9bn to new high…",
+      "title": "We have never seen this many cyber-attac…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Crypto thefts soar past $9bn to new high, researchers say.",
-        "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
+        "We have never seen this many cyber-attacks.",
+        "This is why they're happening.",
+        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
       ],
       "vocab": [
         {
-          "w": "researchers",
+          "w": "cyber-attacks",
           "cn": "（查词典）"
         },
         {
-          "w": "unprecedented",
+          "w": "they're",
           "cn": "（查词典）"
         },
         {
-          "w": "binance",
+          "w": "happening",
           "cn": "（查词典）"
         },
         {
-          "w": "exchange",
+          "w": "explosion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hitting",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-5",
-      "title": "Interest rates held at 4% in knife-edge …",
+      "title": "Japan lifts interest rate again, ending …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Interest rates held at 4% in knife-edge vote but February rise possible.",
-        "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices."
+        "Japan lifts interest rate again, ending the year with most hikes since 1989.",
+        "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
       ],
       "vocab": [
         {
@@ -174,72 +175,27 @@
           "cn": "（查词典）"
         },
         {
-          "w": "knife-edge",
+          "w": "borrowing",
           "cn": "（查词典）"
         },
         {
-          "w": "february",
+          "w": "grapples",
           "cn": "（查词典）"
         },
         {
-          "w": "possible",
+          "w": "controlling",
           "cn": "（查词典）"
         },
         {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprise",
+          "w": "inflation",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-6",
-      "title": "Lutnick faces calls to quit as he reject…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
-        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-      ],
-      "vocab": [
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rejects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "smuggling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hearing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
       "title": "Amazon versus Walmart – the race for fas…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -280,208 +236,241 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
-      "title": "Poundland rescued in last-minute deal th…",
+      "id": "rss-bbc-biz-7",
+      "title": "Can the Avengers assemble more job oppor…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Poundland rescued in last-minute deal that will save more than 10,000 jobs.",
-        "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland."
+        "Can the Avengers assemble more job opportunities in the UK's film industry?.",
+        "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
       ],
       "vocab": [
         {
-          "w": "poundland",
+          "w": "avengers",
           "cn": "（查词典）"
         },
         {
-          "w": "rescued",
+          "w": "assemble",
           "cn": "（查词典）"
         },
         {
-          "w": "last-minute",
+          "w": "opportunities",
           "cn": "（查词典）"
         },
         {
-          "w": "uncertainty",
+          "w": "industry",
           "cn": "（查词典）"
         },
         {
-          "w": "discount",
+          "w": "blockbuster",
           "cn": "（查词典）"
         },
         {
-          "w": "retailer",
+          "w": "productions",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-8",
+      "title": "Elizabeth Holmes seeks to overturn fraud…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed.",
+        "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+      ],
+      "vocab": [
+        {
+          "w": "conviction",
+          "cn": "信念；定罪"
+        },
+        {
+          "w": "elizabeth",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "overturn",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evidence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "concealed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawyers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-9",
-      "title": "TikTok fined €1.9bn and told to stop 'ad…",
+      "title": "Crypto thefts soar past $9bn to new high…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "TikTok fined €1.9bn and told to stop 'addictive features'.",
-        "The social media platform said it strongly disagreed with the decision and would be appealing."
+        "Crypto thefts soar past $9bn to new high, researchers say.",
+        "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
       ],
       "vocab": [
         {
-          "w": "'addictive",
+          "w": "researchers",
           "cn": "（查词典）"
         },
         {
-          "w": "features'",
+          "w": "unprecedented",
           "cn": "（查词典）"
         },
         {
-          "w": "platform",
+          "w": "binance",
           "cn": "（查词典）"
         },
         {
-          "w": "strongly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disagreed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
+          "w": "exchange",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-10",
-      "title": "What's happening to UK interest rates an…",
+      "title": "Housing, health and welfare: BBC reporte…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "What's happening to UK interest rates and what does it mean for mortgages?.",
-        "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions."
+        "Housing, health and welfare: BBC reporters on what PM's plan means for you.",
+        "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
       ],
       "vocab": [
         {
-          "w": "happening",
+          "w": "welfare",
+          "cn": "福利"
+        },
+        {
+          "w": "housing",
           "cn": "（查词典）"
         },
+        {
+          "w": "reporters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announcements",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burnham",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
+      "title": "Interest rates held at 4% in knife-edge …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Interest rates held at 4% in knife-edge vote but February rise possible.",
+        "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices."
+      ],
+      "vocab": [
         {
           "w": "interest",
           "cn": "（查词典）"
         },
         {
-          "w": "mortgages",
+          "w": "knife-edge",
           "cn": "（查词典）"
         },
         {
-          "w": "england",
+          "w": "february",
           "cn": "（查词典）"
         },
         {
-          "w": "affects",
+          "w": "possible",
           "cn": "（查词典）"
         },
         {
-          "w": "mortgage",
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "surprise",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "My £83 a year pension forecast was a sho…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "My £83 a year pension forecast was a shock - it's never too late to start saving.",
-        "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life."
-      ],
-      "vocab": [
-        {
-          "w": "pension",
-          "cn": "养老金"
-        },
-        {
-          "w": "forecast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "playing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catch-up",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increasing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-12",
-      "title": "US lawmakers vote to ban Chinese vehicle…",
+      "title": "Lutnick faces calls to quit as he reject…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US lawmakers vote to ban Chinese vehicle sales until 2042.",
-        "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs."
+        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
+        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
       ],
       "vocab": [
         {
-          "w": "lawmakers",
+          "w": "lutnick",
           "cn": "（查词典）"
         },
         {
-          "w": "chinese",
+          "w": "rejects",
           "cn": "（查词典）"
         },
         {
-          "w": "vehicle",
+          "w": "smuggling",
           "cn": "（查词典）"
         },
         {
-          "w": "measure",
+          "w": "hearing",
           "cn": "（查词典）"
         },
         {
-          "w": "symbolic",
+          "w": "commerce",
           "cn": "（查词典）"
         },
         {
-          "w": "already",
+          "w": "secretary",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

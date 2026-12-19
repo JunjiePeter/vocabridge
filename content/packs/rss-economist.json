@@ -1,11 +1,323 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-18",
+  "name": "The Economist · Latest · 2026-12-19",
   "type": "passage",
-  "generatedAt": "2026-12-18T06:49:24.549Z",
+  "generatedAt": "2026-12-19T06:32:02.429Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Donald Trump’s Epstein problem isn’t goi…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
+      "sentences": [
+        "Donald Trump’s Epstein problem isn’t going away.",
+        "The meaning of a historic defeat for the president"
+      ],
+      "vocab": [
+        {
+          "w": "epstein",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problem",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meaning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "historic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "The politics of presidential libraries",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/18/the-politics-of-presidential-libraries",
+      "sentences": [
+        "Our weekly podcast on America.",
+        "This week, the fight to keep the institutions non-partisan"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "institutions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "non-partisan",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/18/the-politics-of-presidential-libraries",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The best albums of 2026",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026",
+      "sentences": [
+        "The best albums of 2026.",
+        "Pop princesses, rockers and country singers made the year’s standout records"
+      ],
+      "vocab": [
+        {
+          "w": "princesses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rockers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "singers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "standout",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "records",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "The best podcasts of 2026",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026",
+      "sentences": [
+        "The best podcasts of 2026.",
+        "They cover everything from scams and conspiracies to family history"
+      ],
+      "vocab": [
+        {
+          "w": "podcasts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "everything",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conspiracies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "A year of our illustrations",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/18/the-year-in-illustrations",
+      "sentences": [
+        "A year of our illustrations.",
+        "The art that elevated stories on subjects ranging from crypto to cursive"
+      ],
+      "vocab": [
+        {
+          "w": "illustrations",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "elevated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stories",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "subjects",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ranging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cursive",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/18/the-year-in-illustrations",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "A year of our visual journalism",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/17/the-year-in-visual-journalism",
+      "sentences": [
+        "A year of our visual journalism.",
+        "The stories we told with maps, charts and animation"
+      ],
+      "vocab": [
+        {
+          "w": "journalism",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stories",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "animation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-year-in-visual-journalism",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Do digestifs help digestion?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
+      "sentences": [
+        "They might—were it not for the alcohol"
+      ],
+      "vocab": [
+        {
+          "w": "alcohol",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "The parent trap: jumping the queue at Di…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/18/the-parent-trap-jumping-the-queue-at-disney",
+      "sentences": [
+        "The parent trap: jumping the queue at Disney.",
+        "Also on the daily podcast: a gruesome history of death in London and Christmas in Antarctica"
+      ],
+      "vocab": [
+        {
+          "w": "jumping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "gruesome",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "antarctica",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/18/the-parent-trap-jumping-the-queue-at-disney",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
+      "title": "The improbable success of London’s Wigmo…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/18/the-improbable-success-of-londons-wigmore-hall",
+      "sentences": [
+        "The improbable success of London’s Wigmore Hall.",
+        "In its 125th year, the chamber-music venue is buzzing"
+      ],
+      "vocab": [
+        {
+          "w": "improbable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "success",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wigmore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chamber-music",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "buzzing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/18/the-improbable-success-of-londons-wigmore-hall",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-10",
       "title": "Why 2026 didn’t crush the global economy",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-11",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -71,7 +383,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-12",
       "title": "The biggest chunk of life on the planet—…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -101,286 +413,6 @@
         }
       ],
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-oceans-twilight-zone",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "Andrew Ramage hunted for the coiner of t…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/obituary/2026/12/17/andrew-ramage-hunted-for-the-coiner-of-the-worlds-first-money",
-      "sentences": [
-        "Andrew Ramage hunted for the coiner of the world’s first money.",
-        "The archaeologist who devoted his life to Lydia died on November 2nd, aged 87"
-      ],
-      "vocab": [
-        {
-          "w": "archaeologist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "devoted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "november",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/obituary/2026/12/17/andrew-ramage-hunted-for-the-coiner-of-the-worlds-first-money",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "The ultimate team-bonding disaster",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-      "sentences": [
-        "An independent report into a series of unfortunate incidents"
-      ],
-      "vocab": [
-        {
-          "w": "independent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unfortunate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incidents",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Lindt needs a new boss and a new board",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
-      "sentences": [
-        "Lindt needs a new boss and a new board.",
-        "At the Swiss chocolatier, Christmas cheer is in short supply"
-      ],
-      "vocab": [
-        {
-          "w": "chocolatier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "What baseball reveals about Japan, South…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/17/what-baseball-reveals-about-japan-south-korea-and-taiwan",
-      "sentences": [
-        "What baseball reveals about Japan, South Korea and Taiwan.",
-        "The Economist’s grand tour of Asian ballparks"
-      ],
-      "vocab": [
-        {
-          "w": "baseball",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reveals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ballparks",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/what-baseball-reveals-about-japan-south-korea-and-taiwan",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Forget the legions. It was concrete that…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/17/forget-the-legions-it-was-concrete-that-made-the-roman-empire",
-      "sentences": [
-        "It was concrete that made the Roman empire.",
-        "The ancient formula on which a mighty civilisation was built"
-      ],
-      "vocab": [
-        {
-          "w": "concrete",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ancient",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "formula",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "civilisation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/forget-the-legions-it-was-concrete-that-made-the-roman-empire",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "How 100 years of flying has changed the …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/17/how-100-years-of-flying-has-changed-the-world",
-      "sentences": [
-        "How 100 years of flying has changed the world.",
-        "Charles Lindbergh’s epic flight opened the door to mass mobility"
-      ],
-      "vocab": [
-        {
-          "w": "changed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lindbergh",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mobility",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/how-100-years-of-flying-has-changed-the-world",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "A pair of famous off-gridders lived 150 …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/17/a-pair-of-famous-off-gridders-lived-150-years-apart",
-      "sentences": [
-        "A pair of famous off-gridders lived 150 years apart.",
-        "But their experiences are more similar than you might think"
-      ],
-      "vocab": [
-        {
-          "w": "off-gridders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experiences",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "similar",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/a-pair-of-famous-off-gridders-lived-150-years-apart",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "As the history of Hong Kong shows, free …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/christmas-specials/2026/12/17/as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy",
-      "sentences": [
-        "As the history of Hong Kong shows, free trade has never been easy.",
-        "Still, Hong Kong has impressed Communists and free-market economists alike"
-      ],
-      "vocab": [
-        {
-          "w": "history",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impressed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "communists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "free-market",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economists",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/christmas-specials/2026/12/17/as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "What professional and amateur astronomer…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/17/what-professional-and-amateur-astronomers-can-learn-from-the-night-sky",
-      "sentences": [
-        "What professional and amateur astronomers can learn from the night sky.",
-        "And how people are fighting to keep it dark"
-      ],
-      "vocab": [
-        {
-          "w": "professional",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "amateur",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "astronomers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fighting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/what-professional-and-amateur-astronomers-can-learn-from-the-night-sky",
       "audio": ""
     }
   ]

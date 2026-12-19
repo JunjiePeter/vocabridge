@@ -1,11 +1,123 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-18",
+  "name": "BBC News · Technology · 2026-12-19",
   "type": "passage",
-  "generatedAt": "2026-12-18T06:49:24.457Z",
+  "generatedAt": "2026-12-19T06:32:02.308Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "007 will return - James Bond game sequel…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "007 will return - James Bond game sequel revealed to be in the works.",
+        "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
+      ],
+      "vocab": [
+        {
+          "w": "revealed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "studio's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continuation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "We have never seen this many cyber-attac…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "We have never seen this many cyber-attacks.",
+        "This is why they're happening.",
+        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+      ],
+      "vocab": [
+        {
+          "w": "cyber-attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "they're",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explosion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hacking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hitting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Meta loses legal challenge against Ofcom…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta loses legal challenge against Ofcom's Online Safety Act fines.",
+        "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
+      ],
+      "vocab": [
+        {
+          "w": "challenge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ofcom's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ability",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "companies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revenue",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
       "title": "Anthropic unveils hundreds of potential …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +158,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-5",
       "title": "Crypto thefts soar past $9bn to new high…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -79,48 +191,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
-      "title": "'Chaos phase of cyber-security is here' …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking.",
-        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-      ],
-      "vocab": [
-        {
-          "w": "cyber-security",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supercharging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hacking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explosion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hitting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Amazon versus Walmart – the race for fas…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +232,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "Lutnick faces calls to quit as he reject…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +273,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "TikTok fined €1.9bn and told to stop 'ad…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -243,7 +314,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "England's esports team crowned champions…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -284,7 +355,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "A company has been hacked and my data ha…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -317,7 +388,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "Microsoft and Amazon join Trump's AI pac…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -358,7 +429,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "The key questions US Commerce Secretary …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -396,80 +467,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "US states sue OpenAI, Anthropic and Goog…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI.",
-        "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
-      ],
-      "vocab": [
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'ultrahazardous'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "measures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mandated",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Nvidia boss Huang admitted more sexual e…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress.",
-        "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-      ],
-      "vocab": [
-        {
-          "w": "admitted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "encounters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "foreigners",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "members",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intensify",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
