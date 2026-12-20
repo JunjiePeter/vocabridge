@@ -1,11 +1,81 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-19",
+  "name": "BBC News · Technology · 2026-12-20",
   "type": "passage",
-  "generatedAt": "2026-12-19T06:32:02.308Z",
+  "generatedAt": "2026-12-20T06:40:54.737Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "I asked an AI bot to make my phone calls…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "I asked an AI bot to make my phone calls.",
+        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      ],
+      "vocab": [
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "there's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "His stunning exam results sparked suspic…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "His stunning exam results sparked suspicions of AI cheating - then he was found dead.",
+        "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
+      ],
+      "vocab": [
+        {
+          "w": "stunning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "results",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sparked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "suspicions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cheating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jin-woo's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
       "title": "007 will return - James Bond game sequel…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -34,7 +104,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-4",
       "title": "We have never seen this many cyber-attac…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -76,7 +146,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-5",
       "title": "Meta loses legal challenge against Ofcom…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -117,7 +187,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Anthropic unveils hundreds of potential …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -158,7 +228,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "Crypto thefts soar past $9bn to new high…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -191,7 +261,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Amazon versus Walmart – the race for fas…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -232,7 +302,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "Lutnick faces calls to quit as he reject…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -273,7 +343,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "TikTok fined €1.9bn and told to stop 'ad…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -314,7 +384,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "England's esports team crowned champions…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -355,7 +425,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "A company has been hacked and my data ha…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -385,88 +455,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Microsoft and Amazon join Trump's AI pac…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks.",
-        "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
-      ],
-      "vocab": [
-        {
-          "w": "microsoft",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trump's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mounting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "The key questions US Commerce Secretary …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal.",
-        "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
-      ],
-      "vocab": [
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "senators",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

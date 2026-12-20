@@ -1,272 +1,264 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-19",
+  "name": "BBC News · Top Stories · 2026-12-20",
   "type": "passage",
-  "generatedAt": "2026-12-19T06:32:02.268Z",
+  "generatedAt": "2026-12-20T06:40:54.717Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Cambridge chancellor denies misconduct t…",
+      "title": "Briefings against King over Lords plan m…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cambridge chancellor denies misconduct towards students after university investigation.",
-        "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+        "Briefings against King over Lords plan must stop, says No 10.",
+        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
       ],
       "vocab": [
         {
-          "w": "cambridge",
+          "w": "briefings",
           "cn": "（查词典）"
         },
         {
-          "w": "chancellor",
+          "w": "conservatives",
           "cn": "（查词典）"
         },
         {
-          "w": "misconduct",
+          "w": "investigation",
           "cn": "（查词典）"
         },
         {
-          "w": "towards",
+          "w": "unnamed",
           "cn": "（查词典）"
         },
         {
-          "w": "students",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "university",
+          "w": "criticised",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Luigi Mangione sentenced to more than 35…",
+      "title": "Dozens injured as Israel anti-government…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO.",
-        "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        "Dozens injured as Israel anti-government protests turn violent.",
+        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
       ],
       "vocab": [
         {
-          "w": "mangione",
+          "w": "injured",
           "cn": "（查词典）"
         },
         {
-          "w": "sentenced",
+          "w": "anti-government",
           "cn": "（查词典）"
         },
         {
-          "w": "killing",
+          "w": "protests",
           "cn": "（查词典）"
         },
         {
-          "w": "healthcare",
+          "w": "violent",
           "cn": "（查词典）"
         },
         {
-          "w": "sentence",
+          "w": "thousands",
           "cn": "（查词典）"
         },
         {
-          "w": "thompson's",
+          "w": "streets",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Emotional testimony and an apology: Insi…",
+      "title": "Vance calls out hecklers as he's booed a…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing.",
-        "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
+        "Vance calls out hecklers as he's booed at conservative conference.",
+        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
       ],
       "vocab": [
         {
-          "w": "emotional",
+          "w": "hecklers",
           "cn": "（查词典）"
         },
         {
-          "w": "testimony",
+          "w": "conservative",
           "cn": "（查词典）"
         },
         {
-          "w": "apology",
+          "w": "conference",
           "cn": "（查词典）"
         },
         {
-          "w": "mangione",
+          "w": "vice-president",
           "cn": "（查词典）"
         },
         {
-          "w": "sentencing",
+          "w": "speaking",
           "cn": "（查词典）"
         },
         {
-          "w": "sentenced",
+          "w": "americafest",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Sir Ranulph Fiennes' sister-in-law says …",
+      "title": "Romania accuses Russia of attacking thre…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'.",
-        "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
+        "Romania accuses Russia of attacking three cargo ships in Nato country's waters.",
+        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
       ],
       "vocab": [
         {
-          "w": "ranulph",
+          "w": "romania",
           "cn": "（查词典）"
         },
         {
-          "w": "fiennes'",
+          "w": "accuses",
           "cn": "（查词典）"
         },
         {
-          "w": "sister-in-law",
+          "w": "attacking",
           "cn": "（查词典）"
         },
         {
-          "w": "attorney",
+          "w": "country's",
           "cn": "（查词典）"
         },
         {
-          "w": "'massive",
+          "w": "concern",
           "cn": "（查词典）"
         },
         {
-          "w": "relief'",
+          "w": "growing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Married at First Sight UK cast members u…",
+      "title": "Strictly Come Dancing crowns its latest …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Married at First Sight UK cast members urge Ofcom to investigate show.",
-        "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+        "Strictly Come Dancing crowns its latest winner.",
+        "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
       ],
       "vocab": [
         {
-          "w": "married",
+          "w": "strictly",
           "cn": "（查词典）"
         },
         {
-          "w": "members",
+          "w": "dancing",
           "cn": "（查词典）"
         },
         {
-          "w": "investigate",
+          "w": "remaining",
           "cn": "（查词典）"
         },
         {
-          "w": "channel",
+          "w": "couples",
           "cn": "（查词典）"
         },
         {
-          "w": "cancelled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revealed",
+          "w": "saturday",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Chris Mason: Burnham seems determined to…",
+      "title": "King's Christmas message to come from Hi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?.",
-        "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it."
+        "King's Christmas message to come from Highgrove for first time.",
+        "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas."
       ],
       "vocab": [
         {
-          "w": "burnham",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "determined",
+          "w": "message",
           "cn": "（查词典）"
         },
         {
-          "w": "deliver",
+          "w": "highgrove",
           "cn": "（查词典）"
         },
         {
-          "w": "challenge",
+          "w": "private",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "residence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "gloucestershire",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Woman suffers life-threatening injuries …",
+      "title": "Glasgow carnival ride accident 'was like…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride.",
-        "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance."
+        "Glasgow carnival ride accident 'was like watching a car crash'.",
+        "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride."
       ],
       "vocab": [
-        {
-          "w": "suffers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "life-threatening",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "injuries",
-          "cn": "（查词典）"
-        },
         {
           "w": "glasgow",
           "cn": "（查词典）"
@@ -276,216 +268,216 @@
           "cn": "（查词典）"
         },
         {
-          "w": "scotland",
+          "w": "accident",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "watching",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "irn-bru",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cancelled",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Grooming gangs made victims 'dig their o…",
+      "title": "Discovering birdsong's secret language d…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Grooming gangs made victims 'dig their own graves', inquiry told.",
-        "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry."
+        "Discovering birdsong's secret language during my painful year.",
+        "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
       ],
       "vocab": [
         {
-          "w": "grooming",
+          "w": "discovering",
           "cn": "（查词典）"
         },
         {
-          "w": "victims",
+          "w": "birdsong's",
           "cn": "（查词典）"
         },
         {
-          "w": "graves'",
+          "w": "language",
           "cn": "（查词典）"
         },
         {
-          "w": "inquiry",
+          "w": "painful",
           "cn": "（查词典）"
         },
         {
-          "w": "exploitation",
+          "w": "victoria",
           "cn": "（查词典）"
         },
         {
-          "w": "rotherham",
+          "w": "reflects",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Release of new Epstein files face uncert…",
+      "title": "Kylie Minogue on her new track: 'I'm not…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Release of new Epstein files face uncertain path even with new law, legal experts say.",
-        "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+        "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'.",
+        "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music."
       ],
       "vocab": [
         {
-          "w": "release",
+          "w": "minogue",
           "cn": "（查词典）"
         },
         {
-          "w": "epstein",
+          "w": "expecting",
           "cn": "（查词典）"
         },
         {
-          "w": "uncertain",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "experts",
+          "w": "australian",
           "cn": "（查词典）"
         },
         {
-          "w": "administration",
+          "w": "recording",
           "cn": "（查词典）"
         },
         {
-          "w": "threatened",
+          "w": "children's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Ukraine strikes Russian bridge to Crimea…",
+      "title": "His stunning exam results sparked suspic…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Ukraine strikes Russian bridge to Crimea, Russia says.",
-        "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+        "His stunning exam results sparked suspicions of AI cheating - then he was found dead.",
+        "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
       ],
       "vocab": [
         {
-          "w": "ukraine",
+          "w": "stunning",
           "cn": "（查词典）"
         },
         {
-          "w": "strikes",
+          "w": "results",
           "cn": "（查词典）"
         },
         {
-          "w": "russian",
+          "w": "sparked",
           "cn": "（查词典）"
         },
         {
-          "w": "services",
+          "w": "suspicions",
           "cn": "（查词典）"
         },
         {
-          "w": "temporarily",
+          "w": "cheating",
           "cn": "（查词典）"
         },
         {
-          "w": "suspended",
+          "w": "jin-woo's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "'Spirit just fell out of my body' - Riha…",
+      "title": "I asked an AI bot to make my phone calls…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony.",
-        "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
+        "I asked an AI bot to make my phone calls.",
+        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
       ],
       "vocab": [
         {
-          "w": "'spirit",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "rihanna",
+          "w": "there's",
           "cn": "（查词典）"
         },
         {
-          "w": "details",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "crawling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gunfire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "testimony",
+          "w": "warning",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Churchill's last surviving female spy te…",
+      "title": "This family share a home with young offe…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis.",
-        "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten."
+        "This family share a home with young offenders - and say it's tougher than regular prison.",
+        "Can some young men be stopped from reoffending if they experience family life rather than prison life?"
       ],
       "vocab": [
         {
-          "w": "churchill's",
+          "w": "offenders",
           "cn": "（查词典）"
         },
         {
-          "w": "surviving",
+          "w": "tougher",
           "cn": "（查词典）"
         },
         {
-          "w": "smuggled",
+          "w": "regular",
           "cn": "（查词典）"
         },
         {
-          "w": "secrets",
+          "w": "stopped",
           "cn": "（查词典）"
         },
         {
-          "w": "lessons",
+          "w": "reoffending",
           "cn": "（查词典）"
         },
         {
-          "w": "forgotten",
+          "w": "experience",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

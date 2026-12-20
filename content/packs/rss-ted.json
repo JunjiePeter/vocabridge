@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-19",
+  "name": "TED Talks · Daily · 2026-12-20",
   "type": "passage",
-  "generatedAt": "2026-12-19T06:32:02.974Z",
+  "generatedAt": "2026-12-20T06:40:55.285Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The science behind dramatically better c…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/charlesduhigg",
+      "sentences": [
+        "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg.",
+        "He explores research-backed tools to have more meaningful conversations, sharing a simple yet powerful approach to transform how you communicate.",
+        "This episode originally aired in 2025.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "connecting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "talking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "journalist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explores",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/charlesduhigg",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Why your best investment choice is to go…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -47,7 +90,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "What countries with young democracies ca…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -90,7 +133,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Meet the chemists saving endangered anim…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -132,7 +175,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "The 4-billion-year history of sound on E…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -175,7 +218,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "What we can learn from parents with disa…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -216,50 +259,6 @@
       ],
       "link": "http://go.ted.com/marjorieaunos",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Sunday Pick: How to host a great dinner …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://ted.com/podcasts",
-      "sentences": [
-        "If you’re planning on hosting (or attending) a party for the holiday season, you might be feeling the pressure to create the perfect meal to impress your guests.",
-        "What if you could let go of expectations and embrace the joy of sharing food with others?",
-        "Phoebe Lapine is a cookbook author and novelist who also writes a newsletter about feeding young kids.",
-        "Phoebe shares tips and tricks for hosting a memorable dinner party without overworking yourself, and pushes back on the idea that foods can be “bad” or “good.” Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "planning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hosting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attending",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "holiday",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feeling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pressure",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://ted.com/podcasts",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b187ed833a25be5382e3484/media.mp3"
     }
   ]
 }

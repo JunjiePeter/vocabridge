@@ -1,11 +1,110 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-19",
+  "name": "The Economist · Latest · 2026-12-20",
   "type": "passage",
-  "generatedAt": "2026-12-19T06:32:02.429Z",
+  "generatedAt": "2026-12-20T06:40:54.863Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Checks and Balance newsletter: Ski schoo…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+      "sentences": [
+        "Checks and Balance newsletter: Ski school for senators.",
+        "Charlotte Howard, our US editor, on what lawmakers can learn from a family trip to the slopes"
+      ],
+      "vocab": [
+        {
+          "w": "balance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "senators",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "charlotte",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lawmakers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Cover Story newsletter: How we made our …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue",
+      "sentences": [
+        "Cover Story newsletter: How we made our Christmas issue.",
+        "An exclusive look at how we designed our cover"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exclusive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "A Christmas dispatch from a New England …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/19/a-christmas-dispatch-from-a-new-england-family-farm",
+      "sentences": [
+        "A Christmas dispatch from a New England family farm.",
+        "How turkey gets to your table"
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dispatch",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "england",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/19/a-christmas-dispatch-from-a-new-england-family-farm",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
       "title": "Donald Trump’s Epstein problem isn’t goi…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +141,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-5",
       "title": "The politics of presidential libraries",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +174,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-6",
       "title": "The best albums of 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +215,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-7",
       "title": "The best podcasts of 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +248,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-8",
       "title": "A year of our illustrations",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -190,7 +289,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-9",
       "title": "A year of our visual journalism",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -219,7 +318,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-10",
       "title": "Do digestifs help digestion?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +338,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-11",
       "title": "The parent trap: jumping the queue at Di…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +379,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-12",
       "title": "The improbable success of London’s Wigmo…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -314,105 +413,6 @@
         }
       ],
       "link": "https://www.economist.com/britain/2026/12/18/the-improbable-success-of-londons-wigmore-hall",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Why 2026 didn’t crush the global economy",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/17/why-2026-didnt-crush-the-global-economy",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, the economy is doing surprisingly well"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprisingly",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/17/why-2026-didnt-crush-the-global-economy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/17/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Our recommendations for when you’re feeling festive—and when you’re not"
-      ],
-      "vocab": [
-        {
-          "w": "recommendations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "feeling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/17/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "The biggest chunk of life on the planet—…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/17/the-oceans-twilight-zone",
-      "sentences": [
-        "The biggest chunk of life on the planet—and the least understood.",
-        "Welcome to the twilight zone"
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "understood",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "welcome",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "twilight",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-oceans-twilight-zone",
       "audio": ""
     }
   ]
