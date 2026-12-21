@@ -1,11 +1,163 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-20",
+  "name": "BBC News · Business · 2026-12-21",
   "type": "passage",
-  "generatedAt": "2026-12-20T06:40:54.760Z",
+  "generatedAt": "2026-12-21T07:25:34.261Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Keep the labels and sell it straight awa…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
+        "From keeping labels intact to avoiding online scammers, experts share their tips."
+      ],
+      "vocab": [
+        {
+          "w": "straight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unwanted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "keeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoiding",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "'Dunesday' helps smash US box office rec…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Dunesday' helps smash US box office record with $465m weekend.",
+        "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
+      ],
+      "vocab": [
+        {
+          "w": "'dunesday'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weekend",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "doomsday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "massive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "I asked an AI bot to make my phone calls…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "I asked an AI bot to make my phone calls.",
+        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      ],
+      "vocab": [
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "there's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Iran bans sale of GTA 6 over violence an…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Iran bans sale of GTA 6 over violence and nudity.",
+        "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
+      ],
+      "vocab": [
+        {
+          "w": "violence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "features",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unconventional",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relationships",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
       "title": "Cartel of building firms overcharged for…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,77 +198,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "Huge demand for Grand Theft Auto VI driv…",
+      "id": "rss-bbc-biz-6",
+      "title": "We're optimistic about the new Spanish g…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Huge demand for Grand Theft Auto VI drives up shop sales.",
-        "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
+        "We're optimistic about the new Spanish government.",
+        "Some think the new administration will be good for the economy, but others say it is too right wing."
       ],
       "vocab": [
         {
-          "w": "discounts",
+          "w": "optimistic",
           "cn": "（查词典）"
         },
         {
-          "w": "volumes",
+          "w": "spanish",
           "cn": "（查词典）"
         },
         {
-          "w": "november",
+          "w": "government",
           "cn": "（查词典）"
         },
         {
-          "w": "previous",
+          "w": "administration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
-      "title": "Why some cyclists run red lights - and w…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why some cyclists run red lights - and what could stop them.",
-        "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "cyclists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evidence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "behavioural",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "science",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-7",
       "title": "We have never seen this many cyber-attac…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -158,44 +277,40 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "Japan lifts interest rate again, ending …",
+      "id": "rss-bbc-biz-8",
+      "title": "Huge demand for Grand Theft Auto VI driv…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Japan lifts interest rate again, ending the year with most hikes since 1989.",
-        "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+        "Huge demand for Grand Theft Auto VI drives up shop sales.",
+        "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
       ],
       "vocab": [
         {
-          "w": "interest",
+          "w": "discounts",
           "cn": "（查词典）"
         },
         {
-          "w": "borrowing",
+          "w": "volumes",
           "cn": "（查词典）"
         },
         {
-          "w": "grapples",
+          "w": "november",
           "cn": "（查词典）"
         },
         {
-          "w": "controlling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
+          "w": "previous",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-9",
       "title": "Amazon versus Walmart – the race for fas…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -236,7 +351,81 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-10",
+      "title": "Why some cyclists run red lights - and w…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why some cyclists run red lights - and what could stop them.",
+        "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "cyclists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evidence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behavioural",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
+      "title": "Japan lifts interest rate again, ending …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Japan lifts interest rate again, ending the year with most hikes since 1989.",
+        "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+      ],
+      "vocab": [
+        {
+          "w": "interest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "borrowing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grapples",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "controlling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "Can the Avengers assemble more job oppor…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -274,203 +463,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Elizabeth Holmes seeks to overturn fraud…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed.",
-        "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
-      ],
-      "vocab": [
-        {
-          "w": "conviction",
-          "cn": "信念；定罪"
-        },
-        {
-          "w": "elizabeth",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "overturn",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evidence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concealed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawyers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Crypto thefts soar past $9bn to new high…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Crypto thefts soar past $9bn to new high, researchers say.",
-        "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
-      ],
-      "vocab": [
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unprecedented",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "binance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchange",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Housing, health and welfare: BBC reporte…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Housing, health and welfare: BBC reporters on what PM's plan means for you.",
-        "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK."
-      ],
-      "vocab": [
-        {
-          "w": "welfare",
-          "cn": "福利"
-        },
-        {
-          "w": "housing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reporters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "announcements",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burnham",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Interest rates held at 4% in knife-edge …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Interest rates held at 4% in knife-edge vote but February rise possible.",
-        "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices."
-      ],
-      "vocab": [
-        {
-          "w": "interest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "knife-edge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "february",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "surprise",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Lutnick faces calls to quit as he reject…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
-        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-      ],
-      "vocab": [
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rejects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "smuggling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hearing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

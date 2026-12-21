@@ -1,11 +1,405 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-20",
+  "name": "BBC News · Top Stories · 2026-12-21",
   "type": "passage",
-  "generatedAt": "2026-12-20T06:40:54.717Z",
+  "generatedAt": "2026-12-21T07:25:34.225Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
+      "title": "Frankie Valli, the Four Seasons singer w…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92.",
+        "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+      ],
+      "vocab": [
+        {
+          "w": "frankie",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "seasons",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inspired",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "musical",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "UK warns Saudi Arabia that diplomats mus…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK warns Saudi Arabia that diplomats must obey law after report two fled country.",
+        "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+      ],
+      "vocab": [
+        {
+          "w": "diplomats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "allegations",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Joanne Young says she will look ex-husba…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Joanne Young says she will look ex-husband in the eye at sentencing over abuse.",
+        "Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period."
+      ],
+      "vocab": [
+        {
+          "w": "ex-husband",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentencing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "drugged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advertised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "husband",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Tens of thousands of Hezbollah supporter…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
+        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      ],
+      "vocab": [
+        {
+          "w": "thousands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hezbollah",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supporters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "protest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "central",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "group's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Drug-carrying drones leave India's Punja…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Drug-carrying drones leave India's Punjab gripped by fear and addiction.",
+        "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
+      ],
+      "vocab": [
+        {
+          "w": "drug-carrying",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "india's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "gripped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "addiction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pakistan",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "families",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Councils confident they can offer all ro…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Councils confident they can offer all rough sleepers route off street by Christmas.",
+        "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas."
+      ],
+      "vocab": [
+        {
+          "w": "councils",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confident",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sleepers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reported",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "Man Utd bottom of the table at Christmas…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Man Utd bottom of the table at Christmas - what does history tell us?.",
+        "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "history",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "manchester",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "premier",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "significance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "festive",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Fresh strikes on Putin's Crimean Bridge …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says.",
+        "Services across the bridge have been suspended as officials inspect the structure for damage."
+      ],
+      "vocab": [
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "putin's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "crimean",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "traffic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Watch: Tomasz Schafernaker presents his …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Watch: Tomasz Schafernaker presents his last forecast for BBC.",
+        "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster."
+      ],
+      "vocab": [
+        {
+          "w": "schafernaker",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forecast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presented",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "programme",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "William drags Christmas tree as family l…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "William drags Christmas tree as family laugh in festive photos.",
+        "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays."
+      ],
+      "vocab": [
+        {
+          "w": "william",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "festive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "preparing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "celebrate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "upcoming",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
       "title": "Briefings against King over Lords plan m…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
@@ -46,438 +440,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-2",
-      "title": "Dozens injured as Israel anti-government…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Dozens injured as Israel anti-government protests turn violent.",
-        "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
-      ],
-      "vocab": [
-        {
-          "w": "injured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "anti-government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protests",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "violent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "streets",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Vance calls out hecklers as he's booed a…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Vance calls out hecklers as he's booed at conservative conference.",
-        "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-      ],
-      "vocab": [
-        {
-          "w": "hecklers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conservative",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conference",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vice-president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "speaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "americafest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Romania accuses Russia of attacking thre…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Romania accuses Russia of attacking three cargo ships in Nato country's waters.",
-        "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
-      ],
-      "vocab": [
-        {
-          "w": "romania",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accuses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concern",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Strictly Come Dancing crowns its latest …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Strictly Come Dancing crowns its latest winner.",
-        "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
-      ],
-      "vocab": [
-        {
-          "w": "strictly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dancing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "remaining",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "couples",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "saturday",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "King's Christmas message to come from Hi…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "King's Christmas message to come from Highgrove for first time.",
-        "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas."
-      ],
-      "vocab": [
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "message",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highgrove",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "private",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "residence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gloucestershire",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Glasgow carnival ride accident 'was like…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Glasgow carnival ride accident 'was like watching a car crash'.",
-        "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride."
-      ],
-      "vocab": [
-        {
-          "w": "glasgow",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "carnival",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accident",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "watching",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "irn-bru",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cancelled",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Discovering birdsong's secret language d…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Discovering birdsong's secret language during my painful year.",
-        "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort."
-      ],
-      "vocab": [
-        {
-          "w": "discovering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "birdsong's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "language",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "painful",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "victoria",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reflects",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Kylie Minogue on her new track: 'I'm not…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'.",
-        "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music."
-      ],
-      "vocab": [
-        {
-          "w": "minogue",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expecting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recording",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "children's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "His stunning exam results sparked suspic…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "His stunning exam results sparked suspicions of AI cheating - then he was found dead.",
-        "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
-      ],
-      "vocab": [
-        {
-          "w": "stunning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "results",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sparked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspicions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cheating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jin-woo's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "I asked an AI bot to make my phone calls…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "I asked an AI bot to make my phone calls.",
-        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-      ],
-      "vocab": [
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "there's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
       "id": "rss-bbc-news-12",
-      "title": "This family share a home with young offe…",
+      "title": "European investigators to arrive in Serb…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "This family share a home with young offenders - and say it's tougher than regular prison.",
-        "Can some young men be stopped from reoffending if they experience family life rather than prison life?"
+        "European investigators to arrive in Serbia to help establish cause of deadly explosion.",
+        "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
       ],
       "vocab": [
         {
-          "w": "offenders",
+          "w": "establish",
+          "cn": "建立"
+        },
+        {
+          "w": "european",
           "cn": "（查词典）"
         },
         {
-          "w": "tougher",
+          "w": "investigators",
           "cn": "（查词典）"
         },
         {
-          "w": "regular",
+          "w": "explosion",
           "cn": "（查词典）"
         },
         {
-          "w": "stopped",
+          "w": "eurojust",
           "cn": "（查词典）"
         },
         {
-          "w": "reoffending",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experience",
+          "w": "prosecutors",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

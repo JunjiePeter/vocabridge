@@ -1,11 +1,122 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-20",
+  "name": "The Economist · Latest · 2026-12-21",
   "type": "passage",
-  "generatedAt": "2026-12-20T06:40:54.863Z",
+  "generatedAt": "2026-12-21T07:25:34.356Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Which economy did best in 2026?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "sentences": [
+        "Which economy did best in 2026?.",
+        "Our coveted gong considers GDP, stock-market returns, inflation and jobs"
+      ],
+      "vocab": [
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "coveted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "considers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stock-market",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "returns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Young Republicans aren’t sold on J.D. Va…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
+      "sentences": [
+        "Young Republicans aren’t sold on J.D.",
+        "The fight over the post-Trump Republican Party is well under way"
+      ],
+      "vocab": [
+        {
+          "w": "republicans",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "post-trump",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "republican",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Private firms are becoming the face of C…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
+      "sentences": [
+        "Private firms are becoming the face of China’s global project.",
+        "Non-state enterprises are extending Xi Jinping’s signature “belt and road”"
+      ],
+      "vocab": [
+        {
+          "w": "private",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becoming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "project",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "non-state",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "enterprises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extending",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
       "title": "Checks and Balance newsletter: Ski schoo…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +153,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-5",
       "title": "Cover Story newsletter: How we made our …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +186,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-6",
       "title": "A Christmas dispatch from a New England …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -104,7 +215,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-7",
       "title": "Donald Trump’s Epstein problem isn’t goi…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -141,7 +252,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-8",
       "title": "The politics of presidential libraries",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -174,7 +285,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-9",
       "title": "The best albums of 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -215,7 +326,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-10",
       "title": "The best podcasts of 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -248,7 +359,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-11",
       "title": "A year of our illustrations",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -289,7 +400,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-12",
       "title": "A year of our visual journalism",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -315,104 +426,6 @@
         }
       ],
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-year-in-visual-journalism",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Do digestifs help digestion?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
-      "sentences": [
-        "They might—were it not for the alcohol"
-      ],
-      "vocab": [
-        {
-          "w": "alcohol",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/18/do-digestifs-help-digestion",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "The parent trap: jumping the queue at Di…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/18/the-parent-trap-jumping-the-queue-at-disney",
-      "sentences": [
-        "The parent trap: jumping the queue at Disney.",
-        "Also on the daily podcast: a gruesome history of death in London and Christmas in Antarctica"
-      ],
-      "vocab": [
-        {
-          "w": "jumping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gruesome",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "history",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "antarctica",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/18/the-parent-trap-jumping-the-queue-at-disney",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "The improbable success of London’s Wigmo…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/18/the-improbable-success-of-londons-wigmore-hall",
-      "sentences": [
-        "The improbable success of London’s Wigmore Hall.",
-        "In its 125th year, the chamber-music venue is buzzing"
-      ],
-      "vocab": [
-        {
-          "w": "improbable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "success",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wigmore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chamber-music",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "buzzing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/18/the-improbable-success-of-londons-wigmore-hall",
       "audio": ""
     }
   ]
