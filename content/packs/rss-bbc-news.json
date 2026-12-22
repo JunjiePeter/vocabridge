@@ -1,434 +1,40 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-21",
+  "name": "BBC News · Top Stories · 2026-12-22",
   "type": "passage",
-  "generatedAt": "2026-12-21T07:25:34.225Z",
+  "generatedAt": "2026-12-22T07:39:01.296Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Frankie Valli, the Four Seasons singer w…",
+      "title": "US Congress passes AI chip export restri…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92.",
-        "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+        "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
+        "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
       ],
       "vocab": [
         {
-          "w": "frankie",
+          "w": "congress",
           "cn": "（查词典）"
         },
         {
-          "w": "seasons",
+          "w": "restrictions",
           "cn": "（查词典）"
         },
         {
-          "w": "inspired",
+          "w": "scandal",
           "cn": "（查词典）"
         },
         {
-          "w": "musical",
+          "w": "european",
           "cn": "（查词典）"
         },
         {
-          "w": "american",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "UK warns Saudi Arabia that diplomats mus…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK warns Saudi Arabia that diplomats must obey law after report two fled country.",
-        "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
-      ],
-      "vocab": [
-        {
-          "w": "diplomats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "allegations",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Joanne Young says she will look ex-husba…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Joanne Young says she will look ex-husband in the eye at sentencing over abuse.",
-        "Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period."
-      ],
-      "vocab": [
-        {
-          "w": "ex-husband",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentencing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "drugged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "advertised",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "husband",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Tens of thousands of Hezbollah supporter…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
-        "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
-      ],
-      "vocab": [
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hezbollah",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supporters",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "central",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "group's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Drug-carrying drones leave India's Punja…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Drug-carrying drones leave India's Punjab gripped by fear and addiction.",
-        "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
-      ],
-      "vocab": [
-        {
-          "w": "drug-carrying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "india's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gripped",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "addiction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pakistan",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "families",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Councils confident they can offer all ro…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Councils confident they can offer all rough sleepers route off street by Christmas.",
-        "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas."
-      ],
-      "vocab": [
-        {
-          "w": "councils",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confident",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sleepers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reported",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Man Utd bottom of the table at Christmas…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Man Utd bottom of the table at Christmas - what does history tell us?.",
-        "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
-      ],
-      "vocab": [
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "history",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "manchester",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "premier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "significance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Fresh strikes on Putin's Crimean Bridge …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says.",
-        "Services across the bridge have been suspended as officials inspect the structure for damage."
-      ],
-      "vocab": [
-        {
-          "w": "strikes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "putin's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "crimean",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "traffic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Watch: Tomasz Schafernaker presents his …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: Tomasz Schafernaker presents his last forecast for BBC.",
-        "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster."
-      ],
-      "vocab": [
-        {
-          "w": "schafernaker",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forecast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presented",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weather",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "programme",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "William drags Christmas tree as family l…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "William drags Christmas tree as family laugh in festive photos.",
-        "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays."
-      ],
-      "vocab": [
-        {
-          "w": "william",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "preparing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "celebrate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "upcoming",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "Briefings against King over Lords plan m…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Briefings against King over Lords plan must stop, says No 10.",
-        "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
-      ],
-      "vocab": [
-        {
-          "w": "briefings",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conservatives",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unnamed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
+          "w": "commission",
           "cn": "（查词典）"
         },
         {
@@ -436,48 +42,454 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-12",
-      "title": "European investigators to arrive in Serb…",
+      "id": "rss-bbc-news-2",
+      "title": "Ex-husband jailed for life for Joanne Yo…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "European investigators to arrive in Serbia to help establish cause of deadly explosion.",
-        "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
+        "Ex-husband jailed for life for Joanne Young rape and abuse.",
+        "Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement."
       ],
       "vocab": [
         {
-          "w": "establish",
-          "cn": "建立"
-        },
-        {
-          "w": "european",
+          "w": "ex-husband",
           "cn": "（查词典）"
         },
         {
-          "w": "investigators",
+          "w": "minimum",
           "cn": "（查词典）"
         },
         {
-          "w": "explosion",
+          "w": "drugging",
           "cn": "（查词典）"
         },
         {
-          "w": "eurojust",
+          "w": "ex-wife",
           "cn": "（查词典）"
         },
         {
-          "w": "prosecutors",
+          "w": "involvement",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Routine baby checks carried out by less …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Routine baby checks carried out by less qualified staff in parts of England, analysis finds.",
+        "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
+      ],
+      "vocab": [
+        {
+          "w": "routine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "carried",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "qualified",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "england",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "visitors",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "Mahmood's immigration rules threaten fut…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Mahmood's immigration rules threaten future of science in UK, academics warn.",
+        "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
+      ],
+      "vocab": [
+        {
+          "w": "mahmood's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "immigration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threaten",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "academics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scientists",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Inside the benefits hotspot where young …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Inside the benefits hotspot where young people are fighting to escape joblessness.",
+        "As the government considers benefit reforms, we meet young people trying to overcome barriers to work."
+      ],
+      "vocab": [
+        {
+          "w": "benefits",
+          "cn": "福利"
+        },
+        {
+          "w": "hotspot",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fighting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "joblessness",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "considers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "'They want to traumatise a generation': …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'They want to traumatise a generation': Iranians tell of escalating torture and executions.",
+        "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+      ],
+      "vocab": [
+        {
+          "w": "traumatise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generation'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "iranians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "escalating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "torture",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "SpaceX successfully catches booster afte…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "SpaceX successfully catches booster after Starship rocket launch.",
+        "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
+      ],
+      "vocab": [
+        {
+          "w": "successfully",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "catches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "booster",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starship",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "propellant",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "launchpad",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Bodycam shows parents pleading with boy,…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager.",
+        "The boy will be sentenced next year after being found guilty of Lilly Jones' murder."
+      ],
+      "vocab": [
+        {
+          "w": "bodycam",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "parents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pleading",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "murdering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "teenager",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sentenced",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Government borrows less than expected in…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Government borrows less than expected in November.",
+        "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
+      ],
+      "vocab": [
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "borrows",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "november",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "official",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "borrowed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Hundreds of thousands lose power in US a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hundreds of thousands lose power in US as winter storm threatens Christmas travel.",
+        "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+      ],
+      "vocab": [
+        {
+          "w": "hundreds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thousands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threatens",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "powerful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "horizon",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "Man City appeal hearing concludes with o…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Man City appeal hearing concludes with outcome expected in January.",
+        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+      ],
+      "vocab": [
+        {
+          "w": "hearing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "concludes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outcome",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "january",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "manchester",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Seven of the biggest scientific discover…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Seven of the biggest scientific discoveries this year - and an exclusive reveal.",
+        "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+      ],
+      "vocab": [
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scientific",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discoveries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exclusive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "particles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ancient",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

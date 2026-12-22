@@ -1,11 +1,299 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-21",
+  "name": "The Economist · Latest · 2026-12-22",
   "type": "passage",
-  "generatedAt": "2026-12-21T07:25:34.356Z",
+  "generatedAt": "2026-12-22T07:39:01.611Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Hizbullah is challenging Lebanon’s gover…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/21/hizbullah-is-challenging-lebanons-government",
+      "sentences": [
+        "Hizbullah is challenging Lebanon’s government.",
+        "Meanwhile the UN’s much-maligned peacekeepers are leaving."
+      ],
+      "vocab": [
+        {
+          "w": "hizbullah",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "challenging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lebanon",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meanwhile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "much-maligned",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/21/hizbullah-is-challenging-lebanons-government",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "El Boletín newsletter: Festive tradition…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/12/21/el-boletin-newsletter-festive-traditions-from-latin-america",
+      "sentences": [
+        "El Boletín newsletter: Festive traditions from Latin America.",
+        "Our correspondents look at seasonal celebrations in Uruguay, Mexico, Brazil and Colombia"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "festive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "traditions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "correspondents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "seasonal",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/12/21/el-boletin-newsletter-festive-traditions-from-latin-america",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The War Room newsletter: Your questions …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
+      "sentences": [
+        "The War Room newsletter: Your questions answered.",
+        "Alex Turner, our defence editor, responds to readers in the final edition of 2026"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "answered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "responds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "readers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Bartleby newsletter: My books of the yea…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
+      "sentences": [
+        "Bartleby newsletter: My books of the year.",
+        "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing"
+      ],
+      "vocab": [
+        {
+          "w": "bartleby",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "columnist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "favourites",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disappointing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "How private credit toughed out its annus…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+      "sentences": [
+        "How private credit toughed out its annus horribilis.",
+        "Rising defaults threaten a sequel"
+      ],
+      "vocab": [
+        {
+          "w": "private",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "toughed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "horribilis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defaults",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threaten",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "California’s coastline is in retreat",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
+      "sentences": [
+        "California’s coastline is in retreat.",
+        "A super El Niño is forcing the state to reckon with rising seas"
+      ],
+      "vocab": [
+        {
+          "w": "california",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "coastline",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retreat",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forcing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Perfect pitch: top stories of the year",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/21/perfect-pitch-top-stories-of-the-year",
+      "sentences": [
+        "Perfect pitch: top stories of the year.",
+        "Also on the daily podcast: the hunt for good news"
+      ],
+      "vocab": [
+        {
+          "w": "perfect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stories",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/21/perfect-pitch-top-stories-of-the-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "What would you do in a world without wor…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/21/what-would-you-do-in-a-world-without-work",
+      "sentences": [
+        "What would you do in a world without work?.",
+        "A handpicked article read aloud from the latest issue of The Economist."
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/21/what-would-you-do-in-a-world-without-work",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
       "title": "Which economy did best in 2026?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +334,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-10",
       "title": "Young Republicans aren’t sold on J.D. Va…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +363,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-11",
       "title": "Private firms are becoming the face of C…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +404,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-12",
       "title": "Checks and Balance newsletter: Ski schoo…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -150,282 +438,6 @@
         }
       ],
       "link": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Cover Story newsletter: How we made our …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue",
-      "sentences": [
-        "Cover Story newsletter: How we made our Christmas issue.",
-        "An exclusive look at how we designed our cover"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exclusive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "designed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-world-this-week/2026/12/19/cover-story-newsletter-how-we-made-our-christmas-issue",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "A Christmas dispatch from a New England …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/19/a-christmas-dispatch-from-a-new-england-family-farm",
-      "sentences": [
-        "A Christmas dispatch from a New England family farm.",
-        "How turkey gets to your table"
-      ],
-      "vocab": [
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dispatch",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/19/a-christmas-dispatch-from-a-new-england-family-farm",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Donald Trump’s Epstein problem isn’t goi…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
-      "sentences": [
-        "Donald Trump’s Epstein problem isn’t going away.",
-        "The meaning of a historic defeat for the president"
-      ],
-      "vocab": [
-        {
-          "w": "epstein",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problem",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "meaning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "historic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "The politics of presidential libraries",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/18/the-politics-of-presidential-libraries",
-      "sentences": [
-        "Our weekly podcast on America.",
-        "This week, the fight to keep the institutions non-partisan"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "institutions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "non-partisan",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/18/the-politics-of-presidential-libraries",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "The best albums of 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026",
-      "sentences": [
-        "The best albums of 2026.",
-        "Pop princesses, rockers and country singers made the year’s standout records"
-      ],
-      "vocab": [
-        {
-          "w": "princesses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rockers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "singers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "standout",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "records",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/18/the-best-albums-of-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "The best podcasts of 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026",
-      "sentences": [
-        "The best podcasts of 2026.",
-        "They cover everything from scams and conspiracies to family history"
-      ],
-      "vocab": [
-        {
-          "w": "podcasts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "everything",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conspiracies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "history",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/18/the-best-podcasts-of-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "A year of our illustrations",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/18/the-year-in-illustrations",
-      "sentences": [
-        "A year of our illustrations.",
-        "The art that elevated stories on subjects ranging from crypto to cursive"
-      ],
-      "vocab": [
-        {
-          "w": "illustrations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "elevated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stories",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "subjects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ranging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cursive",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/18/the-year-in-illustrations",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "A year of our visual journalism",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/17/the-year-in-visual-journalism",
-      "sentences": [
-        "A year of our visual journalism.",
-        "The stories we told with maps, charts and animation"
-      ],
-      "vocab": [
-        {
-          "w": "journalism",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stories",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "animation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/the-year-in-visual-journalism",
       "audio": ""
     }
   ]

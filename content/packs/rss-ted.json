@@ -1,11 +1,54 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-21",
+  "name": "TED Talks · Daily · 2026-12-22",
   "type": "passage",
-  "generatedAt": "2026-12-21T07:25:34.793Z",
+  "generatedAt": "2026-12-22T07:39:02.099Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "4 relationship traps that lead to burnou…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/ericquintane",
+      "sentences": [
+        "Are your workplace relationships quietly burning you out?",
+        "Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection shapes resilience, vulnerability and burnout.",
+        "(This episode originally aired on March 3, 2026) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "resilience",
+          "cn": "抗压与复原力"
+        },
+        {
+          "w": "burnout",
+          "cn": "职业倦怠"
+        },
+        {
+          "w": "workplace",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relationships",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "quietly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "burning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/ericquintane",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Sunday Pick: Creative collaboration with…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +91,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "The science behind dramatically better c…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -91,7 +134,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Why your best investment choice is to go…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -133,7 +176,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "What countries with young democracies ca…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -176,7 +219,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Meet the chemists saving endangered anim…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -216,49 +259,6 @@
       ],
       "link": "http://go.ted.com/timcernak",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The 4-billion-year history of sound on E…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/davidandmatt",
-      "sentences": [
-        "What did Earth sound like before life emerged?",
-        "Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean.",
-        "Tune in to see what we can learn about our world — and ourselves — when we stop to listen.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "emerged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biologist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "haskell",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recordist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "matthew",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mikkelsen",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/davidandmatt",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3"
     }
   ]
 }

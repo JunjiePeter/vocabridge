@@ -1,11 +1,175 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-21",
+  "name": "BBC News · Technology · 2026-12-22",
   "type": "passage",
-  "generatedAt": "2026-12-21T07:25:34.248Z",
+  "generatedAt": "2026-12-22T07:39:01.487Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "US passes bill to ban prediction market …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US passes bill to ban prediction market bets on death and war.",
+        "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+      ],
+      "vocab": [
+        {
+          "w": "controversial",
+          "cn": "有争议的"
+        },
+        {
+          "w": "prediction",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "platforms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scrutiny",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appeared",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "OpenAI shuts down AI model after it crea…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "OpenAI shuts down AI model after it created virtual world for 'wedding'.",
+        "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      ],
+      "vocab": [
+        {
+          "w": "created",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "virtual",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'wedding'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "optimise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "computer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pursuing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Microsoft boss calls out 'ever-increasin…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Microsoft boss calls out 'ever-increasing tax' created by new AI models.",
+        "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
+      ],
+      "vocab": [
+        {
+          "w": "microsoft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'ever-increasing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "created",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nadella",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ai-focused",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "China vows measures against US laws to r…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "China vows measures against US laws to restrict AI chip exports.",
+        "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+      ],
+      "vocab": [
+        {
+          "w": "restrict",
+          "cn": "限制"
+        },
+        {
+          "w": "measures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nvidia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grilled",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "congress",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
       "title": "I asked an AI bot to make my phone calls…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -34,7 +198,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-6",
       "title": "His stunning exam results sparked suspic…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-7",
       "title": "007 will return - James Bond game sequel…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -104,7 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-8",
       "title": "We have never seen this many cyber-attac…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -146,7 +310,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-9",
       "title": "Meta loses legal challenge against Ofcom…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -187,7 +351,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-10",
       "title": "Anthropic unveils hundreds of potential …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -228,7 +392,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-11",
       "title": "Crypto thefts soar past $9bn to new high…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -261,7 +425,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-12",
       "title": "Amazon versus Walmart – the race for fas…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -299,162 +463,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Lutnick faces calls to quit as he reject…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing.",
-        "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
-      ],
-      "vocab": [
-        {
-          "w": "lutnick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rejects",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "smuggling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hearing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secretary",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "TikTok fined €1.9bn and told to stop 'ad…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "TikTok fined €1.9bn and told to stop 'addictive features'.",
-        "The social media platform said it strongly disagreed with the decision and would be appealing."
-      ],
-      "vocab": [
-        {
-          "w": "'addictive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "features'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platform",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "strongly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disagreed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "England's esports team crowned champions…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "England's esports team crowned champions of Europe.",
-        "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming."
-      ],
-      "vocab": [
-        {
-          "w": "england's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "esports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "crowned",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "champions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "individual",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "donovan",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "A company has been hacked and my data ha…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "A company has been hacked and my data has been stolen - what should I do?.",
-        "As more firms fall victim to data breaches, here's what you can do to protect yourself."
-      ],
-      "vocab": [
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breaches",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "protect",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "yourself",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

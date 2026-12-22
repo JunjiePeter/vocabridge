@@ -1,200 +1,208 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-21",
+  "name": "BBC News · Business · 2026-12-22",
   "type": "passage",
-  "generatedAt": "2026-12-21T07:25:34.261Z",
+  "generatedAt": "2026-12-22T07:39:01.501Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "Keep the labels and sell it straight awa…",
+      "title": "US Congress passes AI chip export restri…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
-        "From keeping labels intact to avoiding online scammers, experts share their tips."
+        "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
+        "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
       ],
       "vocab": [
         {
-          "w": "straight",
+          "w": "congress",
           "cn": "（查词典）"
         },
         {
-          "w": "unwanted",
+          "w": "restrictions",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "scandal",
           "cn": "（查词典）"
         },
         {
-          "w": "presents",
+          "w": "european",
           "cn": "（查词典）"
         },
         {
-          "w": "keeping",
+          "w": "commission",
           "cn": "（查词典）"
         },
         {
-          "w": "avoiding",
+          "w": "criticised",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-2",
-      "title": "'Dunesday' helps smash US box office rec…",
+      "title": "US passes bill to ban prediction market …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'Dunesday' helps smash US box office record with $465m weekend.",
-        "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
+        "US passes bill to ban prediction market bets on death and war.",
+        "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
       ],
       "vocab": [
         {
-          "w": "'dunesday'",
+          "w": "controversial",
+          "cn": "有争议的"
+        },
+        {
+          "w": "prediction",
           "cn": "（查词典）"
         },
         {
-          "w": "weekend",
+          "w": "platforms",
           "cn": "（查词典）"
         },
         {
-          "w": "avengers",
+          "w": "growing",
           "cn": "（查词典）"
         },
         {
-          "w": "doomsday",
+          "w": "scrutiny",
           "cn": "（查词典）"
         },
         {
-          "w": "massive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
+          "w": "appeared",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-3",
-      "title": "I asked an AI bot to make my phone calls…",
+      "title": "'They could end up being your boss': The…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "I asked an AI bot to make my phone calls.",
-        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+        "'They could end up being your boss': The risks and rewards of workplace romances.",
+        "Many relationships start at work, despite there being a host of emotional and professional risks."
       ],
       "vocab": [
         {
-          "w": "millions",
+          "w": "rewards",
           "cn": "（查词典）"
         },
         {
-          "w": "there's",
+          "w": "workplace",
           "cn": "（查词典）"
         },
         {
-          "w": "warning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Iran bans sale of GTA 6 over violence an…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Iran bans sale of GTA 6 over violence and nudity.",
-        "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
-      ],
-      "vocab": [
-        {
-          "w": "violence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "features",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unconventional",
+          "w": "romances",
           "cn": "（查词典）"
         },
         {
           "w": "relationships",
           "cn": "（查词典）"
+        },
+        {
+          "w": "despite",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emotional",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "Cartel of building firms overcharged for…",
+      "id": "rss-bbc-biz-4",
+      "title": "'I even got into his van': How I spotted…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cartel of building firms overcharged for schools and hospitals, regulator says.",
-        "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found."
+        "'I even got into his van': How I spotted the signs of a scam before handing over any cash.",
+        "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
       ],
       "vocab": [
         {
-          "w": "building",
+          "w": "spotted",
           "cn": "（查词典）"
         },
         {
-          "w": "overcharged",
+          "w": "handing",
           "cn": "（查词典）"
         },
         {
-          "w": "schools",
+          "w": "secrets",
           "cn": "（查词典）"
         },
         {
-          "w": "hospitals",
+          "w": "listener",
           "cn": "（查词典）"
         },
         {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "illegal",
+          "w": "podcast",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Microsoft boss calls out 'ever-increasin…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Microsoft boss calls out 'ever-increasing tax' created by new AI models.",
+        "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
+      ],
+      "vocab": [
+        {
+          "w": "microsoft",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'ever-increasing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "created",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nadella",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ai-focused",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -236,233 +244,228 @@
     },
     {
       "id": "rss-bbc-biz-7",
-      "title": "We have never seen this many cyber-attac…",
+      "title": "OpenAI shuts down AI model after it crea…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "We have never seen this many cyber-attacks.",
-        "This is why they're happening.",
-        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+        "OpenAI shuts down AI model after it created virtual world for 'wedding'.",
+        "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
       ],
       "vocab": [
         {
-          "w": "cyber-attacks",
+          "w": "created",
           "cn": "（查词典）"
         },
         {
-          "w": "they're",
+          "w": "virtual",
           "cn": "（查词典）"
         },
         {
-          "w": "happening",
+          "w": "'wedding'",
           "cn": "（查词典）"
         },
         {
-          "w": "explosion",
+          "w": "optimise",
           "cn": "（查词典）"
         },
         {
-          "w": "hacking",
+          "w": "computer",
           "cn": "（查词典）"
         },
         {
-          "w": "hitting",
+          "w": "pursuing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-8",
-      "title": "Huge demand for Grand Theft Auto VI driv…",
+      "title": "Keep the labels and sell it straight awa…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Huge demand for Grand Theft Auto VI drives up shop sales.",
-        "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
+        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
+        "From keeping labels intact to avoiding online scammers, experts share their tips."
       ],
       "vocab": [
         {
-          "w": "discounts",
+          "w": "straight",
           "cn": "（查词典）"
         },
         {
-          "w": "volumes",
+          "w": "unwanted",
           "cn": "（查词典）"
         },
         {
-          "w": "november",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "previous",
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "keeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoiding",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-biz-9",
-      "title": "Amazon versus Walmart – the race for fas…",
+      "title": "'Dunesday' helps smash US box office rec…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Amazon versus Walmart – the race for faster delivery.",
-        "The two retail giants are investing billions of dollars in speeding up delivery."
+        "'Dunesday' helps smash US box office record with $465m weekend.",
+        "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
       ],
       "vocab": [
         {
-          "w": "walmart",
+          "w": "'dunesday'",
           "cn": "（查词典）"
         },
         {
-          "w": "delivery",
+          "w": "weekend",
           "cn": "（查词典）"
         },
-        {
-          "w": "investing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dollars",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "speeding",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Why some cyclists run red lights - and w…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why some cyclists run red lights - and what could stop them.",
-        "What the evidence tell us about how best to tackle it - including a potential role for behavioural science."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "cyclists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evidence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "behavioural",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "science",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Japan lifts interest rate again, ending …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Japan lifts interest rate again, ending the year with most hikes since 1989.",
-        "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
-      ],
-      "vocab": [
-        {
-          "w": "interest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "borrowing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "grapples",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "controlling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Can the Avengers assemble more job oppor…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Can the Avengers assemble more job opportunities in the UK's film industry?.",
-        "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
-      ],
-      "vocab": [
         {
           "w": "avengers",
           "cn": "（查词典）"
         },
         {
-          "w": "assemble",
+          "w": "doomsday",
           "cn": "（查词典）"
         },
         {
-          "w": "opportunities",
+          "w": "massive",
           "cn": "（查词典）"
         },
         {
-          "w": "industry",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "blockbuster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "productions",
+          "w": "despite",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "South East Water shareholders exploring …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "South East Water shareholders exploring possible sale.",
+        "South East Water says shareholders are exploring options and \"discussions are at an early stage\"."
+      ],
+      "vocab": [
+        {
+          "w": "shareholders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exploring",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "possible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "options",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discussions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
+      "title": "Controversial park homes fee could be sc…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Controversial park homes fee could be scrapped.",
+        "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
+      ],
+      "vocab": [
+        {
+          "w": "controversial",
+          "cn": "有争议的"
+        },
+        {
+          "w": "scrapped",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "follows",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "arrangement",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
+      "title": "I asked an AI bot to make my phone calls…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "I asked an AI bot to make my phone calls.",
+        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      ],
+      "vocab": [
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "there's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
