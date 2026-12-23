@@ -1,397 +1,73 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-22",
+  "name": "BBC News · Top Stories · 2026-12-23",
   "type": "passage",
-  "generatedAt": "2026-12-22T07:39:01.296Z",
+  "generatedAt": "2026-12-23T07:24:53.212Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "US Congress passes AI chip export restri…",
+      "title": "Dirty Harry to Million Dollar Baby: Watc…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US Congress passes AI chip export restrictions in wake of Nvidia scandal.",
-        "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
+        "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career.",
+        "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
       ],
       "vocab": [
         {
-          "w": "congress",
+          "w": "million",
           "cn": "（查词典）"
         },
         {
-          "w": "restrictions",
+          "w": "highlights",
           "cn": "（查词典）"
         },
         {
-          "w": "scandal",
+          "w": "eastwood's",
           "cn": "（查词典）"
         },
         {
-          "w": "european",
+          "w": "hollywood",
           "cn": "（查词典）"
         },
         {
-          "w": "commission",
+          "w": "starting",
           "cn": "（查词典）"
         },
         {
-          "w": "criticised",
+          "w": "californian",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Ex-husband jailed for life for Joanne Yo…",
+      "title": "Russian air strikes kill at least 10 in …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Ex-husband jailed for life for Joanne Young rape and abuse.",
-        "Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement."
+        "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire.",
+        "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
       ],
       "vocab": [
         {
-          "w": "ex-husband",
+          "w": "russian",
           "cn": "（查词典）"
         },
         {
-          "w": "minimum",
+          "w": "strikes",
           "cn": "（查词典）"
         },
         {
-          "w": "drugging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ex-wife",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "involvement",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Routine baby checks carried out by less …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Routine baby checks carried out by less qualified staff in parts of England, analysis finds.",
-        "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found."
-      ],
-      "vocab": [
-        {
-          "w": "routine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "carried",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "qualified",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysis",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "visitors",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "Mahmood's immigration rules threaten fut…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Mahmood's immigration rules threaten future of science in UK, academics warn.",
-        "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
-      ],
-      "vocab": [
-        {
-          "w": "mahmood's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "immigration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threaten",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "science",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "academics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scientists",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Inside the benefits hotspot where young …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Inside the benefits hotspot where young people are fighting to escape joblessness.",
-        "As the government considers benefit reforms, we meet young people trying to overcome barriers to work."
-      ],
-      "vocab": [
-        {
-          "w": "benefits",
-          "cn": "福利"
-        },
-        {
-          "w": "hotspot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fighting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "joblessness",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "considers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "'They want to traumatise a generation': …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'They want to traumatise a generation': Iranians tell of escalating torture and executions.",
-        "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-      ],
-      "vocab": [
-        {
-          "w": "traumatise",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generation'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "iranians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "escalating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "torture",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "executions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "SpaceX successfully catches booster afte…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "SpaceX successfully catches booster after Starship rocket launch.",
-        "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
-      ],
-      "vocab": [
-        {
-          "w": "successfully",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catches",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "booster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "propellant",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "launchpad",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Bodycam shows parents pleading with boy,…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager.",
-        "The boy will be sentenced next year after being found guilty of Lilly Jones' murder."
-      ],
-      "vocab": [
-        {
-          "w": "bodycam",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "parents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pleading",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "murdering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "teenager",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sentenced",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Government borrows less than expected in…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Government borrows less than expected in November.",
-        "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "borrows",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "november",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "official",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "borrowed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Hundreds of thousands lose power in US a…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hundreds of thousands lose power in US as winter storm threatens Christmas travel.",
-        "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-      ],
-      "vocab": [
-        {
-          "w": "hundreds",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "thousands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threatens",
+          "w": "ukraine",
           "cn": "（查词典）"
         },
         {
@@ -399,97 +75,425 @@
           "cn": "（查词典）"
         },
         {
-          "w": "powerful",
+          "w": "ceasefire",
           "cn": "（查词典）"
         },
         {
-          "w": "horizon",
+          "w": "ceasefires",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Trump confirms deal to sell historic pro…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump confirms deal to sell historic property near White House to his library foundation.",
+        "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      ],
+      "vocab": [
+        {
+          "w": "confirms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "historic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "property",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "library",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foundation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "critics",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "An uncontacted tribe has emerged from th…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "An uncontacted tribe has emerged from the Amazon in Brazil.",
+        "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+      ],
+      "vocab": [
+        {
+          "w": "uncontacted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emerged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "emergence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "brazil's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "national",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Man's trial gives rare glimpse into Andr…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world.",
+        "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him."
+      ],
+      "vocab": [
+        {
+          "w": "glimpse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mountbatten-windsor's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mountbatten-windsor",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "-year-old",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "convicted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threatening",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Mistletoe claims world record for its su…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Mistletoe claims world record for its super-sized genome.",
+        "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
+      ],
+      "vocab": [
+        {
+          "w": "mistletoe",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "super-sized",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "european",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "largest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "organism",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sequenced",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "No immediate plan for further military a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting.",
+        "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+      ],
+      "vocab": [
+        {
+          "w": "immediate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "further",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eisenkot",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "UK renews calls for release of Jimmy Lai…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "UK renews calls for release of Jimmy Lai following reports of hospitalisation.",
+        "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars."
+      ],
+      "vocab": [
+        {
+          "w": "release",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hospitalisation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "repeatedly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "deteriorating",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "What we know about Ukraine's new ballist…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "What we know about Ukraine's new ballistic missile.",
+        "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+      ],
+      "vocab": [
+        {
+          "w": "ukraine's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ballistic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "missile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "president",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "zelensky",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "developed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Girl, 12, finds 700,000-year-old mammoth…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Girl, 12, finds 700,000-year-old mammoth tooth.",
+        "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal."
+      ],
+      "vocab": [
+        {
+          "w": "-year-old",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mammoth",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "university",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confirm",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "discovery",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Man City appeal hearing concludes with o…",
+      "title": "Meteor showers and a double rainbow - yo…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Man City appeal hearing concludes with outcome expected in January.",
-        "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
+        "Meteor showers and a double rainbow - your most stunning weather photos of 2026.",
+        "Look back at some of the most striking photographs sent in by BBC Weather Watchers."
       ],
       "vocab": [
         {
-          "w": "hearing",
+          "w": "showers",
           "cn": "（查词典）"
         },
         {
-          "w": "concludes",
+          "w": "rainbow",
           "cn": "（查词典）"
         },
         {
-          "w": "outcome",
+          "w": "stunning",
           "cn": "（查词典）"
         },
         {
-          "w": "expected",
+          "w": "weather",
           "cn": "（查词典）"
         },
         {
-          "w": "january",
+          "w": "striking",
           "cn": "（查词典）"
         },
         {
-          "w": "manchester",
+          "w": "photographs",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Seven of the biggest scientific discover…",
+      "title": "Clint Eastwood: The Man With No Name who…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Seven of the biggest scientific discoveries this year - and an exclusive reveal.",
-        "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate."
+        "Clint Eastwood: The Man With No Name who became a giant of American cinema.",
+        "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
       ],
       "vocab": [
         {
-          "w": "biggest",
+          "w": "eastwood",
           "cn": "（查词典）"
         },
         {
-          "w": "scientific",
+          "w": "american",
           "cn": "（查词典）"
         },
         {
-          "w": "discoveries",
+          "w": "revival",
           "cn": "（查词典）"
         },
         {
-          "w": "exclusive",
+          "w": "western",
           "cn": "（查词典）"
         },
         {
-          "w": "particles",
+          "w": "himself",
           "cn": "（查词典）"
         },
         {
-          "w": "ancient",
+          "w": "successful",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

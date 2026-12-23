@@ -1,11 +1,100 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-22",
+  "name": "TED Talks · Daily · 2026-12-23",
   "type": "passage",
-  "generatedAt": "2026-12-22T07:39:02.099Z",
+  "generatedAt": "2026-12-23T07:24:53.912Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The wildlife sanctuary you can visit fro…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/mayahiga",
+      "sentences": [
+        "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists.",
+        "Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming to a community of millions inspired to help protect the wildlife.",
+        "Visit with Bean the Hawk, Winnie the Moo and more — and see what the future of conservation looks like.",
+        "(This episode originally aired on May 12, 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "creator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mission",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "internet",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "generation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conservationists",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "virtual",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/mayahiga",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
+      "title": "My $60 million science experiment | Mark…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/markrober",
+      "sentences": [
+        "Mark Rober spent years trying to land a rover on Mars.",
+        "Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers.",
+        "That's why he's spending 60 million dollars to build a STEM curriculum kids actually want.",
+        "With squirrel obstacle courses, giant lasers and elephant toothpaste explosions, who wouldn't want to learn from YouTube's top engineer?",
+        "(This episode originally aired in May 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "engineer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "youtuber",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "subscribers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "launching",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/markrober",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3"
+    },
+    {
+      "id": "rss-ted-3",
       "title": "4 relationship traps that lead to burnou…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -48,7 +137,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-4",
       "title": "Sunday Pick: Creative collaboration with…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -91,7 +180,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-5",
       "title": "The science behind dramatically better c…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -134,7 +223,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-6",
       "title": "Why your best investment choice is to go…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -174,91 +263,6 @@
       ],
       "link": "http://go.ted.com/emmanuellagarrigue",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "What countries with young democracies ca…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/janelleanpersaud",
-      "sentences": [
-        "Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers.",
-        "She explores what it takes for young democracies to thrive, offering insights on where democracy bends, where it breaks and how to shape it.",
-        "(Followed by a short Q&A with TED’s Kelly Stoetzel) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "persaud",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "freedom",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "fragile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exactly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "established",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "democracies",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/janelleanpersaud",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Meet the chemists saving endangered anim…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/timcernak",
-      "sentences": [
-        "We’re living in a golden age of science, so why are so many animal species still going extinct?",
-        "After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea turtles, Panamanian golden frogs and other species facing extinction.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "science",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "species",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extinct",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inventing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "medicines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chemist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/timcernak",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3"
     }
   ]
 }

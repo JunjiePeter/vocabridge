@@ -1,11 +1,242 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-22",
+  "name": "The Economist · Latest · 2026-12-23",
   "type": "passage",
-  "generatedAt": "2026-12-22T07:39:01.611Z",
+  "generatedAt": "2026-12-23T07:24:53.424Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Off the Charts newsletter: The year in e…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/22/off-the-charts-newsletter-the-year-in-eight-charts",
+      "sentences": [
+        "Off the Charts newsletter: The year in eight charts.",
+        "Alex Selby-Boothroyd, head of data journalism, on The Economist‘s most striking charts in 2026"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "selby-boothroyd",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "journalism",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "striking",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/12/22/off-the-charts-newsletter-the-year-in-eight-charts",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "In search of the real Turandot",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/22/in-search-of-the-real-turandot",
+      "sentences": [
+        "Our weekly podcast on China.",
+        "This week: a century on, Puccini’s opera still shapes how the world imagines China"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "century",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "puccini",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "imagines",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/22/in-search-of-the-real-turandot",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The quirky streamers growing twice as fa…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/22/the-quirky-streamers-growing-twice-as-fast-as-netflix-and-co",
+      "sentences": [
+        "The quirky streamers growing twice as fast as Netflix and co.",
+        "From drag queens to dressage, niche content is thriving"
+      ],
+      "vocab": [
+        {
+          "w": "streamers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "growing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netflix",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dressage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "content",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "thriving",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/22/the-quirky-streamers-growing-twice-as-fast-as-netflix-and-co",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Can Britain get ready for war?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/britain/2026/12/22/can-britain-get-ready-for-war",
+      "sentences": [
+        "Can Britain get ready for war?.",
+        "To do so, it needs a much clearer plan for defence spending"
+      ],
+      "vocab": [
+        {
+          "w": "britain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spending",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/britain/2026/12/22/can-britain-get-ready-for-war",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "How expensive will Christmas be this yea…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/graphic-detail/2026/12/22/how-expensive-will-christmas-be-this-year",
+      "sentences": [
+        "The holiday season has rarely been cheaper.",
+        "But prices are creeping up"
+      ],
+      "vocab": [
+        {
+          "w": "holiday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cheaper",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "creeping",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/graphic-detail/2026/12/22/how-expensive-will-christmas-be-this-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Leaf support: books to give us hope",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/22/leaf-support-books-to-give-us-hope",
+      "sentences": [
+        "Leaf support: books to give us hope.",
+        "Also on the daily podcast: what to read in a troubled world"
+      ],
+      "vocab": [
+        {
+          "w": "support",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "troubled",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/22/leaf-support-books-to-give-us-hope",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "A chance to save Haiti",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/22/a-chance-to-save-haiti",
+      "sentences": [
+        "A chance to save Haiti.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/22/a-chance-to-save-haiti",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
       "title": "Hizbullah is challenging Lebanon’s gover…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +277,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-9",
       "title": "El Boletín newsletter: Festive tradition…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +318,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-10",
       "title": "The War Room newsletter: Your questions …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +359,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-11",
       "title": "Bartleby newsletter: My books of the yea…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +396,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-12",
       "title": "How private credit toughed out its annus…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -199,245 +430,6 @@
         }
       ],
       "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "California’s coastline is in retreat",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
-      "sentences": [
-        "California’s coastline is in retreat.",
-        "A super El Niño is forcing the state to reckon with rising seas"
-      ],
-      "vocab": [
-        {
-          "w": "california",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "coastline",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retreat",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forcing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Perfect pitch: top stories of the year",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/21/perfect-pitch-top-stories-of-the-year",
-      "sentences": [
-        "Perfect pitch: top stories of the year.",
-        "Also on the daily podcast: the hunt for good news"
-      ],
-      "vocab": [
-        {
-          "w": "perfect",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stories",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/21/perfect-pitch-top-stories-of-the-year",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "What would you do in a world without wor…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/21/what-would-you-do-in-a-world-without-work",
-      "sentences": [
-        "What would you do in a world without work?.",
-        "A handpicked article read aloud from the latest issue of The Economist."
-      ],
-      "vocab": [
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/21/what-would-you-do-in-a-world-without-work",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Which economy did best in 2026?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-      "sentences": [
-        "Which economy did best in 2026?.",
-        "Our coveted gong considers GDP, stock-market returns, inflation and jobs"
-      ],
-      "vocab": [
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "coveted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "considers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stock-market",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Young Republicans aren’t sold on J.D. Va…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
-      "sentences": [
-        "Young Republicans aren’t sold on J.D.",
-        "The fight over the post-Trump Republican Party is well under way"
-      ],
-      "vocab": [
-        {
-          "w": "republicans",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "post-trump",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "republican",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Private firms are becoming the face of C…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
-      "sentences": [
-        "Private firms are becoming the face of China’s global project.",
-        "Non-state enterprises are extending Xi Jinping’s signature “belt and road”"
-      ],
-      "vocab": [
-        {
-          "w": "private",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "project",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "non-state",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enterprises",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extending",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Checks and Balance newsletter: Ski schoo…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
-      "sentences": [
-        "Checks and Balance newsletter: Ski school for senators.",
-        "Charlotte Howard, our US editor, on what lawmakers can learn from a family trip to the slopes"
-      ],
-      "vocab": [
-        {
-          "w": "balance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "senators",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charlotte",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lawmakers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
       "audio": ""
     }
   ]

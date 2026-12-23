@@ -1,11 +1,122 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-22",
+  "name": "BBC News · Technology · 2026-12-23",
   "type": "passage",
-  "generatedAt": "2026-12-22T07:39:01.487Z",
+  "generatedAt": "2026-12-23T07:24:53.244Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Why TV prices are beating inflation",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why TV prices are beating inflation.",
+        "When most things are getting more expensive, televisions have become better value."
+      ],
+      "vocab": [
+        {
+          "w": "beating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expensive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "televisions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Major Xbox outage resolved after gamers …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Major Xbox outage resolved after gamers were unable to log in and play games.",
+        "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+      ],
+      "vocab": [
+        {
+          "w": "resolved",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investigating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "working",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "possible",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "FTC sues Roblox and its CEO for 'empty p…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "FTC sues Roblox and its CEO for 'empty promises' over child safety claims.",
+        "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+      ],
+      "vocab": [
+        {
+          "w": "promises'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "federal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accusing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "platform",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "prioritising",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revenue",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
       "title": "US passes bill to ban prediction market …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +157,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-5",
       "title": "OpenAI shuts down AI model after it crea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +198,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-6",
       "title": "Microsoft boss calls out 'ever-increasin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-7",
       "title": "China vows measures against US laws to r…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-8",
       "title": "I asked an AI bot to make my phone calls…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -198,7 +309,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-9",
       "title": "His stunning exam results sparked suspic…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +350,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-10",
       "title": "007 will return - James Bond game sequel…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -268,7 +379,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-11",
       "title": "We have never seen this many cyber-attac…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -310,7 +421,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-12",
       "title": "Meta loses legal challenge against Ofcom…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -348,121 +459,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Anthropic unveils hundreds of potential …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic unveils hundreds of potential biological AI discoveries.",
-        "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "anthropic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unveils",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hundreds",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biological",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discoveries",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Crypto thefts soar past $9bn to new high…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Crypto thefts soar past $9bn to new high, researchers say.",
-        "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange."
-      ],
-      "vocab": [
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unprecedented",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "binance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchange",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Amazon versus Walmart – the race for fas…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Amazon versus Walmart – the race for faster delivery.",
-        "The two retail giants are investing billions of dollars in speeding up delivery."
-      ],
-      "vocab": [
-        {
-          "w": "walmart",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "delivery",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dollars",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "speeding",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
