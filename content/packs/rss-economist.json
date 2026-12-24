@@ -1,11 +1,213 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-23",
+  "name": "The Economist · Latest · 2026-12-24",
   "type": "passage",
-  "generatedAt": "2026-12-23T07:24:53.424Z",
+  "generatedAt": "2026-12-24T07:32:11.095Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "How Iraq’s new strongman is gaining from…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
+      "sentences": [
+        "Donald Trump is puffing up the prime minister.",
+        "Iran wants to puncture his clout"
+      ],
+      "vocab": [
+        {
+          "w": "puffing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "minister",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "puncture",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "The six best Clint Eastwood films",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films",
+      "sentences": [
+        "The six best Clint Eastwood films.",
+        "Appreciating the career of a Western icon"
+      ],
+      "vocab": [
+        {
+          "w": "eastwood",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appreciating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "western",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Think like a chess pro: a highlight from…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/23/think-like-a-chess-pro-a-highlight-from-2026",
+      "sentences": [
+        "Our podcast on science and technology.",
+        "This week, we revisit an eye-opening game with grandmaster Jennifer Shahade"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "science",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revisit",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eye-opening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grandmaster",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/23/think-like-a-chess-pro-a-highlight-from-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Who was the best CEO of 2026?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+      "sentences": [
+        "Who was the best CEO of 2026?.",
+        "We assess the world’s top-performing chief executives"
+      ],
+      "vocab": [
+        {
+          "w": "top-performing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "executives",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Curtain call: our obituaries of 2026",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/23/curtain-call-our-obituaries-of-2026",
+      "sentences": [
+        "Curtain call: our obituaries of 2026.",
+        "A special episode of the daily podcast recounting the lives of notable figures who died this year"
+      ],
+      "vocab": [
+        {
+          "w": "curtain",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "obituaries",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "special",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "episode",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "recounting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/23/curtain-call-our-obituaries-of-2026",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "When Christmas leftovers turn risky",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/23/when-christmas-leftovers-turn-risky",
+      "sentences": [
+        "When Christmas leftovers turn risky.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leftovers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/23/when-christmas-leftovers-turn-risky",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
       "title": "Off the Charts newsletter: The year in e…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -14,7 +216,7 @@
       "intro": "原文：https://www.economist.com/graphic-detail/2026/12/22/off-the-charts-newsletter-the-year-in-eight-charts",
       "sentences": [
         "Off the Charts newsletter: The year in eight charts.",
-        "Alex Selby-Boothroyd, head of data journalism, on The Economist‘s most striking charts in 2026"
+        "Alex Selby-Boothroyd, head of data journalism, on our most striking charts of 2026"
       ],
       "vocab": [
         {
@@ -30,10 +232,6 @@
           "cn": "（查词典）"
         },
         {
-          "w": "economist",
-          "cn": "（查词典）"
-        },
-        {
           "w": "striking",
           "cn": "（查词典）"
         }
@@ -42,7 +240,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-8",
       "title": "In search of the real Turandot",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +273,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-9",
       "title": "The quirky streamers growing twice as fa…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +314,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-10",
       "title": "Can Britain get ready for war?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -149,7 +347,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-11",
       "title": "How expensive will Christmas be this yea…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -178,7 +376,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-12",
       "title": "Leaf support: books to give us hope",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -204,232 +402,6 @@
         }
       ],
       "link": "https://www.economist.com/podcasts/2026/12/22/leaf-support-books-to-give-us-hope",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "A chance to save Haiti",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/22/a-chance-to-save-haiti",
-      "sentences": [
-        "A chance to save Haiti.",
-        "A handpicked article read aloud from the latest issue of The Economist"
-      ],
-      "vocab": [
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/22/a-chance-to-save-haiti",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Hizbullah is challenging Lebanon’s gover…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/21/hizbullah-is-challenging-lebanons-government",
-      "sentences": [
-        "Hizbullah is challenging Lebanon’s government.",
-        "Meanwhile the UN’s much-maligned peacekeepers are leaving."
-      ],
-      "vocab": [
-        {
-          "w": "hizbullah",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "challenging",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lebanon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "meanwhile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "much-maligned",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/21/hizbullah-is-challenging-lebanons-government",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "El Boletín newsletter: Festive tradition…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/12/21/el-boletin-newsletter-festive-traditions-from-latin-america",
-      "sentences": [
-        "El Boletín newsletter: Festive traditions from Latin America.",
-        "Our correspondents look at seasonal celebrations in Uruguay, Mexico, Brazil and Colombia"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "traditions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "correspondents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "seasonal",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/12/21/el-boletin-newsletter-festive-traditions-from-latin-america",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "The War Room newsletter: Your questions …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
-      "sentences": [
-        "The War Room newsletter: Your questions answered.",
-        "Alex Turner, our defence editor, responds to readers in the final edition of 2026"
-      ],
-      "vocab": [
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "answered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defence",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "responds",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "readers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/12/21/the-war-room-newsletter-your-questions-answered",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Bartleby newsletter: My books of the yea…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
-      "sentences": [
-        "Bartleby newsletter: My books of the year.",
-        "Andrew Palmer, our Bartleby columnist, picks his favourites and names the most disappointing"
-      ],
-      "vocab": [
-        {
-          "w": "bartleby",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "newsletter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "columnist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "favourites",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disappointing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "How private credit toughed out its annus…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-      "sentences": [
-        "How private credit toughed out its annus horribilis.",
-        "Rising defaults threaten a sequel"
-      ],
-      "vocab": [
-        {
-          "w": "private",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "toughed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "horribilis",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defaults",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threaten",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
       "audio": ""
     }
   ]

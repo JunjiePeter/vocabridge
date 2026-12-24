@@ -1,11 +1,134 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-23",
+  "name": "BBC News · Technology · 2026-12-24",
   "type": "passage",
-  "generatedAt": "2026-12-23T07:24:53.244Z",
+  "generatedAt": "2026-12-24T07:32:10.913Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Musk's SpaceX says it restricted Starlin…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ],
+      "vocab": [
+        {
+          "w": "restricted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starlink",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "statement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justified",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Anthropic's internal AI agents could che…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic's internal AI agents could cheat safety controls, report says.",
+        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "anthropic's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "internal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "independent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Why new US chip controls will be all but…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why new US chip controls will be all but impossible to enforce.",
+        "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+      ],
+      "vocab": [
+        {
+          "w": "undermine",
+          "cn": "削弱"
+        },
+        {
+          "w": "restrict",
+          "cn": "限制"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impossible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "enforce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
       "title": "Why TV prices are beating inflation",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +165,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-5",
       "title": "Major Xbox outage resolved after gamers …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -75,7 +198,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-6",
       "title": "FTC sues Roblox and its CEO for 'empty p…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -116,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-7",
       "title": "US passes bill to ban prediction market …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -157,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-8",
       "title": "OpenAI shuts down AI model after it crea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -198,7 +321,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-9",
       "title": "Microsoft boss calls out 'ever-increasin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +362,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-10",
       "title": "China vows measures against US laws to r…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +403,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-11",
       "title": "I asked an AI bot to make my phone calls…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -309,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-12",
       "title": "His stunning exam results sparked suspic…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -347,118 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "007 will return - James Bond game sequel…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "007 will return - James Bond game sequel revealed to be in the works.",
-        "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"."
-      ],
-      "vocab": [
-        {
-          "w": "revealed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "studio's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "continuation",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "We have never seen this many cyber-attac…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "We have never seen this many cyber-attacks.",
-        "This is why they're happening.",
-        "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-      ],
-      "vocab": [
-        {
-          "w": "cyber-attacks",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "they're",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "happening",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explosion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hacking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hitting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Meta loses legal challenge against Ofcom…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meta loses legal challenge against Ofcom's Online Safety Act fines.",
-        "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"."
-      ],
-      "vocab": [
-        {
-          "w": "challenge",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ofcom's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ability",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revenue",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

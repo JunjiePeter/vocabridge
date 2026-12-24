@@ -1,11 +1,55 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-23",
+  "name": "TED Talks · Daily · 2026-12-24",
   "type": "passage",
-  "generatedAt": "2026-12-23T07:24:53.912Z",
+  "generatedAt": "2026-12-24T07:32:11.668Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Is luck random — or can you cultivate it…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/christianbusch",
+      "sentences": [
+        "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design.",
+        "Drawing on more than a decade of scientific research, he explores how people can navigate unpredictability by adopting a serendipity mindset that transforms setbacks into unexpected new beginnings.",
+        "He asks: What if good luck isn't random but can actually be cultivated?",
+        "(This episode originally aired in March 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "angeles",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wildfires",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "destroyed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "neighborhood",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scientist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christian",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/christianbusch",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "The wildlife sanctuary you can visit fro…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +93,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "My $60 million science experiment | Mark…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -94,7 +138,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "4 relationship traps that lead to burnou…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -137,7 +181,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "Sunday Pick: Creative collaboration with…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -180,7 +224,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "The science behind dramatically better c…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -221,48 +265,6 @@
       ],
       "link": "http://go.ted.com/charlesduhigg",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Why your best investment choice is to go…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/emmanuellagarrigue",
-      "sentences": [
-        "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost.",
-        "As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and shows how going green can be better, faster, cheaper and profitable too.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "climate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investor",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emmanuel",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "lagarrigue",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "solving",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "multibillion-dollar",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/emmanuellagarrigue",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3"
     }
   ]
 }

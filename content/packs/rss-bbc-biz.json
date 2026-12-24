@@ -1,11 +1,212 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-23",
+  "name": "BBC News · Business · 2026-12-24",
   "type": "passage",
-  "generatedAt": "2026-12-23T07:24:53.286Z",
+  "generatedAt": "2026-12-24T07:32:10.959Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "US and China agree to extend trade truce…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US and China agree to extend trade truce by six months.",
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      ],
+      "vocab": [
+        {
+          "w": "considers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tighter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "beijing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Pet owners given more information on vet…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Pet owners given more information on vet costs as reforms kick in.",
+        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+      ],
+      "vocab": [
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reforms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "publish",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "treatments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breakdowns",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "South Korea's 'divorce of the century' c…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "South Korea's 'divorce of the century' closes as court confirms $700m settlement.",
+        "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+      ],
+      "vocab": [
+        {
+          "w": "korea's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'divorce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "century'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "confirms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "settlement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "chairman's",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Why new US chip controls will be all but…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why new US chip controls will be all but impossible to enforce.",
+        "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+      ],
+      "vocab": [
+        {
+          "w": "undermine",
+          "cn": "削弱"
+        },
+        {
+          "w": "restrict",
+          "cn": "限制"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "impossible",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "enforce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Anthropic's internal AI agents could che…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Anthropic's internal AI agents could cheat safety controls, report says.",
+        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+      ],
+      "vocab": [
+        {
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "anthropic's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "internal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "independent",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "researchers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
       "title": "'Dunesday' lifts Hollywood box office pa…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +247,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-7",
       "title": "Festive 1p supermarket veg sale causes f…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +284,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-8",
+      "title": "Why TV prices are beating inflation",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why TV prices are beating inflation.",
+        "When most things are getting more expensive, televisions have become better value."
+      ],
+      "vocab": [
+        {
+          "w": "beating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "inflation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expensive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "televisions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "China and EU criticise US move to restri…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +362,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-10",
       "title": "UK government borrows less than expected…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +403,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-11",
       "title": "Roblox sued for 'empty promises' over ch…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -206,44 +444,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Why TV prices are beating inflation",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why TV prices are beating inflation.",
-        "When most things are getting more expensive, televisions have become better value."
-      ],
-      "vocab": [
-        {
-          "w": "beating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expensive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "televisions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-12",
       "title": "'They could end up being your boss': The…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -281,207 +482,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "'I even got into his van': How I spotted…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'I even got into his van': How I spotted the signs of a scam before handing over any cash.",
-        "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
-      ],
-      "vocab": [
-        {
-          "w": "spotted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "handing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "secrets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "listener",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "HMRC denies 'covering up' hack stealing …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "HMRC denies 'covering up' hack stealing 8.5 million people's data.",
-        "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
-      ],
-      "vocab": [
-        {
-          "w": "'covering",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stealing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "people's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jenrick",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "demanded",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "US passes bill to ban prediction market …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US passes bill to ban prediction market bets on death and war.",
-        "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-      ],
-      "vocab": [
-        {
-          "w": "controversial",
-          "cn": "有争议的"
-        },
-        {
-          "w": "prediction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scrutiny",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appeared",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids.",
-        "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
-      ],
-      "vocab": [
-        {
-          "w": "accounts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "billion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deposited",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "special",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Microsoft boss calls out 'ever-increasin…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Microsoft boss calls out 'ever-increasing tax' created by new AI models.",
-        "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
-      ],
-      "vocab": [
-        {
-          "w": "microsoft",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'ever-increasing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "created",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nadella",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "criticised",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ai-focused",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

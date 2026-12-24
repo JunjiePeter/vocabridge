@@ -1,73 +1,24 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-23",
+  "name": "BBC News · Top Stories · 2026-12-24",
   "type": "passage",
-  "generatedAt": "2026-12-23T07:24:53.212Z",
+  "generatedAt": "2026-12-24T07:32:10.896Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Dirty Harry to Million Dollar Baby: Watc…",
+      "title": "Two-day Christmas ceasefire between Ukra…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career.",
-        "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
+        "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.",
+        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
       ],
       "vocab": [
         {
-          "w": "million",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highlights",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eastwood's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hollywood",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "starting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "californian",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Russian air strikes kill at least 10 in …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire.",
-        "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
-      ],
-      "vocab": [
-        {
-          "w": "russian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "strikes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
+          "w": "two-day",
           "cn": "（查词典）"
         },
         {
@@ -79,421 +30,450 @@
           "cn": "（查词典）"
         },
         {
-          "w": "ceasefires",
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bombardment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukrainians",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Drone restrictions introduced at over 15…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Drone restrictions introduced at over 150 UK defence sites.",
+        "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+      ],
+      "vocab": [
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "introduced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "defence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "airspace",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "high-profile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incidents",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Trump confirms deal to sell historic pro…",
+      "title": "Who died in 2026? Notable deaths of the …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump confirms deal to sell historic property near White House to his library foundation.",
-        "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+        "Notable deaths of the year.",
+        "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
       ],
       "vocab": [
         {
-          "w": "confirms",
+          "w": "notable",
           "cn": "（查词典）"
         },
         {
-          "w": "historic",
+          "w": "country",
           "cn": "（查词典）"
         },
         {
-          "w": "property",
+          "w": "superstar",
           "cn": "（查词典）"
         },
         {
-          "w": "library",
+          "w": "british",
           "cn": "（查词典）"
         },
         {
-          "w": "foundation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "critics",
+          "w": "pioneer",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "An uncontacted tribe has emerged from th…",
+      "title": "One in four Church of England senior bis…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "An uncontacted tribe has emerged from the Amazon in Brazil.",
-        "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+        "One in four Church of England senior bishop posts vacant at Christmas.",
+        "The Church is facing accusations that the appointment system is gridlocked by political differences."
       ],
       "vocab": [
         {
-          "w": "uncontacted",
+          "w": "england",
           "cn": "（查词典）"
         },
         {
-          "w": "emerged",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "emergence",
+          "w": "accusations",
           "cn": "（查词典）"
         },
         {
-          "w": "brazil's",
+          "w": "appointment",
           "cn": "（查词典）"
         },
         {
-          "w": "questions",
+          "w": "gridlocked",
           "cn": "（查词典）"
         },
         {
-          "w": "national",
+          "w": "political",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Man's trial gives rare glimpse into Andr…",
+      "title": "Inside King's choice to deliver 'persona…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world.",
-        "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him."
+        "Inside King's choice to deliver 'personal' Christmas message from Highgrove.",
+        "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear."
       ],
       "vocab": [
         {
-          "w": "glimpse",
+          "w": "deliver",
           "cn": "（查词典）"
         },
         {
-          "w": "mountbatten-windsor's",
+          "w": "'personal'",
           "cn": "（查词典）"
         },
         {
-          "w": "mountbatten-windsor",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "-year-old",
+          "w": "message",
           "cn": "（查词典）"
         },
         {
-          "w": "convicted",
+          "w": "highgrove",
           "cn": "（查词典）"
         },
         {
-          "w": "threatening",
+          "w": "contents",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Mistletoe claims world record for its su…",
+      "title": "Final and biggest supermoon of 2026 brig…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Mistletoe claims world record for its super-sized genome.",
-        "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
+        "Final and biggest supermoon of 2026 brightens night sky around the world.",
+        "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
       ],
       "vocab": [
         {
-          "w": "mistletoe",
+          "w": "biggest",
           "cn": "（查词典）"
         },
         {
-          "w": "super-sized",
+          "w": "supermoon",
           "cn": "（查词典）"
         },
         {
-          "w": "european",
+          "w": "brightens",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "december's",
           "cn": "（查词典）"
         },
         {
           "w": "largest",
           "cn": "（查词典）"
-        },
-        {
-          "w": "organism",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sequenced",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "No immediate plan for further military a…",
+      "title": "The complicated politics of Clint Eastwo…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting.",
-        "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+        "The complicated politics of Clint Eastwood.",
+        "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
       ],
       "vocab": [
         {
-          "w": "immediate",
+          "w": "complicated",
           "cn": "（查词典）"
         },
         {
-          "w": "further",
+          "w": "politics",
           "cn": "（查词典）"
         },
-        {
-          "w": "military",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eisenkot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "meeting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "UK renews calls for release of Jimmy Lai…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK renews calls for release of Jimmy Lai following reports of hospitalisation.",
-        "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars."
-      ],
-      "vocab": [
-        {
-          "w": "release",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hospitalisation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "repeatedly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "deteriorating",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "What we know about Ukraine's new ballist…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "What we know about Ukraine's new ballistic missile.",
-        "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-      ],
-      "vocab": [
-        {
-          "w": "ukraine's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ballistic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "missile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "zelensky",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "developed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Girl, 12, finds 700,000-year-old mammoth…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Girl, 12, finds 700,000-year-old mammoth tooth.",
-        "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal."
-      ],
-      "vocab": [
-        {
-          "w": "-year-old",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mammoth",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "university",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confirm",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "discovery",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "Meteor showers and a double rainbow - yo…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Meteor showers and a double rainbow - your most stunning weather photos of 2026.",
-        "Look back at some of the most striking photographs sent in by BBC Weather Watchers."
-      ],
-      "vocab": [
-        {
-          "w": "showers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rainbow",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stunning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weather",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "striking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "photographs",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-12",
-      "title": "Clint Eastwood: The Man With No Name who…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Clint Eastwood: The Man With No Name who became a giant of American cinema.",
-        "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
-      ],
-      "vocab": [
         {
           "w": "eastwood",
           "cn": "（查词典）"
         },
         {
-          "w": "american",
+          "w": "examines",
           "cn": "（查词典）"
         },
         {
-          "w": "revival",
+          "w": "actor's",
           "cn": "（查词典）"
         },
         {
-          "w": "western",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "himself",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "successful",
+          "w": "political",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Musk's SpaceX says it restricted Starlin…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      ],
+      "vocab": [
+        {
+          "w": "restricted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "starlink",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "statement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "justified",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Singapore bus driver 'looking for aliens…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase.",
+        "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+      ],
+      "vocab": [
+        {
+          "w": "singapore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'looking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "aliens'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dramatic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expressway",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vehicles",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Peru landslide death toll jumps as rescu…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Peru landslide death toll jumps as rescue efforts continue.",
+        "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+      ],
+      "vocab": [
+        {
+          "w": "landslide",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "efforts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continue",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "destroyed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "kilometres",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "highway",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "US and China agree to extend trade truce…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US and China agree to extend trade truce by six months.",
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      ],
+      "vocab": [
+        {
+          "w": "considers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tighter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "beijing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Farage taxes not being investigated by H…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Farage taxes not being investigated by HMRC, Reform UK says.",
+        "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
+      ],
+      "vocab": [
+        {
+          "w": "investigated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clarification",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interviewer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "authorities",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
