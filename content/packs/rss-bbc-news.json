@@ -1,24 +1,36 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-24",
+  "name": "BBC News · Top Stories · 2026-12-25",
   "type": "passage",
-  "generatedAt": "2026-12-24T07:32:10.896Z",
+  "generatedAt": "2026-12-25T07:46:19.018Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Two-day Christmas ceasefire between Ukra…",
+      "title": "Pope prays for 'peace of Christmas' as U…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.",
-        "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+        "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.",
+        "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
       ],
       "vocab": [
         {
-          "w": "two-day",
+          "w": "christmas'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pontiff's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
           "cn": "（查词典）"
         },
         {
@@ -28,79 +40,219 @@
         {
           "w": "ceasefire",
           "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bombardment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukrainians",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Drone restrictions introduced at over 15…",
+      "title": "'We're on constant combat alert': Unease…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Drone restrictions introduced at over 150 UK defence sites.",
-        "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+        "'We're on constant combat alert': Unease near front line as ceasefire begins.",
+        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
       ],
       "vocab": [
         {
-          "w": "restrictions",
+          "w": "constant",
           "cn": "（查词典）"
         },
         {
-          "w": "introduced",
+          "w": "ceasefire",
           "cn": "（查词典）"
         },
         {
-          "w": "defence",
+          "w": "hesitate",
           "cn": "（查词典）"
         },
         {
-          "w": "airspace",
+          "w": "russian",
           "cn": "（查词典）"
         },
         {
-          "w": "high-profile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incidents",
+          "w": "preparing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Who died in 2026? Notable deaths of the …",
+      "title": "Royal Family to attend traditional servi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Notable deaths of the year.",
-        "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
+        "Royal Family to attend traditional service at Sandringham.",
+        "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate."
       ],
       "vocab": [
         {
-          "w": "notable",
+          "w": "traditional",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "service",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sandringham",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "norfolk",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-4",
+      "title": "'Best Christmas present': Stepson visits…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling.",
+        "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "present'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stepson",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ranulph",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fiennes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "millington-cotes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-5",
+      "title": "Why the world's seemingly unshakeable po…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why the world's seemingly unshakeable powers may be more fragile than they look.",
+        "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
+      ],
+      "vocab": [
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "seemingly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unshakeable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "fragile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "quickly",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "affairs",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "Storms bring flight chaos and flood warn…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Storms bring flight chaos and flood warnings to US.",
+        "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+      ],
+      "vocab": [
+        {
+          "w": "warnings",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alongside",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disruption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "coastal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "connecticut",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "What it's like to work the Christmas shi…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "What it's like to work the Christmas shift - by those on the NHS front line.",
+        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      ],
+      "vocab": [
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "professionals",
           "cn": "（查词典）"
         },
         {
@@ -108,372 +260,197 @@
           "cn": "（查词典）"
         },
         {
-          "w": "superstar",
+          "w": "working",
           "cn": "（查词典）"
         },
         {
-          "w": "british",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pioneer",
+          "w": "patients",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-4",
-      "title": "One in four Church of England senior bis…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "One in four Church of England senior bishop posts vacant at Christmas.",
-        "The Church is facing accusations that the appointment system is gridlocked by political differences."
-      ],
-      "vocab": [
-        {
-          "w": "england",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accusations",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appointment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gridlocked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "political",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-5",
-      "title": "Inside King's choice to deliver 'persona…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Inside King's choice to deliver 'personal' Christmas message from Highgrove.",
-        "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear."
-      ],
-      "vocab": [
-        {
-          "w": "deliver",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'personal'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "message",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highgrove",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "contents",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "Final and biggest supermoon of 2026 brig…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Final and biggest supermoon of 2026 brightens night sky around the world.",
-        "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
-      ],
-      "vocab": [
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermoon",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "brightens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "december's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "largest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "The complicated politics of Clint Eastwo…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "The complicated politics of Clint Eastwood.",
-        "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
-      ],
-      "vocab": [
-        {
-          "w": "complicated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eastwood",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "examines",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "actor's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "political",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Musk's SpaceX says it restricted Starlin…",
+      "title": "Quiz of the Year 2026, Part 1: Why did t…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
-        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?.",
+        "How much attention did you pay to what happened in the world between January and March 2026?"
       ],
       "vocab": [
         {
-          "w": "restricted",
+          "w": "mid-fight",
           "cn": "（查词典）"
         },
         {
-          "w": "starlink",
+          "w": "attention",
           "cn": "（查词典）"
         },
         {
-          "w": "ukraine",
+          "w": "happened",
           "cn": "（查词典）"
         },
         {
-          "w": "statement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justified",
+          "w": "january",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Singapore bus driver 'looking for aliens…",
+      "title": "How do I see a doctor at Christmas and w…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase.",
-        "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+        "How do I see a doctor at Christmas and which shops are open Boxing Day?",
+        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
       ],
       "vocab": [
         {
-          "w": "singapore",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "'looking",
+          "w": "supermarkets",
           "cn": "（查词典）"
         },
         {
-          "w": "aliens'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dramatic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expressway",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vehicles",
+          "w": "dentists",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Peru landslide death toll jumps as rescu…",
+      "title": "As Bangladesh's ousted leader says she'l…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Peru landslide death toll jumps as rescue efforts continue.",
-        "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock."
+        "As Bangladesh's ousted leader says she'll return any minute, people fear violence.",
+        "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
       ],
       "vocab": [
         {
-          "w": "landslide",
+          "w": "bangladesh's",
           "cn": "（查词典）"
         },
         {
-          "w": "efforts",
+          "w": "violence",
           "cn": "（查词典）"
         },
         {
-          "w": "continue",
+          "w": "insists",
           "cn": "（查词典）"
         },
         {
-          "w": "destroyed",
+          "w": "sentenced",
           "cn": "（查词典）"
         },
         {
-          "w": "kilometres",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "highway",
+          "w": "humanity",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "US and China agree to extend trade truce…",
+      "title": "A huge dinner, secret Santa and... pengu…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US and China agree to extend trade truce by six months.",
-        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+        "A huge dinner, secret Santa and...",
+        "penguins: How I'm spending Christmas in Antarctica.",
+        "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica."
       ],
       "vocab": [
         {
-          "w": "considers",
+          "w": "penguins",
           "cn": "（查词典）"
         },
         {
-          "w": "tighter",
+          "w": "spending",
           "cn": "（查词典）"
         },
         {
-          "w": "restrictions",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "criticised",
+          "w": "antarctica",
           "cn": "（查词典）"
         },
         {
-          "w": "beijing",
+          "w": "rothera",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "research",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Farage taxes not being investigated by H…",
+      "title": "Steve Rosenberg performs Austrian Christ…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Farage taxes not being investigated by HMRC, Reform UK says.",
-        "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
+        "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins.",
+        "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins"
       ],
       "vocab": [
         {
-          "w": "investigated",
+          "w": "rosenberg",
           "cn": "（查词典）"
         },
         {
-          "w": "clarification",
+          "w": "performs",
           "cn": "（查词典）"
         },
         {
-          "w": "interviewer",
+          "w": "austrian",
           "cn": "（查词典）"
         },
         {
-          "w": "authorities",
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "jenkins",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cellist",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

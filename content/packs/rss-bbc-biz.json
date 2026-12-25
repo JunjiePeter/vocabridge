@@ -1,11 +1,93 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-24",
+  "name": "BBC News · Business · 2026-12-25",
   "type": "passage",
-  "generatedAt": "2026-12-24T07:32:10.959Z",
+  "generatedAt": "2026-12-25T07:46:19.053Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Tobacco giant Imperial Brands set to lea…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover.",
+        "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+      ],
+      "vocab": [
+        {
+          "w": "tobacco",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "imperial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "takeover",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "davidoff",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cigarettes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Sale of Meta smart glasses banned in Net…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Sale of Meta smart glasses banned in Netherlands.",
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ],
+      "vocab": [
+        {
+          "w": "glasses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netherlands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incorrect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assessment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "products",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
       "title": "US and China agree to extend trade truce…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +124,89 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-4",
+      "title": "Demand for cash jumps in Canada after cy…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Demand for cash jumps in Canada after cyber-attack warning.",
+        "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+      ],
+      "vocab": [
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "canadians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reported",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "withdrawing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Giant airship company goes into administ…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Giant airship company goes into administration.",
+        "The company says it has been unable to secure the necessary funding to take it into production."
+      ],
+      "vocab": [
+        {
+          "w": "airship",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "necessary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "funding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "production",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
       "title": "Pet owners given more information on vet…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +247,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-7",
       "title": "South Korea's 'divorce of the century' c…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +288,44 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-8",
+      "title": "Festive 1p supermarket veg sale causes f…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Festive 1p supermarket veg sale causes farmer fury.",
+        "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
+      ],
+      "vocab": [
+        {
+          "w": "festive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "farmers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vegetable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "struggle",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +366,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-10",
       "title": "Anthropic's internal AI agents could che…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -206,7 +407,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-11",
       "title": "'Dunesday' lifts Hollywood box office pa…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -247,44 +448,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
-      "title": "Festive 1p supermarket veg sale causes f…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Festive 1p supermarket veg sale causes farmer fury.",
-        "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
-      ],
-      "vocab": [
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "farmers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vegetable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-12",
       "title": "Why TV prices are beating inflation",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -318,170 +482,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "China and EU criticise US move to restri…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "China and EU criticise US move to restrict AI chip exports.",
-        "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-      ],
-      "vocab": [
-        {
-          "w": "restrict",
-          "cn": "限制"
-        },
-        {
-          "w": "criticise",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beijing's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "commerce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ministry",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "UK government borrows less than expected…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK government borrows less than expected in November.",
-        "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-      ],
-      "vocab": [
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "borrows",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "november",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "official",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "borrowed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Roblox sued for 'empty promises' over ch…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Roblox sued for 'empty promises' over child safety.",
-        "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
-      ],
-      "vocab": [
-        {
-          "w": "promises'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "federal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accusing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platform",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "prioritising",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "revenue",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "'They could end up being your boss': The…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'They could end up being your boss': The risks and rewards of workplace romances.",
-        "Many relationships start at work, despite there being a host of emotional and professional risks."
-      ],
-      "vocab": [
-        {
-          "w": "rewards",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "workplace",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "romances",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relationships",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emotional",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

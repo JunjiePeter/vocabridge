@@ -1,19 +1,60 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-24",
+  "name": "BBC News · Technology · 2026-12-25",
   "type": "passage",
-  "generatedAt": "2026-12-24T07:32:10.913Z",
+  "generatedAt": "2026-12-25T07:46:19.027Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
-      "title": "Musk's SpaceX says it restricted Starlin…",
+      "title": "Sale of Meta smart glasses banned in Net…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Sale of Meta smart glasses banned in Netherlands.",
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ],
+      "vocab": [
+        {
+          "w": "glasses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netherlands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incorrect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assessment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "products",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Musk's SpaceX says it restricted satelli…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "科技",
       "intro": "原文：https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use.",
+        "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare.",
         "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
       ],
       "vocab": [
@@ -22,11 +63,15 @@
           "cn": "（查词典）"
         },
         {
-          "w": "starlink",
+          "w": "satellite",
           "cn": "（查词典）"
         },
         {
           "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warfare",
           "cn": "（查词典）"
         },
         {
@@ -36,17 +81,13 @@
         {
           "w": "company",
           "cn": "（查词典）"
-        },
-        {
-          "w": "justified",
-          "cn": "（查词典）"
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-3",
       "title": "Anthropic's internal AI agents could che…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +128,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-4",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +169,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-5",
       "title": "Why TV prices are beating inflation",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -165,7 +206,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-6",
       "title": "Major Xbox outage resolved after gamers …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -198,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-7",
       "title": "FTC sues Roblox and its CEO for 'empty p…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-8",
       "title": "US passes bill to ban prediction market …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +321,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-9",
       "title": "OpenAI shuts down AI model after it crea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -321,7 +362,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-10",
       "title": "Microsoft boss calls out 'ever-increasin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -362,7 +403,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-11",
       "title": "China vows measures against US laws to r…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -403,7 +444,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-11",
+      "id": "rss-bbc-tech-12",
       "title": "I asked an AI bot to make my phone calls…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -429,47 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "His stunning exam results sparked suspic…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "His stunning exam results sparked suspicions of AI cheating - then he was found dead.",
-        "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
-      ],
-      "vocab": [
-        {
-          "w": "stunning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "results",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sparked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suspicions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cheating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "jin-woo's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
