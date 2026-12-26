@@ -1,11 +1,44 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-25",
+  "name": "BBC News · Business · 2026-12-26",
   "type": "passage",
-  "generatedAt": "2026-12-25T07:46:19.053Z",
+  "generatedAt": "2026-12-26T07:27:05.848Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "China warns of global economic chaos ove…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "China warns of global economic chaos over US chip law.",
+        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "economic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "acknowledged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "large-scale",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
       "title": "Tobacco giant Imperial Brands set to lea…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +79,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-3",
       "title": "Sale of Meta smart glasses banned in Net…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +120,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-4",
       "title": "US and China agree to extend trade truce…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +157,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-5",
       "title": "Demand for cash jumps in Canada after cy…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -162,47 +195,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
-      "title": "Giant airship company goes into administ…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Giant airship company goes into administration.",
-        "The company says it has been unable to secure the necessary funding to take it into production."
-      ],
-      "vocab": [
-        {
-          "w": "airship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "necessary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "funding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "production",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -289,6 +281,47 @@
     },
     {
       "id": "rss-bbc-biz-8",
+      "title": "Giant airship company goes into administ…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Giant airship company goes into administration.",
+        "The company says it has been unable to secure the necessary funding to take it into production."
+      ],
+      "vocab": [
+        {
+          "w": "airship",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "necessary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "funding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "production",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Festive 1p supermarket veg sale causes f…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -325,7 +358,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
+      "id": "rss-bbc-biz-10",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -366,7 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-10",
+      "id": "rss-bbc-biz-11",
       "title": "Anthropic's internal AI agents could che…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -407,7 +440,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-11",
+      "id": "rss-bbc-biz-12",
       "title": "'Dunesday' lifts Hollywood box office pa…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -445,43 +478,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Why TV prices are beating inflation",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why TV prices are beating inflation.",
-        "When most things are getting more expensive, televisions have become better value."
-      ],
-      "vocab": [
-        {
-          "w": "beating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expensive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "televisions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

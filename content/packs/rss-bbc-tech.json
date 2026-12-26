@@ -1,11 +1,85 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-25",
+  "name": "BBC News · Technology · 2026-12-26",
   "type": "passage",
-  "generatedAt": "2026-12-25T07:46:19.027Z",
+  "generatedAt": "2026-12-26T07:27:05.829Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "German voice actors who fear being dubbe…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "German voice actors who fear being dubbed out of existence by AI.",
+        "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI."
+      ],
+      "vocab": [
+        {
+          "w": "existence",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hundreds",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dubbing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "objected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "contract",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eventually",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "China warns of global economic chaos ove…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "China warns of global economic chaos over US chip law.",
+        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "economic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "acknowledged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "large-scale",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
       "title": "Sale of Meta smart glasses banned in Net…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +120,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-4",
       "title": "Musk's SpaceX says it restricted satelli…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +161,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-5",
       "title": "Anthropic's internal AI agents could che…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +202,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-6",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -169,7 +243,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-7",
       "title": "Why TV prices are beating inflation",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -206,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-8",
       "title": "Major Xbox outage resolved after gamers …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -239,7 +313,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-9",
       "title": "FTC sues Roblox and its CEO for 'empty p…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -280,7 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-10",
       "title": "US passes bill to ban prediction market …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -321,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-11",
       "title": "OpenAI shuts down AI model after it crea…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -362,7 +436,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-12",
       "title": "Microsoft boss calls out 'ever-increasin…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -400,76 +474,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "China vows measures against US laws to r…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "China vows measures against US laws to restrict AI chip exports.",
-        "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-      ],
-      "vocab": [
-        {
-          "w": "restrict",
-          "cn": "限制"
-        },
-        {
-          "w": "measures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nvidia's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "grilled",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "congress",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "I asked an AI bot to make my phone calls…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "I asked an AI bot to make my phone calls.",
-        "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
-      ],
-      "vocab": [
-        {
-          "w": "millions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "there's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

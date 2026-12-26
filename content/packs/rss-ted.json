@@ -1,11 +1,56 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-25",
+  "name": "TED Talks · Daily · 2026-12-26",
   "type": "passage",
-  "generatedAt": "2026-12-25T07:46:19.674Z",
+  "generatedAt": "2026-12-26T07:27:06.490Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "You know this song (but the orchestra do…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/allyouneedislove",
+      "sentences": [
+        "Jacob Collier walks onstage to conduct an orchestra ...",
+        "but none of the musicians know what song they're about to play.",
+        "In a joyful experiment in live music-making, Collier pieces together an iconic song with the VSO School of Music Orchestra (and a little help from the audience in the TED Theater).",
+        "Turns out, all you need is some improvisational magic.",
+        "(This episode originally aired in June 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "collier",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "onstage",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conduct",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "orchestra",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "musicians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "they're",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/allyouneedislove",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Is luck random — or can you cultivate it…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +94,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "The wildlife sanctuary you can visit fro…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -93,7 +138,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "My $60 million science experiment | Mark…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -138,7 +183,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "4 relationship traps that lead to burnou…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -181,7 +226,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Sunday Pick: Creative collaboration with…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -222,49 +267,6 @@
       ],
       "link": "http://ted.com/podcasts",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The science behind dramatically better c…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/charlesduhigg",
-      "sentences": [
-        "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg.",
-        "He explores research-backed tools to have more meaningful conversations, sharing a simple yet powerful approach to transform how you communicate.",
-        "This episode originally aired in 2025.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "connecting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "talking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "journalist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "charles",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explores",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/charlesduhigg",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3"
     }
   ]
 }

@@ -1,11 +1,32 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-25",
+  "name": "The Economist · Latest · 2026-12-26",
   "type": "passage",
-  "generatedAt": "2026-12-25T07:46:19.132Z",
+  "generatedAt": "2026-12-26T07:27:05.965Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "How fast do you lose fitness?",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+      "sentences": [
+        "How fast do you lose fitness?.",
+        "Gym rats seem to have it better than cardio nuts"
+      ],
+      "vocab": [
+        {
+          "w": "fitness",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
       "title": "Another Money Talks Christmas quiz",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +63,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-3",
       "title": "China has an anaconda strategy for unify…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -83,7 +104,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-4",
       "title": "Cartoon: Silent night?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -103,7 +124,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-5",
       "title": "Quizmas cheer: our annual showdown retur…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -144,7 +165,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-6",
       "title": "Why China loves “Turandot”, an opera tha…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -173,7 +194,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-7",
       "title": "Harry Potter and the economist's nightma…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -206,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-8",
       "title": "Why Britons pull Christmas crackers",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -247,7 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-9",
       "title": "How Iraq’s new strongman is gaining from…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -276,7 +297,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-9",
+      "id": "rss-economist-10",
       "title": "The six best Clint Eastwood films",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -305,7 +326,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-10",
+      "id": "rss-economist-11",
       "title": "Think like a chess pro: a highlight from…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -346,7 +367,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-11",
+      "id": "rss-economist-12",
       "title": "Who was the best CEO of 2026?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -368,47 +389,6 @@
         }
       ],
       "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Curtain call: our obituaries of 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/23/curtain-call-our-obituaries-of-2026",
-      "sentences": [
-        "Curtain call: our obituaries of 2026.",
-        "A special episode of the daily podcast recounting the lives of notable figures who died this year"
-      ],
-      "vocab": [
-        {
-          "w": "curtain",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "obituaries",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "special",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episode",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recounting",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/23/curtain-call-our-obituaries-of-2026",
       "audio": ""
     }
   ]

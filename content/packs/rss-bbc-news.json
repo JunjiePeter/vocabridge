@@ -1,36 +1,24 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-25",
+  "name": "BBC News · Top Stories · 2026-12-26",
   "type": "passage",
-  "generatedAt": "2026-12-25T07:46:19.018Z",
+  "generatedAt": "2026-12-26T07:27:05.775Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Pope prays for 'peace of Christmas' as U…",
+      "title": "Russia strikes leave much of Kyiv withou…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.",
-        "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+        "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor.",
+        "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
       ],
       "vocab": [
         {
-          "w": "christmas'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pontiff's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
+          "w": "strikes",
           "cn": "（查词典）"
         },
         {
@@ -38,256 +26,276 @@
           "cn": "（查词典）"
         },
         {
-          "w": "ceasefire",
+          "w": "reported",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "injured",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eastern",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "'We're on constant combat alert': Unease…",
+      "title": "Unlicensed betting sponsors to be banned…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'We're on constant combat alert': Unease near front line as ceasefire begins.",
-        "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+        "Unlicensed betting sponsors to be banned from Premier League.",
+        "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
       ],
       "vocab": [
         {
-          "w": "constant",
+          "w": "unlicensed",
           "cn": "（查词典）"
         },
         {
-          "w": "ceasefire",
+          "w": "betting",
           "cn": "（查词典）"
         },
         {
-          "w": "hesitate",
+          "w": "sponsors",
           "cn": "（查词典）"
         },
         {
-          "w": "russian",
+          "w": "premier",
           "cn": "（查词典）"
         },
         {
-          "w": "preparing",
+          "w": "gambling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "licensed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Royal Family to attend traditional servi…",
+      "title": "Harry Potter fans and critics give their…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Royal Family to attend traditional service at Sandringham.",
-        "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate."
+        "Harry Potter fans and critics give their verdicts on new TV show.",
+        "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
       ],
       "vocab": [
         {
-          "w": "traditional",
+          "w": "critics",
           "cn": "（查词典）"
         },
         {
-          "w": "service",
+          "w": "verdicts",
           "cn": "（查词典）"
         },
         {
-          "w": "sandringham",
+          "w": "waiting",
           "cn": "（查词典）"
         },
         {
-          "w": "norfolk",
+          "w": "episodes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "finally",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "'Best Christmas present': Stepson visits…",
+      "title": "Bruce Willis' wife calls for US dementia…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling.",
-        "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+        "Bruce Willis' wife calls for US dementia registry.",
+        "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
       ],
       "vocab": [
         {
-          "w": "christmas",
+          "w": "willis'",
           "cn": "（查词典）"
         },
         {
-          "w": "present'",
+          "w": "dementia",
           "cn": "（查词典）"
         },
         {
-          "w": "stepson",
+          "w": "registry",
           "cn": "（查词典）"
         },
         {
-          "w": "ranulph",
+          "w": "increase",
           "cn": "（查词典）"
         },
         {
-          "w": "fiennes",
+          "w": "research",
           "cn": "（查词典）"
         },
         {
-          "w": "millington-cotes",
+          "w": "condition",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Why the world's seemingly unshakeable po…",
+      "title": "Japan's defence minister admits communic…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Why the world's seemingly unshakeable powers may be more fragile than they look.",
-        "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
+        "Japan's defence minister admits communication failures in soldier's death.",
+        "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
       ],
       "vocab": [
         {
-          "w": "world's",
+          "w": "japan's",
           "cn": "（查词典）"
         },
         {
-          "w": "seemingly",
+          "w": "defence",
           "cn": "（查词典）"
         },
         {
-          "w": "unshakeable",
+          "w": "minister",
           "cn": "（查词典）"
         },
         {
-          "w": "fragile",
+          "w": "communication",
           "cn": "（查词典）"
         },
         {
-          "w": "quickly",
+          "w": "failures",
           "cn": "（查词典）"
         },
         {
-          "w": "affairs",
+          "w": "soldier's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Storms bring flight chaos and flood warn…",
+      "title": "Rescuers search for survivors after dead…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Storms bring flight chaos and flood warnings to US.",
-        "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+        "Rescuers search for survivors after deadly Ecuador landslides.",
+        "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
       ],
       "vocab": [
         {
-          "w": "warnings",
+          "w": "rescuers",
           "cn": "（查词典）"
         },
         {
-          "w": "alongside",
+          "w": "survivors",
           "cn": "（查词典）"
         },
         {
-          "w": "disruption",
+          "w": "ecuador",
           "cn": "（查词典）"
         },
         {
-          "w": "coastal",
+          "w": "landslides",
           "cn": "（查词典）"
         },
         {
-          "w": "connecticut",
+          "w": "esmeraldas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "province",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "What it's like to work the Christmas shi…",
+      "title": "UK player wins EuroMillions £44.8m Chris…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "What it's like to work the Christmas shift - by those on the NHS front line.",
-        "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+        "UK player wins EuroMillions £44.8m Christmas Day jackpot.",
+        "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year."
       ],
       "vocab": [
+        {
+          "w": "euromillions",
+          "cn": "（查词典）"
+        },
         {
           "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "professionals",
+          "w": "jackpot",
           "cn": "（查词典）"
         },
         {
-          "w": "country",
+          "w": "becomes",
           "cn": "（查词典）"
         },
         {
-          "w": "working",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "patients",
+          "w": "british",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Quiz of the Year 2026, Part 1: Why did t…",
+      "title": "Quiz of the Year 2026, Part 2: Who was t…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?.",
-        "How much attention did you pay to what happened in the world between January and March 2026?"
+        "How much attention did you pay to what happened in the world between April and June?",
+        "Part 2 of our Quiz of the Year."
       ],
       "vocab": [
-        {
-          "w": "mid-fight",
-          "cn": "（查词典）"
-        },
         {
           "w": "attention",
           "cn": "（查词典）"
@@ -295,162 +303,170 @@
         {
           "w": "happened",
           "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "How do I see a doctor at Christmas and w…",
+      "title": "Squeezable, stretchable… and hard to get…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How do I see a doctor at Christmas and which shops are open Boxing Day?",
-        "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+        "Squeezable, stretchable… and hard to get hold of - the year of the squishy.",
+        "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them."
       ],
       "vocab": [
         {
-          "w": "christmas",
+          "w": "squeezable",
           "cn": "（查词典）"
         },
         {
-          "w": "supermarkets",
+          "w": "stretchable",
           "cn": "（查词典）"
         },
         {
-          "w": "dentists",
+          "w": "squishy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "squishies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "children",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "As Bangladesh's ousted leader says she'l…",
+      "title": "Canada's bet to make Niagara Falls the L…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "As Bangladesh's ousted leader says she'll return any minute, people fear violence.",
-        "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+        "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds.",
+        "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?"
       ],
       "vocab": [
         {
-          "w": "bangladesh's",
+          "w": "canada's",
           "cn": "（查词典）"
         },
         {
-          "w": "violence",
+          "w": "niagara",
           "cn": "（查词典）"
         },
         {
-          "w": "insists",
+          "w": "canadian",
           "cn": "（查词典）"
         },
         {
-          "w": "sentenced",
+          "w": "province",
           "cn": "（查词典）"
         },
         {
-          "w": "humanity",
+          "w": "ontario",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tourists",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "A huge dinner, secret Santa and... pengu…",
+      "title": "The ice swimmer who lost her tolerance t…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "A huge dinner, secret Santa and...",
-        "penguins: How I'm spending Christmas in Antarctica.",
-        "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica."
+        "The ice swimmer who lost her tolerance to cold...",
+        "and then found it again.",
+        "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum."
       ],
       "vocab": [
         {
-          "w": "penguins",
+          "w": "swimmer",
           "cn": "（查词典）"
         },
         {
-          "w": "spending",
+          "w": "tolerance",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "goodridge's",
           "cn": "（查词典）"
         },
         {
-          "w": "antarctica",
+          "w": "swimming",
           "cn": "（查词典）"
         },
         {
-          "w": "rothera",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "research",
+          "w": "changed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "Steve Rosenberg performs Austrian Christ…",
+      "title": "At least 14 elderly killed in retirement…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins.",
-        "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins"
+        "At least 14 elderly killed in retirement home fire in southern Brazil.",
+        "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
       ],
       "vocab": [
         {
-          "w": "rosenberg",
+          "w": "elderly",
           "cn": "（查词典）"
         },
         {
-          "w": "performs",
+          "w": "retirement",
           "cn": "（查词典）"
         },
         {
-          "w": "austrian",
+          "w": "southern",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "rescued",
           "cn": "（查词典）"
         },
         {
-          "w": "jenkins",
+          "w": "facility",
           "cn": "（查词典）"
         },
         {
-          "w": "cellist",
+          "w": "catarina",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
