@@ -1,11 +1,55 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-26",
+  "name": "TED Talks · Daily · 2026-12-27",
   "type": "passage",
-  "generatedAt": "2026-12-26T07:27:06.490Z",
+  "generatedAt": "2026-12-27T07:25:51.983Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The award for best comedy wildlife photo…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/tomsullam",
+      "sentences": [
+        "Where's the best free comedy show in town?",
+        "Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature.",
+        "A joyful case for caring about what we're at risk of losing.",
+        "(This episode originally aired in March 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "where's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cofounder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wildlife",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "photography",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hilarious",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dissolve",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/tomsullam",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "You know this song (but the orchestra do…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -50,7 +94,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Is luck random — or can you cultivate it…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -94,7 +138,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "The wildlife sanctuary you can visit fro…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -138,7 +182,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "My $60 million science experiment | Mark…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -183,7 +227,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "4 relationship traps that lead to burnou…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -224,49 +268,6 @@
       ],
       "link": "http://go.ted.com/ericquintane",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "Sunday Pick: Creative collaboration with…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://ted.com/podcasts",
-      "sentences": [
-        "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married.",
-        "In this episode, Adam sits down with the dynamic duo at the World Economic Forum in Davos to discuss the lessons they’ve learned from watching each other live and work.",
-        "Suleika gives advice on overcoming writer’s block, Jon reframes music as a restorative practice, and Adam challenges each of them to describe the other’s creative process.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "grammy-winning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "musician",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "batiste",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "emmy-winning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "suleika",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "creative",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://ted.com/podcasts",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3"
     }
   ]
 }

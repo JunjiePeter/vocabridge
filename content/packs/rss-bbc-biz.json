@@ -1,11 +1,85 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-26",
+  "name": "BBC News · Business · 2026-12-27",
   "type": "passage",
-  "generatedAt": "2026-12-26T07:27:05.848Z",
+  "generatedAt": "2026-12-27T07:25:51.100Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Boxing Day sales footfall down 11% year …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Boxing Day sales footfall down 11% year on year.",
+        "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+      ],
+      "vocab": [
+        {
+          "w": "footfall",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "figures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "software",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "destinations",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Keep the labels and sell it straight awa…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
+        "From keeping labels intact to avoiding online scammers, experts share their tips."
+      ],
+      "vocab": [
+        {
+          "w": "straight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unwanted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "keeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoiding",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
       "title": "China warns of global economic chaos ove…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -38,7 +112,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-4",
       "title": "Tobacco giant Imperial Brands set to lea…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +153,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-5",
       "title": "Sale of Meta smart glasses banned in Net…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -120,44 +194,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
-      "title": "US and China agree to extend trade truce…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US and China agree to extend trade truce by six months.",
-        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-      ],
-      "vocab": [
-        {
-          "w": "considers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tighter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "restrictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "criticised",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beijing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-6",
       "title": "Demand for cash jumps in Canada after cy…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -195,47 +232,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
-      "title": "Pet owners given more information on vet…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pet owners given more information on vet costs as reforms kick in.",
-        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
-      ],
-      "vocab": [
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "publish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "treatments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "clearer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breakdowns",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -281,6 +277,84 @@
     },
     {
       "id": "rss-bbc-biz-8",
+      "title": "US and China agree to extend trade truce…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "US and China agree to extend trade truce by six months.",
+        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+      ],
+      "vocab": [
+        {
+          "w": "considers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tighter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "restrictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "criticised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "beijing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
+      "title": "Pet owners given more information on vet…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Pet owners given more information on vet costs as reforms kick in.",
+        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+      ],
+      "vocab": [
+        {
+          "w": "information",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reforms",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "publish",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "treatments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "clearer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breakdowns",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
       "title": "Giant airship company goes into administ…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -321,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
+      "id": "rss-bbc-biz-11",
       "title": "Festive 1p supermarket veg sale causes f…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -358,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-10",
+      "id": "rss-bbc-biz-12",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -396,88 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Anthropic's internal AI agents could che…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic's internal AI agents could cheat safety controls, report says.",
-        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "anthropic's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "internal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "controls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "independent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "'Dunesday' lifts Hollywood box office pa…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic.",
-        "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
-      ],
-      "vocab": [
-        {
-          "w": "milestone",
-          "cn": "里程碑"
-        },
-        {
-          "w": "'dunesday'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hollywood",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pandemic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "record-breaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weekend",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

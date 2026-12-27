@@ -1,266 +1,221 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-26",
+  "name": "BBC News · Top Stories · 2026-12-27",
   "type": "passage",
-  "generatedAt": "2026-12-26T07:27:05.775Z",
+  "generatedAt": "2026-12-27T07:25:51.030Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Russia strikes leave much of Kyiv withou…",
+      "title": "England faces more water restrictions th…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor.",
-        "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
+        "England faces more water restrictions this summer unless heavy rain falls.",
+        "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
       ],
       "vocab": [
         {
-          "w": "strikes",
+          "w": "england",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "restrictions",
           "cn": "（查词典）"
         },
         {
-          "w": "reported",
+          "w": "drought",
           "cn": "（查词典）"
         },
+        {
+          "w": "reservoirs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sitting",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Hezbollah's top military commander kille…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Hezbollah's top military commander killed in Israeli air strike.",
+        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      ],
+      "vocab": [
+        {
+          "w": "significant",
+          "cn": "重大的"
+        },
+        {
+          "w": "hezbollah's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "commander",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "israeli",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hezbollah",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-3",
+      "title": "Scores injured as Pro-Netanyahu proteste…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Scores injured as Pro-Netanyahu protesters clash with Israeli police.",
+        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+      ],
+      "vocab": [
         {
           "w": "injured",
           "cn": "（查词典）"
         },
         {
-          "w": "eastern",
+          "w": "pro-netanyahu",
           "cn": "（查词典）"
         },
         {
-          "w": "ukraine's",
+          "w": "protesters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "israeli",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grenades",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hundreds",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Unlicensed betting sponsors to be banned…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Unlicensed betting sponsors to be banned from Premier League.",
-        "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
-      ],
-      "vocab": [
-        {
-          "w": "unlicensed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "betting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sponsors",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "premier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "gambling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "licensed",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-3",
-      "title": "Harry Potter fans and critics give their…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Harry Potter fans and critics give their verdicts on new TV show.",
-        "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
-      ],
-      "vocab": [
-        {
-          "w": "critics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "verdicts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "waiting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episodes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finally",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Bruce Willis' wife calls for US dementia…",
+      "title": "US ambassador says Cuba's regime is 'sha…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Bruce Willis' wife calls for US dementia registry.",
-        "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+        "US ambassador says Cuba's regime is 'shaky' as military activity draws attention.",
+        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
       ],
       "vocab": [
         {
-          "w": "willis'",
+          "w": "ambassador",
           "cn": "（查词典）"
         },
         {
-          "w": "dementia",
+          "w": "'shaky'",
           "cn": "（查词典）"
         },
         {
-          "w": "registry",
+          "w": "military",
           "cn": "（查词典）"
         },
         {
-          "w": "increase",
+          "w": "activity",
           "cn": "（查词典）"
         },
         {
-          "w": "research",
+          "w": "attention",
           "cn": "（查词典）"
         },
         {
-          "w": "condition",
+          "w": "waltz's",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Japan's defence minister admits communic…",
+      "title": "People killed in crush at Cameroon stadi…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Japan's defence minister admits communication failures in soldier's death.",
-        "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+        "People killed in crush at Cameroon stadium before Tiakola concert.",
+        "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
       ],
       "vocab": [
         {
-          "w": "japan's",
+          "w": "cameroon",
           "cn": "（查词典）"
         },
         {
-          "w": "defence",
+          "w": "stadium",
           "cn": "（查词典）"
         },
         {
-          "w": "minister",
+          "w": "tiakola",
           "cn": "（查词典）"
         },
         {
-          "w": "communication",
+          "w": "concert",
           "cn": "（查词典）"
         },
         {
-          "w": "failures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "soldier's",
+          "w": "officials",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Rescuers search for survivors after dead…",
+      "title": "Harry Potter streamed by 2.7m as UK Chri…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Rescuers search for survivors after deadly Ecuador landslides.",
-        "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+        "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels.",
+        "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
       ],
       "vocab": [
         {
-          "w": "rescuers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "survivors",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ecuador",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "landslides",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "esmeraldas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "province",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "UK player wins EuroMillions £44.8m Chris…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "UK player wins EuroMillions £44.8m Christmas Day jackpot.",
-        "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year."
-      ],
-      "vocab": [
-        {
-          "w": "euromillions",
+          "w": "streamed",
           "cn": "（查词典）"
         },
         {
@@ -268,32 +223,77 @@
           "cn": "（查词典）"
         },
         {
-          "w": "jackpot",
+          "w": "viewing",
           "cn": "（查词典）"
         },
         {
-          "w": "becomes",
+          "w": "channels",
           "cn": "（查词典）"
         },
         {
-          "w": "british",
+          "w": "message",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "remained",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-8",
-      "title": "Quiz of the Year 2026, Part 2: Who was t…",
+      "id": "rss-bbc-news-7",
+      "title": "Rare 'wave clouds' captured along Antrim…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "How much attention did you pay to what happened in the world between April and June?",
-        "Part 2 of our Quiz of the Year."
+        "Rare 'wave clouds' captured along Antrim coast on Christmas Day.",
+        "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
+      ],
+      "vocab": [
+        {
+          "w": "clouds'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "captured",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unusual",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "curling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mirroring",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Quiz of the Year 2026, Part 3: Who asked…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?.",
+        "How much attention did you pay to what happened in the world over the past seven days?"
       ],
       "vocab": [
         {
@@ -305,168 +305,163 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-9",
-      "title": "Squeezable, stretchable… and hard to get…",
+      "title": "Korean food is having a global moment - …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Squeezable, stretchable… and hard to get hold of - the year of the squishy.",
-        "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them."
+        "Korean food is having a global moment - but is struggling at home.",
+        "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
       ],
       "vocab": [
         {
-          "w": "squeezable",
+          "w": "struggling",
           "cn": "（查词典）"
         },
         {
-          "w": "stretchable",
+          "w": "culinary",
           "cn": "（查词典）"
         },
         {
-          "w": "squishy",
+          "w": "traditions",
           "cn": "（查词典）"
         },
         {
-          "w": "squishies",
+          "w": "defined",
           "cn": "（查词典）"
         },
         {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "children",
+          "w": "becoming",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "Canada's bet to make Niagara Falls the L…",
+      "title": "Party people - Nigerians find ways to en…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds.",
-        "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?"
+        "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes.",
+        "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?"
       ],
       "vocab": [
         {
-          "w": "canada's",
+          "w": "nigerians",
           "cn": "（查词典）"
         },
         {
-          "w": "niagara",
+          "w": "december'",
           "cn": "（查词典）"
         },
         {
-          "w": "canadian",
+          "w": "despite",
           "cn": "（查词典）"
         },
         {
-          "w": "province",
+          "w": "economic",
           "cn": "（查词典）"
         },
         {
-          "w": "ontario",
+          "w": "month-long",
           "cn": "（查词典）"
         },
         {
-          "w": "tourists",
+          "w": "parties",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "The ice swimmer who lost her tolerance t…",
+      "title": "Watch: Landslide captured on CCTV in Ind…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The ice swimmer who lost her tolerance to cold...",
-        "and then found it again.",
-        "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum."
+        "Watch: Landslide captured on CCTV in Indonesia.",
+        "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
       ],
       "vocab": [
         {
-          "w": "swimmer",
+          "w": "landslide",
           "cn": "（查词典）"
         },
         {
-          "w": "tolerance",
+          "w": "captured",
           "cn": "（查词典）"
         },
         {
-          "w": "goodridge's",
+          "w": "indonesia",
           "cn": "（查词典）"
         },
         {
-          "w": "swimming",
+          "w": "outages",
           "cn": "（查词典）"
         },
         {
-          "w": "changed",
+          "w": "vehicles",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "At least 14 elderly killed in retirement…",
+      "title": "Zelensky warns of potential 'massive' Ru…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "At least 14 elderly killed in retirement home fire in southern Brazil.",
-        "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+        "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire.",
+        "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
       ],
       "vocab": [
         {
-          "w": "elderly",
+          "w": "potential",
+          "cn": "潜在的；潜力"
+        },
+        {
+          "w": "zelensky",
           "cn": "（查词典）"
         },
         {
-          "w": "retirement",
+          "w": "'massive'",
           "cn": "（查词典）"
         },
         {
-          "w": "southern",
+          "w": "russian",
           "cn": "（查词典）"
         },
         {
-          "w": "rescued",
+          "w": "strikes",
           "cn": "（查词典）"
         },
         {
-          "w": "facility",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "catarina",
+          "w": "ceasefire",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
