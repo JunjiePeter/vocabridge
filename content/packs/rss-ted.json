@@ -1,11 +1,56 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-27",
+  "name": "TED Talks · Daily · 2026-12-28",
   "type": "passage",
-  "generatedAt": "2026-12-27T07:25:51.983Z",
+  "generatedAt": "2026-12-28T08:22:53.071Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "Our last, best chance to cool the Earth …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/billmckibben",
+      "sentences": [
+        "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet.",
+        "But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world without burning fossil fuels.",
+        "He breaks down how energy from the sun became the best option on Earth — and why this narrow window of time may be our last real shot at a different future.",
+        "\"Energy from heaven, not from hell,\" he says.",
+        "(Following his talk, Elise Hu interviews McKibben on why the climate sector needs to stop calling affordable solutions as “alternative energy” and why he thinks recent wars have sped up the clean energy shift.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "wildfire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extreme",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "environmentalist",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mckibben",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/billmckibben",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "The award for best comedy wildlife photo…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -49,7 +94,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "You know this song (but the orchestra do…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -94,7 +139,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "Is luck random — or can you cultivate it…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -138,7 +183,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "The wildlife sanctuary you can visit fro…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -182,7 +227,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "My $60 million science experiment | Mark…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -225,49 +270,6 @@
       ],
       "link": "http://go.ted.com/markrober",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "4 relationship traps that lead to burnou…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/ericquintane",
-      "sentences": [
-        "Are your workplace relationships quietly burning you out?",
-        "Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection shapes resilience, vulnerability and burnout.",
-        "(This episode originally aired on March 3, 2026) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "resilience",
-          "cn": "抗压与复原力"
-        },
-        {
-          "w": "burnout",
-          "cn": "职业倦怠"
-        },
-        {
-          "w": "workplace",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relationships",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "quietly",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "burning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/ericquintane",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3"
     }
   ]
 }

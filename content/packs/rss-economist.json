@@ -1,11 +1,164 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-27",
+  "name": "The Economist · Latest · 2026-12-28",
   "type": "passage",
-  "generatedAt": "2026-12-27T07:25:51.205Z",
+  "generatedAt": "2026-12-28T08:22:52.694Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Cruise holidays are bigger than ever",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+      "sentences": [
+        "Cruise holidays are bigger than ever.",
+        "Supersize vessels are luring ever more passengers"
+      ],
+      "vocab": [
+        {
+          "w": "holidays",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supersize",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "vessels",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "passengers",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Can America beat China in open AI models…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "sentences": [
+        "Can America beat China in open AI models?.",
+        "Amazon, Nvidia and others are taking up the fight"
+      ],
+      "vocab": [
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Deaths from car crashes are rising in Am…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
+      "sentences": [
+        "Deaths from car crashes are rising in American cities.",
+        "Bigger cars are only part of the problem"
+      ],
+      "vocab": [
+        {
+          "w": "crashes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "american",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "problem",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Delhi is at last getting serious about c…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+      "sentences": [
+        "Delhi is at last getting serious about cleaning up its air.",
+        "India’s capital has taken the first step in a very long journey"
+      ],
+      "vocab": [
+        {
+          "w": "getting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "serious",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cleaning",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "capital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "journey",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Venezuela could be one of Donald Trump’s…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
+      "sentences": [
+        "Venezuela could be one of Donald Trump’s greatest foreign triumphs.",
+        "But there is a long way to go"
+      ],
+      "vocab": [
+        {
+          "w": "venezuela",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "greatest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "foreign",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "triumphs",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
       "title": "Donald Trump thinks Greenland is America…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +199,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-7",
       "title": "Kenya joins a burgeoning club of African…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +232,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-8",
       "title": "The billable hour’s days are numbered",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -112,7 +265,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-9",
       "title": "Can you ruin the wonder of “Harry Potter…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -133,7 +286,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-10",
       "title": "Behind the scenes in 2026",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -158,7 +311,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-11",
       "title": "How fast do you lose fitness?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -179,7 +332,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-12",
       "title": "Another Money Talks Christmas quiz",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -213,170 +366,6 @@
         }
       ],
       "link": "https://www.economist.com/podcasts/2026/12/24/another-money-talks-christmas-quiz",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "China has an anaconda strategy for unify…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan",
-      "sentences": [
-        "China has an anaconda strategy for unifying with Taiwan.",
-        "It is sending its coastguard around the island to tighten the squeeze"
-      ],
-      "vocab": [
-        {
-          "w": "strategy",
-          "cn": "战略"
-        },
-        {
-          "w": "anaconda",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unifying",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sending",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "coastguard",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tighten",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Cartoon: Silent night?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night",
-      "sentences": [
-        "A lighter take on the news"
-      ],
-      "vocab": [
-        {
-          "w": "lighter",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Quizmas cheer: our annual showdown retur…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/24/quizmas-cheer-our-annual-showdown-returns",
-      "sentences": [
-        "Quizmas cheer: our annual showdown returns.",
-        "A competitive episode of the daily podcast to determine who has most closely followed current events in 2026"
-      ],
-      "vocab": [
-        {
-          "w": "quizmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "showdown",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "competitive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episode",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/24/quizmas-cheer-our-annual-showdown-returns",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Why China loves “Turandot”, an opera tha…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/24/why-china-loves-turandot-an-opera-that-paints-it-as-barbaric",
-      "sentences": [
-        "Why China loves “Turandot”, an opera that paints it as barbaric.",
-        "It’s pointless being woke about “None shall sleep”"
-      ],
-      "vocab": [
-        {
-          "w": "turandot",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "barbaric",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "pointless",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/24/why-china-loves-turandot-an-opera-that-paints-it-as-barbaric",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Harry Potter and the economist's nightma…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
-      "sentences": [
-        "Harry Potter and the economist's nightmare.",
-        "The wizarding world must battle worse evils than Voldemort"
-      ],
-      "vocab": [
-        {
-          "w": "economist's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "nightmare",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wizarding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "voldemort",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
       "audio": ""
     }
   ]

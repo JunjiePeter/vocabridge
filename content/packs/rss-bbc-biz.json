@@ -1,11 +1,167 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-27",
+  "name": "BBC News · Business · 2026-12-28",
   "type": "passage",
-  "generatedAt": "2026-12-27T07:25:51.100Z",
+  "generatedAt": "2026-12-28T08:22:52.635Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "You don't need a receipt - your rights t…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "You don't need a receipt - your rights to return Christmas presents.",
+        "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
+      ],
+      "vocab": [
+        {
+          "w": "receipt",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consumers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "various",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "returns",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Trump says he will not sign bill that pu…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump says he will not sign bill that puts tight limits on AI chip exports.",
+        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+      ],
+      "vocab": [
+        {
+          "w": "exports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "relationship",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forward",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "signature",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Singapore becomes first country to charg…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
+        "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+      ],
+      "vocab": [
+        {
+          "w": "singapore",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "becomes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "megaspeed",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scandal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "scrutiny",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Rail passengers in parts of UK urged not…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services.",
+        "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
+      ],
+      "vocab": [
+        {
+          "w": "passengers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disruption",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'extremely",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "services",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "authorities",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "popular",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
       "title": "Boxing Day sales footfall down 11% year …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -38,7 +194,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-6",
       "title": "Keep the labels and sell it straight awa…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -79,40 +235,85 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
-      "title": "China warns of global economic chaos ove…",
+      "id": "rss-bbc-biz-7",
+      "title": "Historic Paris BHV department store clos…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "China warns of global economic chaos over US chip law.",
-        "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        "Historic Paris BHV department store closes after 170 years.",
+        "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
       ],
       "vocab": [
         {
-          "w": "legislation",
-          "cn": "法规"
-        },
-        {
-          "w": "economic",
+          "w": "historic",
           "cn": "（查词典）"
         },
         {
-          "w": "acknowledged",
+          "w": "department",
           "cn": "（查词典）"
         },
         {
-          "w": "large-scale",
+          "w": "closure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "follows",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "difficulties",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "takeover",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-8",
+      "title": "Record rush to court before no-fault evi…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Record rush to court before no-fault evictions ended.",
+        "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings."
+      ],
+      "vocab": [
+        {
+          "w": "no-fault",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "abolished",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "landlords",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "proceedings",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Tobacco giant Imperial Brands set to lea…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -153,48 +354,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
-      "title": "Sale of Meta smart glasses banned in Net…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Sale of Meta smart glasses banned in Netherlands.",
-        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-      ],
-      "vocab": [
-        {
-          "w": "glasses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netherlands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incorrect",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "assessment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "products",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-10",
       "title": "Demand for cash jumps in Canada after cy…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -235,7 +395,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-11",
+      "title": "Sale of Meta smart glasses banned in Net…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Sale of Meta smart glasses banned in Netherlands.",
+        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+      ],
+      "vocab": [
+        {
+          "w": "glasses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "netherlands",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "decision",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "incorrect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "assessment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "products",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "South Korea's 'divorce of the century' c…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -273,203 +474,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "US and China agree to extend trade truce…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US and China agree to extend trade truce by six months.",
-        "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-      ],
-      "vocab": [
-        {
-          "w": "considers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tighter",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "restrictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "criticised",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "beijing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Pet owners given more information on vet…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Pet owners given more information on vet costs as reforms kick in.",
-        "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
-      ],
-      "vocab": [
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "publish",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "treatments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "clearer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breakdowns",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Giant airship company goes into administ…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Giant airship company goes into administration.",
-        "The company says it has been unable to secure the necessary funding to take it into production."
-      ],
-      "vocab": [
-        {
-          "w": "airship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "necessary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "funding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "production",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Festive 1p supermarket veg sale causes f…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Festive 1p supermarket veg sale causes farmer fury.",
-        "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
-      ],
-      "vocab": [
-        {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "farmers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vegetable",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "struggle",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Why new US chip controls will be all but…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why new US chip controls will be all but impossible to enforce.",
-        "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
-      ],
-      "vocab": [
-        {
-          "w": "undermine",
-          "cn": "削弱"
-        },
-        {
-          "w": "restrict",
-          "cn": "限制"
-        },
-        {
-          "w": "controls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impossible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enforce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

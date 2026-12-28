@@ -1,301 +1,469 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-27",
+  "name": "BBC News · Top Stories · 2026-12-28",
   "type": "passage",
-  "generatedAt": "2026-12-27T07:25:51.030Z",
+  "generatedAt": "2026-12-28T08:22:52.608Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "England faces more water restrictions th…",
+      "title": "Alcohol-related liver disease surges in …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "England faces more water restrictions this summer unless heavy rain falls.",
-        "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
+        "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care.",
+        "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis."
       ],
       "vocab": [
+        {
+          "w": "alcohol-related",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disease",
+          "cn": "（查词典）"
+        },
         {
           "w": "england",
           "cn": "（查词典）"
         },
         {
-          "w": "restrictions",
+          "w": "requiring",
           "cn": "（查词典）"
         },
         {
-          "w": "drought",
+          "w": "hospital",
           "cn": "（查词典）"
         },
         {
-          "w": "reservoirs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "sitting",
+          "w": "treatment",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Hezbollah's top military commander kille…",
+      "title": "Trump says he will not sign bill that pu…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Hezbollah's top military commander killed in Israeli air strike.",
-        "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        "Trump says he will not sign bill that puts tight limits on AI chip exports.",
+        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
       ],
       "vocab": [
         {
-          "w": "significant",
-          "cn": "重大的"
-        },
-        {
-          "w": "hezbollah's",
+          "w": "exports",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "relationship",
           "cn": "（查词典）"
         },
         {
-          "w": "commander",
+          "w": "forward",
           "cn": "（查词典）"
         },
         {
-          "w": "israeli",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hezbollah",
+          "w": "signature",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Scores injured as Pro-Netanyahu proteste…",
+      "title": "Zelensky hails strike on Russia using on…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Scores injured as Pro-Netanyahu protesters clash with Israeli police.",
-        "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles.",
+        "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
       ],
       "vocab": [
         {
-          "w": "injured",
+          "w": "zelensky",
           "cn": "（查词典）"
         },
         {
-          "w": "pro-netanyahu",
+          "w": "ukrainian",
           "cn": "（查词典）"
         },
         {
-          "w": "protesters",
+          "w": "ballistic",
           "cn": "（查词典）"
         },
         {
-          "w": "israeli",
+          "w": "missiles",
           "cn": "（查词典）"
         },
         {
-          "w": "grenades",
+          "w": "ukraine's",
           "cn": "（查词典）"
         },
         {
-          "w": "hundreds",
+          "w": "country",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "US ambassador says Cuba's regime is 'sha…",
+      "title": "Why the pressure on Burnham to deliver w…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "US ambassador says Cuba's regime is 'shaky' as military activity draws attention.",
-        "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+        "Why the pressure on Burnham to deliver will ratchet up in 2027.",
+        "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?"
       ],
       "vocab": [
         {
-          "w": "ambassador",
+          "w": "pressure",
           "cn": "（查词典）"
         },
         {
-          "w": "'shaky'",
+          "w": "burnham",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "deliver",
           "cn": "（查词典）"
         },
         {
-          "w": "activity",
+          "w": "ratchet",
           "cn": "（查词典）"
         },
         {
-          "w": "attention",
+          "w": "minister",
           "cn": "（查词典）"
         },
         {
-          "w": "waltz's",
+          "w": "announced",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "People killed in crush at Cameroon stadi…",
+      "title": "Beau Greaves makes history as first woma…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "People killed in crush at Cameroon stadium before Tiakola concert.",
-        "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say."
+        "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship.",
+        "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton."
       ],
       "vocab": [
         {
-          "w": "cameroon",
+          "w": "greaves",
           "cn": "（查词典）"
         },
         {
-          "w": "stadium",
+          "w": "history",
           "cn": "（查词典）"
         },
         {
-          "w": "tiakola",
+          "w": "championship",
           "cn": "（查词典）"
         },
         {
-          "w": "concert",
+          "w": "impressive",
           "cn": "（查词典）"
         },
         {
-          "w": "officials",
+          "w": "drayton",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Harry Potter streamed by 2.7m as UK Chri…",
+      "title": "Singapore becomes first country to charg…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels.",
-        "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+        "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
+        "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
       ],
       "vocab": [
         {
-          "w": "streamed",
+          "w": "singapore",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "becomes",
           "cn": "（查词典）"
         },
         {
-          "w": "viewing",
+          "w": "country",
           "cn": "（查词典）"
         },
         {
-          "w": "channels",
+          "w": "megaspeed",
           "cn": "（查词典）"
         },
         {
-          "w": "message",
+          "w": "scandal",
           "cn": "（查词典）"
         },
         {
-          "w": "remained",
+          "w": "scrutiny",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "Rare 'wave clouds' captured along Antrim…",
+      "title": "Astronauts complete six-hour spacewalk t…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Rare 'wave clouds' captured along Antrim coast on Christmas Day.",
-        "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
+        "Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
+        "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
       ],
       "vocab": [
         {
-          "w": "clouds'",
+          "w": "astronauts",
           "cn": "（查词典）"
         },
         {
-          "w": "captured",
+          "w": "complete",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "six-hour",
           "cn": "（查词典）"
         },
         {
-          "w": "unusual",
+          "w": "spacewalk",
           "cn": "（查词典）"
         },
         {
-          "w": "curling",
+          "w": "several",
           "cn": "（查词典）"
         },
         {
-          "w": "mirroring",
+          "w": "international",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-8",
-      "title": "Quiz of the Year 2026, Part 3: Who asked…",
+      "title": "Public sector workers can't afford pay c…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?.",
-        "How much attention did you pay to what happened in the world over the past seven days?"
+        "Public sector workers can't afford pay cuts, TUC leader warns.",
+        "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\"."
       ],
       "vocab": [
+        {
+          "w": "workers",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "employees",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "promised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breathing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "pockets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "working",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Serbia's student-led movement declares v…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Serbia's student-led movement declares victory in presidential election.",
+        "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+      ],
+      "vocab": [
+        {
+          "w": "candidate",
+          "cn": "候选人"
+        },
+        {
+          "w": "preliminary",
+          "cn": "初步的"
+        },
+        {
+          "w": "serbia's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "student-led",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "movement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "declares",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Surprise sisters and epic adventures - f…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Surprise sisters and epic adventures - five remarkable stories we heard this year.",
+        "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year."
+      ],
+      "vocab": [
+        {
+          "w": "surprise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sisters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "adventures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "remarkable",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stories",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reflect",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "Colder air to return to UK this week wit…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Colder air to return to UK this week with chances for snow.",
+        "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains."
+      ],
+      "vocab": [
+        {
+          "w": "chances",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "december",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "temperatures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hazards",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "possible",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Quiz of the Year 2026, Part 4: How long …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?.",
+        "How much attention did you pay to what happened in the world over the last three months of 2026."
+      ],
+      "vocab": [
+        {
+          "w": "zacharia",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "secretary",
+          "cn": "（查词典）"
+        },
         {
           "w": "attention",
           "cn": "（查词典）"
@@ -305,163 +473,7 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Korean food is having a global moment - …",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Korean food is having a global moment - but is struggling at home.",
-        "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
-      ],
-      "vocab": [
-        {
-          "w": "struggling",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "culinary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "traditions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "defined",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becoming",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Party people - Nigerians find ways to en…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes.",
-        "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?"
-      ],
-      "vocab": [
-        {
-          "w": "nigerians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "december'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "despite",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "month-long",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "parties",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "Watch: Landslide captured on CCTV in Ind…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: Landslide captured on CCTV in Indonesia.",
-        "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
-      ],
-      "vocab": [
-        {
-          "w": "landslide",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "captured",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "indonesia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outages",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vehicles",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-12",
-      "title": "Zelensky warns of potential 'massive' Ru…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire.",
-        "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "zelensky",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'massive'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "russian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "strikes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ceasefire",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
