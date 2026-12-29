@@ -1,11 +1,262 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-28",
+  "name": "The Economist · Latest · 2026-12-29",
   "type": "passage",
-  "generatedAt": "2026-12-28T08:22:52.694Z",
+  "generatedAt": "2026-12-29T08:29:10.902Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "As Russia gets desperate, the grey zone …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+      "sentences": [
+        "As Russia gets desperate, the grey zone gets nastier.",
+        "A missile in Finland and a blast in Serbia look like retaliation for Ukraine"
+      ],
+      "vocab": [
+        {
+          "w": "desperate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "nastier",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "missile",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "finland",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retaliation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "AI is making recruiters return to old ta…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+      "sentences": [
+        "AI is making recruiters return to old talent-hunting ways.",
+        "Bot-generated CVs are eroding the value of digital applications"
+      ],
+      "vocab": [
+        {
+          "w": "recruiters",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "talent-hunting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bot-generated",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eroding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "digital",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "applications",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "China scoffs at America’s new chip contr…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+      "sentences": [
+        "China scoffs at America’s new chip controls.",
+        "But its threats of retaliation betray its worries"
+      ],
+      "vocab": [
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threats",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retaliation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "worries",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "The White House wants to overhaul Americ…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+      "sentences": [
+        "The White House wants to overhaul America’s drugs regulator.",
+        "The agency has seen turnover, chaos and a few good ideas"
+      ],
+      "vocab": [
+        {
+          "w": "overhaul",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "regulator",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "turnover",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Donald Trump’s justification for bombing…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
+      "sentences": [
+        "Donald Trump’s justification for bombing Cuba does not add up.",
+        "His administration has made no secret of its desire for regime change"
+      ],
+      "vocab": [
+        {
+          "w": "justification",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "bombing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Cuban ordeals: Trump launches strike",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike",
+      "sentences": [
+        "Cuban ordeals: Trump launches strike.",
+        "Also on the daily podcast: why did Agatha Christie disappear for 11 days?"
+      ],
+      "vocab": [
+        {
+          "w": "ordeals",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "launches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christie",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disappear",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Why 2027 will test China’s economy",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy",
+      "sentences": [
+        "Why 2027 will test China’s economy.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
       "title": "Cruise holidays are bigger than ever",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -38,7 +289,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-9",
       "title": "Can America beat China in open AI models…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -59,7 +310,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-10",
       "title": "Deaths from car crashes are rising in Am…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -88,7 +339,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-11",
       "title": "Delhi is at last getting serious about c…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -125,7 +376,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-12",
       "title": "Venezuela could be one of Donald Trump’s…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -134,7 +385,7 @@
       "intro": "原文：https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
       "sentences": [
         "Venezuela could be one of Donald Trump’s greatest foreign triumphs.",
-        "But there is a long way to go"
+        "But an earlier foreign intervention is looking remarkably successful"
       ],
       "vocab": [
         {
@@ -152,220 +403,17 @@
         {
           "w": "triumphs",
           "cn": "（查词典）"
+        },
+        {
+          "w": "earlier",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "intervention",
+          "cn": "（查词典）"
         }
       ],
       "link": "https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Donald Trump thinks Greenland is America…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now",
-      "sentences": [
-        "Donald Trump thinks Greenland is American now.",
-        "A year on, the episode has damaged America’s credibility"
-      ],
-      "vocab": [
-        {
-          "w": "greenland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "episode",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "damaged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "credibility",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/europe/2026/12/26/donald-trump-thinks-greenland-is-american-now",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Kenya joins a burgeoning club of African…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
-      "sentences": [
-        "Kenya joins a burgeoning club of African oil producers.",
-        "The move could help its economy in the long term"
-      ],
-      "vocab": [
-        {
-          "w": "burgeoning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "african",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "producers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "The billable hour’s days are numbered",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/by-invitation/2026/12/26/the-billable-hours-days-are-numbered",
-      "sentences": [
-        "AI is making time a poorer measure of value.",
-        "Professional-services firms will have to learn to price outcomes instead, says Howard Yu"
-      ],
-      "vocab": [
-        {
-          "w": "measure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "professional-services",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outcomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "instead",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/by-invitation/2026/12/26/the-billable-hours-days-are-numbered",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Can you ruin the wonder of “Harry Potter…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/26/can-you-ruin-the-wonder-of-harry-potter",
-      "sentences": [
-        "Can you ruin the wonder of “Harry Potter”?.",
-        "The TV version has bursts of magic, but feels flat"
-      ],
-      "vocab": [
-        {
-          "w": "version",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/26/can-you-ruin-the-wonder-of-harry-potter",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Behind the scenes in 2026",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/26/behind-the-scenes-in-2026",
-      "sentences": [
-        "Behind the scenes in 2026.",
-        "A year of The Weekend Intelligence"
-      ],
-      "vocab": [
-        {
-          "w": "weekend",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intelligence",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/26/behind-the-scenes-in-2026",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "How fast do you lose fitness?",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
-      "sentences": [
-        "How fast do you lose fitness?.",
-        "Gym rats seem to have it better than cardio nuts"
-      ],
-      "vocab": [
-        {
-          "w": "fitness",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Another Money Talks Christmas quiz",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/24/another-money-talks-christmas-quiz",
-      "sentences": [
-        "Our podcast on markets, the economy and business.",
-        "This week, are you smarter than the “Money Talks” hosts?"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "markets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "smarter",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/24/another-money-talks-christmas-quiz",
       "audio": ""
     }
   ]

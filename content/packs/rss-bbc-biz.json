@@ -1,26 +1,22 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-28",
+  "name": "BBC News · Business · 2026-12-29",
   "type": "passage",
-  "generatedAt": "2026-12-28T08:22:52.635Z",
+  "generatedAt": "2026-12-29T08:29:10.790Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
-      "title": "You don't need a receipt - your rights t…",
+      "title": "'I'm not a size 10!' - Your rights to re…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
       "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "You don't need a receipt - your rights to return Christmas presents.",
+        "'I'm not a size 10!' - Your rights to return Christmas presents.",
         "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
       ],
       "vocab": [
-        {
-          "w": "receipt",
-          "cn": "（查词典）"
-        },
         {
           "w": "christmas",
           "cn": "（查词典）"
@@ -39,6 +35,10 @@
         },
         {
           "w": "returns",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exchanges",
           "cn": "（查词典）"
         }
       ],

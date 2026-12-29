@@ -1,11 +1,48 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-28",
+  "name": "BBC News · Technology · 2026-12-29",
   "type": "passage",
-  "generatedAt": "2026-12-28T08:22:52.622Z",
+  "generatedAt": "2026-12-29T08:29:10.662Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "VR glasses, new Xbox and 116-inch TVs - …",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027.",
+        "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing."
+      ],
+      "vocab": [
+        {
+          "w": "glasses",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "gadgets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alongside",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "announcements",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
       "title": "Singapore becomes first country to charg…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +83,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-3",
       "title": "Indian courts have more than 50 million …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +124,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-4",
       "title": "German voice actors who fear being dubbe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -128,7 +165,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-5",
       "title": "China warns of global economic chaos ove…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +198,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-6",
       "title": "Sale of Meta smart glasses banned in Net…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-7",
       "title": "Musk's SpaceX says it restricted satelli…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -243,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-8",
       "title": "Anthropic's internal AI agents could che…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -284,7 +321,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-9",
       "title": "Why new US chip controls will be all but…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -325,7 +362,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-9",
+      "id": "rss-bbc-tech-10",
       "title": "Why TV prices are beating inflation",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -362,7 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-10",
+      "id": "rss-bbc-tech-11",
       "title": "Major Xbox outage resolved after gamers …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -395,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-11",
+      "id": "rss-bbc-tech-12",
       "title": "FTC sues Roblox and its CEO for 'empty p…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -433,47 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "US passes bill to ban prediction market …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "US passes bill to ban prediction market bets on death and war.",
-        "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
-      ],
-      "vocab": [
-        {
-          "w": "controversial",
-          "cn": "有争议的"
-        },
-        {
-          "w": "prediction",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "platforms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "growing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scrutiny",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appeared",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
