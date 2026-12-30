@@ -1,11 +1,53 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-29",
+  "name": "TED Talks · Daily · 2026-12-30",
   "type": "passage",
-  "generatedAt": "2026-12-29T08:29:11.458Z",
+  "generatedAt": "2026-12-30T08:03:28.130Z",
   "items": [
     {
       "id": "rss-ted-1",
+      "title": "The rising cost of dissent in America | …",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/milestaylor",
+      "sentences": [
+        "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life.",
+        "(This talk contains mature language.) (This episode originally aired in May 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "national",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "official",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "personal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "account",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "broader",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/milestaylor",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3"
+    },
+    {
+      "id": "rss-ted-2",
       "title": "Is AI turning us all into the same perso…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -50,7 +92,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3"
     },
     {
-      "id": "rss-ted-2",
+      "id": "rss-ted-3",
       "title": "Our last, best chance to cool the Earth …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -95,7 +137,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3"
     },
     {
-      "id": "rss-ted-3",
+      "id": "rss-ted-4",
       "title": "The award for best comedy wildlife photo…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -139,7 +181,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3"
     },
     {
-      "id": "rss-ted-4",
+      "id": "rss-ted-5",
       "title": "You know this song (but the orchestra do…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -184,7 +226,7 @@
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3"
     },
     {
-      "id": "rss-ted-5",
+      "id": "rss-ted-6",
       "title": "Is luck random — or can you cultivate it…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
@@ -226,50 +268,6 @@
       ],
       "link": "http://go.ted.com/christianbusch",
       "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3"
-    },
-    {
-      "id": "rss-ted-6",
-      "title": "The wildlife sanctuary you can visit fro…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/mayahiga",
-      "sentences": [
-        "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists.",
-        "Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming to a community of millions inspired to help protect the wildlife.",
-        "Visit with Bean the Hawk, Winnie the Moo and more — and see what the future of conservation looks like.",
-        "(This episode originally aired on May 12, 2026.) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "creator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mission",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "internet",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "generation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conservationists",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "virtual",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/mayahiga",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3"
     }
   ]
 }

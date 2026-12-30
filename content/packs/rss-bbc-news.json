@@ -1,69 +1,77 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-29",
+  "name": "BBC News · Top Stories · 2026-12-30",
   "type": "passage",
-  "generatedAt": "2026-12-29T08:29:10.624Z",
+  "generatedAt": "2026-12-30T08:03:27.248Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Trump said Cuba's drones and weapons wer…",
+      "title": "Trump says US talking to Cuba 'on daily …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump said Cuba's drones and weapons were a threat - what do analysts believe?.",
-        "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+        "Trump says US talking to Cuba 'on daily basis' after strikes.",
+        "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited."
       ],
       "vocab": [
         {
-          "w": "weapons",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "analysts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "believe",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "questioned",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "whether",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-2",
-      "title": "Bombs and severed ties: What's next afte…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Bombs and severed ties: What's next after US strikes on Cuba?.",
-        "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
-      ],
-      "vocab": [
-        {
-          "w": "severed",
+          "w": "talking",
           "cn": "（查词典）"
         },
         {
           "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "extremely",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "figures",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "washington's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "patience",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-2",
+      "title": "Cuba backlash at UN meeting puts distanc…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Cuba backlash at UN meeting puts distance between US and European allies.",
+        "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+      ],
+      "vocab": [
+        {
+          "w": "backlash",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "meeting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "distance",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "european",
           "cn": "（查词典）"
         },
         {
@@ -73,411 +81,387 @@
         {
           "w": "explains",
           "cn": "（查词典）"
-        },
-        {
-          "w": "happens",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "military",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Small boat arrivals fell in 2026 - what …",
+      "title": "Cubans tell of anxiety and fears over wh…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Small boat arrivals fell in 2026 - what might be behind the drop?.",
-        "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\"."
+        "Cubans tell of anxiety and fears over what could follow US strikes.",
+        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
       ],
       "vocab": [
         {
-          "w": "strategy",
-          "cn": "战略"
-        },
-        {
-          "w": "arrivals",
+          "w": "anxiety",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "strikes",
           "cn": "（查词典）"
         },
         {
-          "w": "smugglers",
+          "w": "shipyard",
           "cn": "（查词典）"
         },
         {
-          "w": "working",
+          "w": "feeling",
           "cn": "（查词典）"
         },
         {
-          "w": "opposition",
+          "w": "uncertain",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Putin admits Russian cruise missile ente…",
+      "title": "Google says cutting-edge AI code stolen …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Putin admits Russian cruise missile entered Finnish airspace.",
-        "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+        "Google says cutting-edge AI code stolen in Christmas hack.",
+        "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
       ],
       "vocab": [
         {
-          "w": "russian",
+          "w": "cutting-edge",
           "cn": "（查词典）"
         },
         {
-          "w": "missile",
+          "w": "christmas",
           "cn": "（查词典）"
         },
         {
-          "w": "entered",
+          "w": "cyber-attacks",
           "cn": "（查词典）"
         },
         {
-          "w": "finnish",
+          "w": "advanced",
           "cn": "（查词典）"
         },
         {
-          "w": "airspace",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "president",
+          "w": "systems",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Special educational needs reform rollout…",
+      "title": "Philomena Lee, whose 50-year search for …",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Special educational needs reform rollout 'patchy', minister says.",
-        "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans."
+        "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93.",
+        "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
       ],
       "vocab": [
         {
-          "w": "undermine",
-          "cn": "削弱"
-        },
-        {
-          "w": "special",
+          "w": "philomena",
           "cn": "（查词典）"
         },
         {
-          "w": "educational",
+          "w": "inspired",
           "cn": "（查词典）"
         },
         {
-          "w": "rollout",
+          "w": "oscar-nominated",
           "cn": "（查词典）"
         },
         {
-          "w": "'patchy'",
+          "w": "adoption",
           "cn": "（查词典）"
         },
         {
-          "w": "minister",
+          "w": "real-world",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "Be vigilant for end-of-year heart attack…",
+      "title": "The end of the world? Why some experts a…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Be vigilant for end-of-year heart attack spike, NHS warns.",
-        "NHS warns festive period seems to increase risk - and sets out the signs to look out for."
+        "2026 saw apocalyptic predictions about the end of the world.",
+        "What are the real threats?"
       ],
       "vocab": [
         {
-          "w": "vigilant",
+          "w": "apocalyptic",
           "cn": "（查词典）"
         },
         {
-          "w": "end-of-year",
+          "w": "predictions",
           "cn": "（查词典）"
         },
         {
-          "w": "festive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "increase",
+          "w": "threats",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-7",
-      "title": "UN warns of 'alarming' reports from Suda…",
+      "title": "Beau Greaves' record-breaking run at Wor…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict.",
-        "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+        "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion.",
+        "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit."
       ],
       "vocab": [
         {
-          "w": "'alarming'",
+          "w": "greaves'",
           "cn": "（查词典）"
         },
         {
-          "w": "reports",
+          "w": "record-breaking",
           "cn": "（查词典）"
         },
         {
-          "w": "cross-border",
+          "w": "championship",
           "cn": "（查词典）"
         },
         {
-          "w": "conflict",
+          "w": "ex-champion",
           "cn": "（查词典）"
         },
         {
-          "w": "humanitarian",
+          "w": "produces",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "stunning",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "'Giant of Northern Soul' DJ Russ Winstan…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Giant of Northern Soul' DJ Russ Winstanley dies.",
+        "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973."
+      ],
+      "vocab": [
+        {
+          "w": "northern",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "winstanley",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "founded",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "legendary",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "all-nighters",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "Newly released government files show con…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Newly released government files show concerns over George Best's funeral funding.",
+        "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral."
+      ],
+      "vocab": [
+        {
+          "w": "released",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "government",
           "cn": "（查词典）"
         },
         {
           "w": "concerns",
           "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Hasina's foiled homecoming tests India's…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Hasina's foiled homecoming tests India's gamble on Bangladesh.",
-        "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
-      ],
-      "vocab": [
+        },
         {
-          "w": "hasina's",
+          "w": "funeral",
           "cn": "（查词典）"
         },
         {
-          "w": "homecoming",
+          "w": "funding",
           "cn": "（查词典）"
         },
         {
-          "w": "india's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bangladesh",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exposes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "strains",
+          "w": "information",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Sir Tony Robinson to join EastEnders for…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Sir Tony Robinson to join EastEnders for special appearance.",
-        "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap."
-      ],
-      "vocab": [
-        {
-          "w": "robinson",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eastenders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "special",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appearance",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "broadcaster",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "completely",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-10",
-      "title": "British couple in Iran sign letter appea…",
+      "title": "Snow and ice warnings for parts of UK as…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "British couple in Iran sign letter appealing for help.",
-        "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail."
+        "Snow and ice warnings for parts of UK as colder weather set to arrive.",
+        "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
       ],
       "vocab": [
         {
-          "w": "british",
+          "w": "warnings",
           "cn": "（查词典）"
         },
         {
-          "w": "appealing",
+          "w": "weather",
           "cn": "（查词典）"
         },
         {
-          "w": "january",
+          "w": "returns",
           "cn": "（查词典）"
         },
         {
-          "w": "sentenced",
+          "w": "scotland",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "england",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "One of the few dogs in the world to wear…",
+      "title": "Singapore charges man with assaulting el…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "One of the few dogs in the world to wear contact lenses qualifies for Crufts.",
-        "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts."
+        "Singapore charges man with assaulting elderly stall owner who patted his daughter's head.",
+        "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner."
       ],
       "vocab": [
         {
-          "w": "contact",
+          "w": "singapore",
           "cn": "（查词典）"
         },
         {
-          "w": "qualifies",
+          "w": "charges",
           "cn": "（查词典）"
         },
         {
-          "w": "working",
+          "w": "assaulting",
           "cn": "（查词典）"
         },
         {
-          "w": "bearded",
+          "w": "elderly",
           "cn": "（查词典）"
         },
         {
-          "w": "retirement",
+          "w": "daughter's",
           "cn": "（查词典）"
         },
         {
-          "w": "competing",
+          "w": "alleged",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "'It's bombs, not thunder': Cubans at hom…",
+      "title": "AI allegations against award-winning Aus…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "'It's bombs, not thunder': Cubans at home and abroad react.",
-        "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow."
+        "AI allegations against award-winning Australian writer prompt magazine to remove stories.",
+        "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
       ],
       "vocab": [
         {
-          "w": "thunder'",
+          "w": "allegations",
           "cn": "（查词典）"
         },
         {
-          "w": "government",
+          "w": "award-winning",
           "cn": "（查词典）"
         },
         {
-          "w": "citizens",
+          "w": "australian",
           "cn": "（查词典）"
         },
         {
-          "w": "prepare",
+          "w": "magazine",
           "cn": "（查词典）"
         },
         {
-          "w": "possible",
+          "w": "stories",
           "cn": "（查词典）"
         },
         {
-          "w": "official",
+          "w": "journal",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

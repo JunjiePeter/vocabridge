@@ -1,11 +1,275 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-29",
+  "name": "The Economist · Latest · 2026-12-30",
   "type": "passage",
-  "generatedAt": "2026-12-29T08:29:10.902Z",
+  "generatedAt": "2026-12-30T08:03:27.434Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "Surging electricity investment is transf…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "sentences": [
+        "Surging electricity investment is transforming life in the global south.",
+        "Its power systems are developing very differently to those of the rich world"
+      ],
+      "vocab": [
+        {
+          "w": "surging",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "electricity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "investment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "transforming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "developing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "The thorny politics of America’s strike …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
+      "sentences": [
+        "The thorny politics of America’s strike on Cuba.",
+        "Donald Trump’s military power and political strength are diverging"
+      ],
+      "vocab": [
+        {
+          "w": "strength",
+          "cn": "优势"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "military",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "political",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "diverging",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The chip war has entered a dangerous new…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+      "sentences": [
+        "The chip war has entered a dangerous new phase.",
+        "America’s latest round of export controls is the toughest yet"
+      ],
+      "vocab": [
+        {
+          "w": "entered",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dangerous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "controls",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "toughest",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "China’s regional cuisines are having a m…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/chinas-regional-cuisines-are-having-a-moment",
+      "sentences": [
+        "Our weekly podcast on China.",
+        "This week, we travel to Fujian province to explore the global rise of local fare"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "province",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "explore",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/29/chinas-regional-cuisines-are-having-a-moment",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "Will the stock market crash at last in 2…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+      "sentences": [
+        "Will the stock market crash at last in 2027?.",
+        "But growth in profits looks unsustainably hot"
+      ],
+      "vocab": [
+        {
+          "w": "profits",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unsustainably",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "South Sudan’s leaders have run the count…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
+      "sentences": [
+        "South Sudan’s leaders have run the country into the ground.",
+        "Outsiders who helped forge the state have let them do it"
+      ],
+      "vocab": [
+        {
+          "w": "leaders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outsiders",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Ironing man: rise of the home robots",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
+      "sentences": [
+        "Ironing man: rise of the home robots.",
+        "Also on the daily podcast: the politics of pink salt and day one of our night-sky series"
+      ],
+      "vocab": [
+        {
+          "w": "ironing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "politics",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "night-sky",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "New York versus Big Tech",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/new-york-versus-big-tech",
+      "sentences": [
+        "New York versus Big Tech.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/29/new-york-versus-big-tech",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-9",
       "title": "As Russia gets desperate, the grey zone …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +310,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-10",
       "title": "AI is making recruiters return to old ta…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -87,7 +351,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-11",
       "title": "China scoffs at America’s new chip contr…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -124,7 +388,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-12",
       "title": "The White House wants to overhaul Americ…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -154,266 +418,6 @@
         }
       ],
       "link": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Donald Trump’s justification for bombing…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
-      "sentences": [
-        "Donald Trump’s justification for bombing Cuba does not add up.",
-        "His administration has made no secret of its desire for regime change"
-      ],
-      "vocab": [
-        {
-          "w": "justification",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bombing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "Cuban ordeals: Trump launches strike",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike",
-      "sentences": [
-        "Cuban ordeals: Trump launches strike.",
-        "Also on the daily podcast: why did Agatha Christie disappear for 11 days?"
-      ],
-      "vocab": [
-        {
-          "w": "ordeals",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "launches",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christie",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disappear",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/28/cuban-ordeals-trump-launches-strike",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Why 2027 will test China’s economy",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy",
-      "sentences": [
-        "Why 2027 will test China’s economy.",
-        "A handpicked article read aloud from the latest issue of The Economist"
-      ],
-      "vocab": [
-        {
-          "w": "economy",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/28/why-2027-will-test-chinas-economy",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Cruise holidays are bigger than ever",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
-      "sentences": [
-        "Cruise holidays are bigger than ever.",
-        "Supersize vessels are luring ever more passengers"
-      ],
-      "vocab": [
-        {
-          "w": "holidays",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supersize",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "vessels",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Can America beat China in open AI models…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-      "sentences": [
-        "Can America beat China in open AI models?.",
-        "Amazon, Nvidia and others are taking up the fight"
-      ],
-      "vocab": [
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "Deaths from car crashes are rising in Am…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
-      "sentences": [
-        "Deaths from car crashes are rising in American cities.",
-        "Bigger cars are only part of the problem"
-      ],
-      "vocab": [
-        {
-          "w": "crashes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "american",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problem",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "Delhi is at last getting serious about c…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
-      "sentences": [
-        "Delhi is at last getting serious about cleaning up its air.",
-        "India’s capital has taken the first step in a very long journey"
-      ],
-      "vocab": [
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "serious",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cleaning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "capital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "journey",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Venezuela could be one of Donald Trump’s…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
-      "sentences": [
-        "Venezuela could be one of Donald Trump’s greatest foreign triumphs.",
-        "But an earlier foreign intervention is looking remarkably successful"
-      ],
-      "vocab": [
-        {
-          "w": "venezuela",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "greatest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "foreign",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "triumphs",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "earlier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "intervention",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/the-americas/2026/12/27/venezuela-could-be-one-of-donald-trumps-greatest-foreign-triumphs",
       "audio": ""
     }
   ]

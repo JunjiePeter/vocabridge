@@ -1,11 +1,159 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-29",
+  "name": "BBC News · Business · 2026-12-30",
   "type": "passage",
-  "generatedAt": "2026-12-29T08:29:10.790Z",
+  "generatedAt": "2026-12-30T08:03:27.370Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Google says cutting-edge AI code stolen …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Google says cutting-edge AI code stolen in Christmas hack.",
+        "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+      ],
+      "vocab": [
+        {
+          "w": "cutting-edge",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attacks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advanced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "systems",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "The end of the world? Why some experts a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "2026 saw apocalyptic predictions about the end of the world.",
+        "What are the real threats?"
+      ],
+      "vocab": [
+        {
+          "w": "apocalyptic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "predictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "threats",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Discount retailer Poundstretcher on brin…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Discount retailer Poundstretcher on brink of administration.",
+        "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+      ],
+      "vocab": [
+        {
+          "w": "discount",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "poundstretcher",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "administration",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "breathing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "India's biggest corporate feuds that wen…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "India's biggest corporate feuds that went public in 2026.",
+        "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
+      ],
+      "vocab": [
+        {
+          "w": "india's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "corporate",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "respected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conglomerates",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "navigating",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
       "title": "'I'm not a size 10!' - Your rights to re…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +194,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-6",
       "title": "Trump says he will not sign bill that pu…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +227,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-7",
       "title": "Singapore becomes first country to charg…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-8",
       "title": "Rail passengers in parts of UK urged not…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +309,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-9",
       "title": "Boxing Day sales footfall down 11% year …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -194,48 +342,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
-      "title": "Keep the labels and sell it straight awa…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
-        "From keeping labels intact to avoiding online scammers, experts share their tips."
-      ],
-      "vocab": [
-        {
-          "w": "straight",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unwanted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "keeping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "avoiding",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-10",
       "title": "Historic Paris BHV department store clos…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -276,7 +383,48 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-8",
+      "id": "rss-bbc-biz-11",
+      "title": "Keep the labels and sell it straight awa…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
+        "From keeping labels intact to avoiding online scammers, experts share their tips."
+      ],
+      "vocab": [
+        {
+          "w": "straight",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "unwanted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "christmas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "presents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "keeping",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoiding",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-12",
       "title": "Record rush to court before no-fault evi…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -310,170 +458,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Tobacco giant Imperial Brands set to lea…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover.",
-        "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
-      ],
-      "vocab": [
-        {
-          "w": "tobacco",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "imperial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "takeover",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "davidoff",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cigarettes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "company",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Demand for cash jumps in Canada after cy…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Demand for cash jumps in Canada after cyber-attack warning.",
-        "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
-      ],
-      "vocab": [
-        {
-          "w": "cyber-attack",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warning",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "canadians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reported",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "problems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "withdrawing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Sale of Meta smart glasses banned in Net…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Sale of Meta smart glasses banned in Netherlands.",
-        "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-      ],
-      "vocab": [
-        {
-          "w": "glasses",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "netherlands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "decision",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "incorrect",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "assessment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "products",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "South Korea's 'divorce of the century' c…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "South Korea's 'divorce of the century' closes as court confirms $700m settlement.",
-        "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
-      ],
-      "vocab": [
-        {
-          "w": "korea's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'divorce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "century'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "confirms",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "settlement",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "chairman's",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
