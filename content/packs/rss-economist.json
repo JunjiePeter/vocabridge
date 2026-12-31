@@ -1,77 +1,247 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-30",
+  "name": "The Economist · Latest · 2026-12-31",
   "type": "passage",
-  "generatedAt": "2026-12-30T08:03:27.434Z",
+  "generatedAt": "2026-12-31T08:04:55.717Z",
   "items": [
     {
       "id": "rss-economist-1",
-      "title": "Surging electricity investment is transf…",
+      "title": "What was the biggest news of 2026?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "intro": "原文：https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
       "sentences": [
-        "Surging electricity investment is transforming life in the global south.",
-        "Its power systems are developing very differently to those of the rich world"
+        "What was the biggest news of 2026?.",
+        "See who and what dominated the year"
       ],
       "vocab": [
         {
-          "w": "surging",
+          "w": "biggest",
           "cn": "（查词典）"
         },
         {
-          "w": "electricity",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investment",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "transforming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "systems",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "developing",
+          "w": "dominated",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "link": "https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
       "audio": ""
     },
     {
       "id": "rss-economist-2",
-      "title": "The thorny politics of America’s strike …",
+      "title": "2026 in covers",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
+      "intro": "原文：https://www.economist.com/interactive/christmas-specials/2026/12/30/the-year-in-covers",
       "sentences": [
-        "The thorny politics of America’s strike on Cuba.",
-        "Donald Trump’s military power and political strength are diverging"
+        "A look back at the breaking news and big ideas that made our front page"
       ],
       "vocab": [
         {
-          "w": "strength",
-          "cn": "优势"
-        },
+          "w": "breaking",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/30/the-year-in-covers",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "The real Stephen Hawking",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/30/the-real-stephen-hawking",
+      "sentences": [
+        "Our podcast on science and technology.",
+        "This week, biographer Graham Farmelo pulls back the curtain on the legendary physicist"
+      ],
+      "vocab": [
         {
-          "w": "politics",
+          "w": "podcast",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
+          "w": "science",
           "cn": "（查词典）"
         },
         {
-          "w": "military",
+          "w": "technology",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biographer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "farmelo",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "curtain",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/30/the-real-stephen-hawking",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "The UN’s inability to pick a leader show…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+      "sentences": [
+        "The UN’s inability to pick a leader shows a deeper malaise.",
+        "Division among its members is accelerating its descent into irrelevance"
+      ],
+      "vocab": [
+        {
+          "w": "inability",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "malaise",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "division",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "members",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "accelerating",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "descent",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "What to watch this week",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
+      "sentences": [
+        "What to watch this week.",
+        "Three retellings that work—and one that doesn’t"
+      ],
+      "vocab": [
+        {
+          "w": "retellings",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "“Artificial” and the trouble with big te…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
+      "sentences": [
+        "“Artificial” and the trouble with big tech on screen.",
+        "What makes AI important in real life also makes it hard to dramatise"
+      ],
+      "vocab": [
+        {
+          "w": "artificial",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trouble",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "important",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "dramatise",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
+      "title": "Raoni was the voice of all indigenous Am…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians",
+      "sentences": [
+        "Raoni was the voice of all indigenous Amazonians.",
+        "The tireless campaigner for conservation died on December 14th, aged around 94"
+      ],
+      "vocab": [
+        {
+          "w": "indigenous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "amazonians",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tireless",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "campaigner",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conservation",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "december",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-8",
+      "title": "Think the Supreme Court is too political…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
+      "sentences": [
+        "Think the Supreme Court is too political?",
+        "It used to be more so.",
+        "A justice and a historian grapple with the role of America’s highest court"
+      ],
+      "vocab": [
+        {
+          "w": "supreme",
           "cn": "（查词典）"
         },
         {
@@ -79,345 +249,127 @@
           "cn": "（查词典）"
         },
         {
-          "w": "diverging",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-3",
-      "title": "The chip war has entered a dangerous new…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
-      "sentences": [
-        "The chip war has entered a dangerous new phase.",
-        "America’s latest round of export controls is the toughest yet"
-      ],
-      "vocab": [
-        {
-          "w": "entered",
+          "w": "justice",
           "cn": "（查词典）"
         },
         {
-          "w": "dangerous",
+          "w": "historian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "grapple",
           "cn": "（查词典）"
         },
         {
           "w": "america",
           "cn": "（查词典）"
-        },
-        {
-          "w": "controls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "toughest",
-          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-4",
-      "title": "China’s regional cuisines are having a m…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/chinas-regional-cuisines-are-having-a-moment",
-      "sentences": [
-        "Our weekly podcast on China.",
-        "This week, we travel to Fujian province to explore the global rise of local fare"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "province",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "explore",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/29/chinas-regional-cuisines-are-having-a-moment",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-5",
-      "title": "Will the stock market crash at last in 2…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
-      "sentences": [
-        "Will the stock market crash at last in 2027?.",
-        "But growth in profits looks unsustainably hot"
-      ],
-      "vocab": [
-        {
-          "w": "profits",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unsustainably",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-6",
-      "title": "South Sudan’s leaders have run the count…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
-      "sentences": [
-        "South Sudan’s leaders have run the country into the ground.",
-        "Outsiders who helped forge the state have let them do it"
-      ],
-      "vocab": [
-        {
-          "w": "leaders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outsiders",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Ironing man: rise of the home robots",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
-      "sentences": [
-        "Ironing man: rise of the home robots.",
-        "Also on the daily podcast: the politics of pink salt and day one of our night-sky series"
-      ],
-      "vocab": [
-        {
-          "w": "ironing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "politics",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "night-sky",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "New York versus Big Tech",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/29/new-york-versus-big-tech",
-      "sentences": [
-        "New York versus Big Tech.",
-        "A handpicked article read aloud from the latest issue of The Economist"
-      ],
-      "vocab": [
-        {
-          "w": "handpicked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "article",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "economist",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/29/new-york-versus-big-tech",
+      "link": "https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
       "audio": ""
     },
     {
       "id": "rss-economist-9",
-      "title": "As Russia gets desperate, the grey zone …",
+      "title": "Battle of the theatrelands: Broadway v t…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+      "intro": "原文：https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
       "sentences": [
-        "As Russia gets desperate, the grey zone gets nastier.",
-        "A missile in Finland and a blast in Serbia look like retaliation for Ukraine"
+        "Battle of the theatrelands: Broadway v the West End.",
+        "But one is in better shape than the other"
       ],
       "vocab": [
         {
-          "w": "desperate",
+          "w": "theatrelands",
           "cn": "（查词典）"
         },
         {
-          "w": "nastier",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "missile",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "finland",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retaliation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
+          "w": "broadway",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/europe/2026/12/28/as-russia-gets-desperate-the-grey-zone-gets-nastier",
+      "link": "https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
       "audio": ""
     },
     {
       "id": "rss-economist-10",
-      "title": "AI is making recruiters return to old ta…",
+      "title": "A New Year message from the CEO",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+      "intro": "原文：https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
       "sentences": [
-        "AI is making recruiters return to old talent-hunting ways.",
-        "Bot-generated CVs are eroding the value of digital applications"
+        "A New Year message from the CEO.",
+        "Stew Pidd reflects on the future of AI"
       ],
       "vocab": [
         {
-          "w": "recruiters",
+          "w": "message",
           "cn": "（查词典）"
         },
         {
-          "w": "talent-hunting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "bot-generated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eroding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "digital",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "applications",
+          "w": "reflects",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+      "link": "https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
       "audio": ""
     },
     {
       "id": "rss-economist-11",
-      "title": "China scoffs at America’s new chip contr…",
+      "title": "More companies are inventing characters …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+      "intro": "原文：https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
       "sentences": [
-        "China scoffs at America’s new chip controls.",
-        "But its threats of retaliation betray its worries"
+        "More companies are inventing characters to boost their brand.",
+        "Some can even boost sales too"
       ],
       "vocab": [
         {
-          "w": "america",
+          "w": "companies",
           "cn": "（查词典）"
         },
         {
-          "w": "controls",
+          "w": "inventing",
           "cn": "（查词典）"
         },
         {
-          "w": "threats",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retaliation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "worries",
+          "w": "characters",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+      "link": "https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
       "audio": ""
     },
     {
       "id": "rss-economist-12",
-      "title": "The White House wants to overhaul Americ…",
+      "title": "Big tobacco’s last big deal",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+      "intro": "原文：https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
       "sentences": [
-        "The White House wants to overhaul America’s drugs regulator.",
-        "The agency has seen turnover, chaos and a few good ideas"
+        "Big tobacco’s last big deal.",
+        "Japan Tobacco and Altria bid for Imperial Brands"
       ],
       "vocab": [
         {
-          "w": "overhaul",
+          "w": "tobacco",
           "cn": "（查词典）"
         },
         {
-          "w": "america",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "regulator",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "turnover",
+          "w": "imperial",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
+      "link": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
       "audio": ""
     }
   ]

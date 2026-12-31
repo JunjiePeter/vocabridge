@@ -1,11 +1,216 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-30",
+  "name": "BBC News · Business · 2026-12-31",
   "type": "passage",
-  "generatedAt": "2026-12-30T08:03:27.370Z",
+  "generatedAt": "2026-12-31T08:04:55.524Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Trump signs legislation to ban Chinese c…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump signs legislation to ban Chinese cars from US market.",
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "actions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Boss of Gucci owner apologises after say…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows.",
+        "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+      ],
+      "vocab": [
+        {
+          "w": "apologises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spenders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outlets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reflect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "substance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "Rising costs and fears of blackouts: Ins…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on.",
+        "Questions are being raised about Britain's energy security and the system's increasing cost."
+      ],
+      "vocab": [
+        {
+          "w": "blackouts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "britain's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "security",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "system's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increasing",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Woolworths says cyber-attack cost the Au…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Woolworths says cyber-attack cost the Australian supermarket giant $647m.",
+        "The retailer shut down its website earlier this month after hackers gained access to its systems."
+      ],
+      "vocab": [
+        {
+          "w": "woolworths",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "website",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
+      "title": "Meta AI boss apologises for using slur a…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio.",
+        "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+      ],
+      "vocab": [
+        {
+          "w": "apologises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "calling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'stupid'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alexandr",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "apologised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "language",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-6",
       "title": "Google says cutting-edge AI code stolen …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +247,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-7",
       "title": "The end of the world? Why some experts a…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -71,7 +276,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-8",
       "title": "Discount retailer Poundstretcher on brin…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -112,7 +317,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
+      "id": "rss-bbc-biz-9",
       "title": "India's biggest corporate feuds that wen…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -153,7 +358,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-10",
       "title": "'I'm not a size 10!' - Your rights to re…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -194,7 +399,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-11",
       "title": "Trump says he will not sign bill that pu…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -227,7 +432,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-12",
       "title": "Singapore becomes first country to charg…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -265,199 +470,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Rail passengers in parts of UK urged not…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services.",
-        "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland."
-      ],
-      "vocab": [
-        {
-          "w": "passengers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "disruption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "'extremely",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "services",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "authorities",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "popular",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "Boxing Day sales footfall down 11% year …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Boxing Day sales footfall down 11% year on year.",
-        "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
-      ],
-      "vocab": [
-        {
-          "w": "footfall",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "figures",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "software",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "destinations",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "Historic Paris BHV department store clos…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Historic Paris BHV department store closes after 170 years.",
-        "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
-      ],
-      "vocab": [
-        {
-          "w": "historic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "department",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "closure",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "follows",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "difficulties",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "takeover",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Keep the labels and sell it straight awa…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents.",
-        "From keeping labels intact to avoiding online scammers, experts share their tips."
-      ],
-      "vocab": [
-        {
-          "w": "straight",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "unwanted",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "keeping",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "avoiding",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Record rush to court before no-fault evi…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Record rush to court before no-fault evictions ended.",
-        "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings."
-      ],
-      "vocab": [
-        {
-          "w": "no-fault",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "abolished",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "landlords",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "proceedings",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

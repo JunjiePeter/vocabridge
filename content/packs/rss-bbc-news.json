@@ -1,365 +1,188 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-30",
+  "name": "BBC News · Top Stories · 2026-12-31",
   "type": "passage",
-  "generatedAt": "2026-12-30T08:03:27.248Z",
+  "generatedAt": "2026-12-31T08:04:55.488Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Trump says US talking to Cuba 'on daily …",
+      "title": "Wallace & Gromit's Nick Park, Strictly's…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump says US talking to Cuba 'on daily basis' after strikes.",
-        "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited."
+        "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list.",
+        "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
       ],
       "vocab": [
         {
-          "w": "talking",
+          "w": "wallace",
           "cn": "（查词典）"
         },
         {
-          "w": "strikes",
+          "w": "gromit's",
           "cn": "（查词典）"
         },
         {
-          "w": "extremely",
+          "w": "strictly's",
           "cn": "（查词典）"
         },
         {
-          "w": "figures",
+          "w": "shirley",
           "cn": "（查词典）"
         },
         {
-          "w": "washington's",
+          "w": "honours",
           "cn": "（查词典）"
         },
         {
-          "w": "patience",
+          "w": "recognised",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Cuba backlash at UN meeting puts distanc…",
+      "title": "Mums who campaigned for social media age…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cuba backlash at UN meeting puts distance between US and European allies.",
-        "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
+        "Mums who campaigned for social media age restrictions get honours.",
+        "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
       ],
       "vocab": [
         {
-          "w": "backlash",
+          "w": "campaigned",
           "cn": "（查词典）"
         },
         {
-          "w": "meeting",
+          "w": "restrictions",
           "cn": "（查词典）"
         },
         {
-          "w": "distance",
+          "w": "honours",
           "cn": "（查词典）"
         },
         {
-          "w": "european",
+          "w": "campbell",
           "cn": "（查词典）"
         },
         {
-          "w": "bateman",
+          "w": "awarded",
           "cn": "（查词典）"
         },
         {
-          "w": "explains",
+          "w": "services",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Cubans tell of anxiety and fears over wh…",
+      "title": "Trump signs legislation to ban Chinese c…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cubans tell of anxiety and fears over what could follow US strikes.",
-        "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+        "Trump signs legislation to ban Chinese cars from US market.",
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
       ],
       "vocab": [
         {
-          "w": "anxiety",
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "chinese",
           "cn": "（查词典）"
         },
         {
-          "w": "strikes",
+          "w": "measure",
           "cn": "（查词典）"
         },
         {
-          "w": "shipyard",
+          "w": "biggest",
           "cn": "（查词典）"
         },
         {
-          "w": "feeling",
+          "w": "industry",
           "cn": "（查词典）"
         },
         {
-          "w": "uncertain",
+          "w": "actions",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Google says cutting-edge AI code stolen …",
+      "title": "Rising costs and fears of blackouts: Ins…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Google says cutting-edge AI code stolen in Christmas hack.",
-        "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+        "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on.",
+        "Questions are being raised about Britain's energy security and the system's increasing cost."
       ],
       "vocab": [
         {
-          "w": "cutting-edge",
+          "w": "blackouts",
           "cn": "（查词典）"
         },
         {
-          "w": "christmas",
+          "w": "britain's",
           "cn": "（查词典）"
         },
         {
-          "w": "cyber-attacks",
+          "w": "questions",
           "cn": "（查词典）"
         },
         {
-          "w": "advanced",
+          "w": "security",
           "cn": "（查词典）"
         },
         {
-          "w": "systems",
+          "w": "system's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "increasing",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Philomena Lee, whose 50-year search for …",
+      "title": "Cold health alert as Storm Eric threaten…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93.",
-        "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
-      ],
-      "vocab": [
-        {
-          "w": "philomena",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inspired",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "oscar-nominated",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "adoption",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "real-world",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-6",
-      "title": "The end of the world? Why some experts a…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "2026 saw apocalyptic predictions about the end of the world.",
-        "What are the real threats?"
-      ],
-      "vocab": [
-        {
-          "w": "apocalyptic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threats",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "Beau Greaves' record-breaking run at Wor…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion.",
-        "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit."
-      ],
-      "vocab": [
-        {
-          "w": "greaves'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "record-breaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "championship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ex-champion",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "produces",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "stunning",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "'Giant of Northern Soul' DJ Russ Winstan…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'Giant of Northern Soul' DJ Russ Winstanley dies.",
-        "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973."
-      ],
-      "vocab": [
-        {
-          "w": "northern",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "winstanley",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "founded",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "legendary",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "all-nighters",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "Newly released government files show con…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Newly released government files show concerns over George Best's funeral funding.",
-        "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral."
-      ],
-      "vocab": [
-        {
-          "w": "released",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "government",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "concerns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "funeral",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "funding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "information",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Snow and ice warnings for parts of UK as…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Snow and ice warnings for parts of UK as colder weather set to arrive.",
+        "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day.",
         "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
       ],
       "vocab": [
         {
-          "w": "warnings",
+          "w": "threatens",
           "cn": "（查词典）"
         },
         {
@@ -379,89 +202,290 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-6",
+      "title": "The dogs that survived a house of 'horro…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "The dogs that survived a house of 'horror' and found loving homes.",
+        "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry."
+      ],
+      "vocab": [
+        {
+          "w": "survived",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'horror'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rescued",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "tickhill",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reunited",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "special",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-7",
+      "title": "England's record-breaking coastal path f…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "England's record-breaking coastal path facing rerouting in battle with sea.",
+        "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
+      ],
+      "vocab": [
+        {
+          "w": "england's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "record-breaking",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "coastal",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "rerouting",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "world's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "longest",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Watch: On the ground in Cuba after US st…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Watch: On the ground in Cuba after US strikes.",
+        "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
+      ],
+      "vocab": [
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attacked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "warehouse",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "claiming",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "facility",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "New year ceasefire between Russia and Uk…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "New year ceasefire between Russia and Ukraine appears to be holding.",
+        "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+      ],
+      "vocab": [
+        {
+          "w": "ceasefire",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ukraine",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "appears",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "holding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "evening",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "january",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "Tour bus crashes in Turkey, killing 23 a…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Tour bus crashes in Turkey, killing 23 and injuring 25.",
+        "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says."
+      ],
+      "vocab": [
+        {
+          "w": "crashes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "killing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "injuring",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "plunged",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "mountainous",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "eastern",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-11",
-      "title": "Singapore charges man with assaulting el…",
+      "title": "Claudia Winkleman on the 'total differen…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Singapore charges man with assaulting elderly stall owner who patted his daughter's head.",
-        "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner."
+        "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players.",
+        "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game."
       ],
       "vocab": [
         {
-          "w": "singapore",
+          "w": "claudia",
           "cn": "（查词典）"
         },
         {
-          "w": "charges",
+          "w": "winkleman",
           "cn": "（查词典）"
         },
         {
-          "w": "assaulting",
+          "w": "difference'",
           "cn": "（查词典）"
         },
         {
-          "w": "elderly",
+          "w": "civilian",
           "cn": "（查词典）"
         },
         {
-          "w": "daughter's",
+          "w": "celebrity",
           "cn": "（查词典）"
         },
         {
-          "w": "alleged",
+          "w": "traitors",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-12",
-      "title": "AI allegations against award-winning Aus…",
+      "title": "California's Rose Parade postponed for f…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "AI allegations against award-winning Australian writer prompt magazine to remove stories.",
-        "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
+        "California's Rose Parade postponed for first time ever over relentless storm.",
+        "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
       ],
       "vocab": [
         {
-          "w": "allegations",
+          "w": "california's",
           "cn": "（查词典）"
         },
         {
-          "w": "award-winning",
+          "w": "postponed",
           "cn": "（查词典）"
         },
         {
-          "w": "australian",
+          "w": "relentless",
           "cn": "（查词典）"
         },
         {
-          "w": "magazine",
+          "w": "popular",
           "cn": "（查词典）"
         },
         {
-          "w": "stories",
+          "w": "flower-covered",
           "cn": "（查词典）"
         },
         {
-          "w": "journal",
+          "w": "weather",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

@@ -1,11 +1,171 @@
 {
   "id": "rss-bbc-tech",
-  "name": "BBC News · Technology · 2026-12-30",
+  "name": "BBC News · Technology · 2026-12-31",
   "type": "passage",
-  "generatedAt": "2026-12-30T08:03:27.261Z",
+  "generatedAt": "2026-12-31T08:04:55.505Z",
   "items": [
     {
       "id": "rss-bbc-tech-1",
+      "title": "Trump signs legislation to ban Chinese c…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump signs legislation to ban Chinese cars from US market.",
+        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      ],
+      "vocab": [
+        {
+          "w": "legislation",
+          "cn": "法规"
+        },
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "measure",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "biggest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "industry",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "actions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-2",
+      "title": "Woolworths says cyber-attack cost the Au…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Woolworths says cyber-attack cost the Australian supermarket giant $647m.",
+        "The retailer shut down its website earlier this month after hackers gained access to its systems."
+      ],
+      "vocab": [
+        {
+          "w": "woolworths",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "website",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-3",
+      "title": "Snapchat owner agrees to pay up to $500m…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Snapchat owner agrees to pay up to $500m in US child safety settlement.",
+        "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
+      ],
+      "vocab": [
+        {
+          "w": "snapchat",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "settlement",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "introduce",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "features",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "screen-time",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-4",
+      "title": "Meta AI boss apologises for using slur a…",
+      "source": "BBC News · Technology · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "科技",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio.",
+        "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+      ],
+      "vocab": [
+        {
+          "w": "apologises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "calling",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "'stupid'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "alexandr",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "apologised",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "language",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-tech-5",
       "title": "Google says cutting-edge AI code stolen …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -42,7 +202,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-2",
+      "id": "rss-bbc-tech-6",
       "title": "VR glasses, new Xbox and 116-inch TVs - …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +239,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-3",
+      "id": "rss-bbc-tech-7",
       "title": "Singapore becomes first country to charg…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -120,7 +280,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-4",
+      "id": "rss-bbc-tech-8",
       "title": "Indian courts have more than 50 million …",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -161,7 +321,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-5",
+      "id": "rss-bbc-tech-9",
       "title": "German voice actors who fear being dubbe…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -202,7 +362,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-6",
+      "id": "rss-bbc-tech-10",
       "title": "China warns of global economic chaos ove…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -235,7 +395,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-7",
+      "id": "rss-bbc-tech-11",
       "title": "Sale of Meta smart glasses banned in Net…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -276,7 +436,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-tech-8",
+      "id": "rss-bbc-tech-12",
       "title": "Musk's SpaceX says it restricted satelli…",
       "source": "BBC News · Technology · 个人学习用",
       "accent": "en-GB",
@@ -314,158 +474,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-9",
-      "title": "Anthropic's internal AI agents could che…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Anthropic's internal AI agents could cheat safety controls, report says.",
-        "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-      ],
-      "vocab": [
-        {
-          "w": "potential",
-          "cn": "潜在的；潜力"
-        },
-        {
-          "w": "anthropic's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "internal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "controls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "independent",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "researchers",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-10",
-      "title": "Why new US chip controls will be all but…",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why new US chip controls will be all but impossible to enforce.",
-        "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
-      ],
-      "vocab": [
-        {
-          "w": "undermine",
-          "cn": "削弱"
-        },
-        {
-          "w": "restrict",
-          "cn": "限制"
-        },
-        {
-          "w": "controls",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "impossible",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "enforce",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "experts",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-11",
-      "title": "Why TV prices are beating inflation",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Why TV prices are beating inflation.",
-        "When most things are getting more expensive, televisions have become better value."
-      ],
-      "vocab": [
-        {
-          "w": "beating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inflation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "getting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "expensive",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "televisions",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-tech-12",
-      "title": "Major Xbox outage resolved after gamers …",
-      "source": "BBC News · Technology · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "科技",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Major Xbox outage resolved after gamers were unable to log in and play games.",
-        "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
-      ],
-      "vocab": [
-        {
-          "w": "resolved",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "investigating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "working",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "possible",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
