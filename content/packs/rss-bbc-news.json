@@ -1,491 +1,451 @@
 {
   "id": "rss-bbc-news",
-  "name": "BBC News · Top Stories · 2026-12-31",
+  "name": "BBC News · Top Stories · 2027-01-01",
   "type": "passage",
-  "generatedAt": "2026-12-31T08:04:55.488Z",
+  "generatedAt": "2027-01-01T08:35:13.003Z",
   "items": [
     {
       "id": "rss-bbc-news-1",
-      "title": "Wallace & Gromit's Nick Park, Strictly's…",
+      "title": "Watch: Fireworks, drones and bell tollin…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list.",
-        "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
+        "Watch: Fireworks, drones and bell tolling at new year celebrations across the world.",
+        "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
       ],
       "vocab": [
         {
-          "w": "wallace",
+          "w": "fireworks",
           "cn": "（查词典）"
         },
         {
-          "w": "gromit's",
+          "w": "tolling",
           "cn": "（查词典）"
         },
         {
-          "w": "strictly's",
+          "w": "celebrations",
           "cn": "（查词典）"
         },
         {
-          "w": "shirley",
+          "w": "revellers",
           "cn": "（查词典）"
         },
         {
-          "w": "honours",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "recognised",
+          "w": "welcomed",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-2",
-      "title": "Mums who campaigned for social media age…",
+      "title": "Energy bills rise for millions as new pr…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Mums who campaigned for social media age restrictions get honours.",
-        "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
+        "Energy bills rise for millions as new price cap kicks in.",
+        "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment."
       ],
       "vocab": [
         {
-          "w": "campaigned",
+          "w": "millions",
           "cn": "（查词典）"
         },
         {
-          "w": "restrictions",
+          "w": "million",
           "cn": "（查词典）"
         },
         {
-          "w": "honours",
+          "w": "households",
           "cn": "（查词典）"
         },
         {
-          "w": "campbell",
+          "w": "receive",
           "cn": "（查词典）"
         },
         {
-          "w": "awarded",
+          "w": "one-off",
           "cn": "（查词典）"
         },
         {
-          "w": "services",
+          "w": "payment",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-3",
-      "title": "Trump signs legislation to ban Chinese c…",
+      "title": "Storm Eric brings New Year's Day snow an…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Trump signs legislation to ban Chinese cars from US market.",
-        "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+        "Storm Eric brings New Year's Day snow and wind warnings for parts of UK.",
+        "Some snow, ice and strong winds are in the forecast as people celebrate the new year."
       ],
       "vocab": [
         {
-          "w": "legislation",
-          "cn": "法规"
-        },
-        {
-          "w": "chinese",
+          "w": "warnings",
           "cn": "（查词典）"
         },
         {
-          "w": "measure",
+          "w": "forecast",
           "cn": "（查词典）"
         },
         {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "industry",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "actions",
+          "w": "celebrate",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-4",
-      "title": "Rising costs and fears of blackouts: Ins…",
+      "title": "Two arrested after man dies in Slough tr…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on.",
-        "Questions are being raised about Britain's energy security and the system's increasing cost."
+        "Two arrested after man dies in Slough triple stabbing.",
+        "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say."
       ],
       "vocab": [
         {
-          "w": "blackouts",
+          "w": "arrested",
           "cn": "（查词典）"
         },
         {
-          "w": "britain's",
+          "w": "stabbing",
           "cn": "（查词典）"
         },
         {
-          "w": "questions",
+          "w": "another",
           "cn": "（查词典）"
         },
         {
-          "w": "security",
+          "w": "hospital",
           "cn": "（查词典）"
         },
         {
-          "w": "system's",
+          "w": "serious",
           "cn": "（查词典）"
         },
         {
-          "w": "increasing",
+          "w": "condition",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-5",
-      "title": "Cold health alert as Storm Eric threaten…",
+      "title": "Lifelong smoking ban for under-18s start…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day.",
-        "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+        "Lifelong smoking ban for under-18s starts in UK.",
+        "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers."
       ],
       "vocab": [
         {
-          "w": "threatens",
+          "w": "lifelong",
           "cn": "（查词典）"
         },
         {
-          "w": "weather",
+          "w": "smoking",
           "cn": "（查词典）"
         },
         {
-          "w": "returns",
+          "w": "onwards",
           "cn": "（查词典）"
         },
         {
-          "w": "scotland",
+          "w": "cigarettes",
           "cn": "（查词典）"
         },
         {
-          "w": "england",
+          "w": "tobacco",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "legally",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
       "id": "rss-bbc-news-6",
-      "title": "The dogs that survived a house of 'horro…",
+      "title": "Poker player, pilot and part-time wrestl…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "The dogs that survived a house of 'horror' and found loving homes.",
-        "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry."
+        "Poker player, pilot and part-time wrestler among new Traitors contestants.",
+        "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher."
       ],
       "vocab": [
         {
-          "w": "survived",
+          "w": "part-time",
           "cn": "（查词典）"
         },
         {
-          "w": "'horror'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rescued",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tickhill",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reunited",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "special",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-7",
-      "title": "England's record-breaking coastal path f…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "England's record-breaking coastal path facing rerouting in battle with sea.",
-        "The world's longest managed coastal path is having to be moved inland because of the forces of nature."
-      ],
-      "vocab": [
-        {
-          "w": "england's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "record-breaking",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "coastal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "rerouting",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "world's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "longest",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-8",
-      "title": "Watch: On the ground in Cuba after US st…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Watch: On the ground in Cuba after US strikes.",
-        "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
-      ],
-      "vocab": [
-        {
-          "w": "strikes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "attacked",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warehouse",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "claiming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "facility",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-9",
-      "title": "New year ceasefire between Russia and Uk…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "New year ceasefire between Russia and Ukraine appears to be holding.",
-        "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-      ],
-      "vocab": [
-        {
-          "w": "ceasefire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "ukraine",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "appears",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "holding",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "evening",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-10",
-      "title": "Tour bus crashes in Turkey, killing 23 a…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Tour bus crashes in Turkey, killing 23 and injuring 25.",
-        "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says."
-      ],
-      "vocab": [
-        {
-          "w": "crashes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "killing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "injuring",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "plunged",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mountainous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "eastern",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-news-11",
-      "title": "Claudia Winkleman on the 'total differen…",
-      "source": "BBC News · Top Stories · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players.",
-        "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game."
-      ],
-      "vocab": [
-        {
-          "w": "claudia",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "winkleman",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "difference'",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "civilian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "celebrity",
+          "w": "wrestler",
           "cn": "（查词典）"
         },
         {
           "w": "traitors",
           "cn": "（查词典）"
+        },
+        {
+          "w": "contestants",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "include",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "political",
+          "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-news-12",
-      "title": "California's Rose Parade postponed for f…",
+      "id": "rss-bbc-news-7",
+      "title": "US raises tariffs on Canadian vehicles i…",
       "source": "BBC News · Top Stories · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "时事新闻",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "California's Rose Parade postponed for first time ever over relentless storm.",
-        "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
+        "US raises tariffs on Canadian vehicles in trade war escalation.",
+        "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
       ],
       "vocab": [
         {
-          "w": "california's",
+          "w": "escalation",
+          "cn": "升级上报"
+        },
+        {
+          "w": "tariffs",
           "cn": "（查词典）"
         },
         {
-          "w": "postponed",
+          "w": "canadian",
           "cn": "（查词典）"
         },
         {
-          "w": "relentless",
+          "w": "vehicles",
           "cn": "（查词典）"
         },
         {
-          "w": "popular",
+          "w": "experts",
           "cn": "（查词典）"
         },
         {
-          "w": "flower-covered",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weather",
+          "w": "disrupt",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-8",
+      "title": "Child killer Mary Bell has died",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Child killer Mary Bell has died.",
+        "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
+      ],
+      "vocab": [
+        {
+          "w": "newcastle",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-9",
+      "title": "'They only want change' - One Cuban's ho…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'They only want change' - One Cuban's hope for the future of the island.",
+        "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December."
+      ],
+      "vocab": [
+        {
+          "w": "change'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cuban's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revolution",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "targeted",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-10",
+      "title": "More than 30 dead and dozens missing in …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "More than 30 dead and dozens missing in Kashmir avalanche that buried village.",
+        "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+      ],
+      "vocab": [
+        {
+          "w": "missing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "kashmir",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avalanche",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "village",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "expected",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "operations",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-11",
+      "title": "'Nothing imminent' planned against Iran,…",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes.",
+        "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+      ],
+      "vocab": [
+        {
+          "w": "'nothing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "imminent'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "planned",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reports",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weighing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "strikes",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-news-12",
+      "title": "Weekly quiz: Which famous location does …",
+      "source": "BBC News · Top Stories · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "时事新闻",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Weekly quiz: Which famous location does this puppy call his new home?.",
+        "How much attention did you pay to what happened in the world over the past seven days?"
+      ],
+      "vocab": [
+        {
+          "w": "location",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "attention",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "happened",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

@@ -1,11 +1,167 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2026-12-31",
+  "name": "BBC News · Business · 2027-01-01",
   "type": "passage",
-  "generatedAt": "2026-12-31T08:04:55.524Z",
+  "generatedAt": "2027-01-01T08:35:13.260Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Trump raises US auto tariffs on Canada i…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Trump raises US auto tariffs on Canada in trade war escalation.",
+        "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+      ],
+      "vocab": [
+        {
+          "w": "escalation",
+          "cn": "升级上报"
+        },
+        {
+          "w": "tariffs",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "experts",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "disrupt",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america's",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "automotive",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
+      "title": "Why has the US banned Chinese cars?",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Why has the US banned Chinese cars?.",
+        "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+      ],
+      "vocab": [
+        {
+          "w": "chinese",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "advanced",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "subsidies",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cheaper",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-3",
+      "title": "From Gucci to Lululemon: How a boss's bl…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "From Gucci to Lululemon: How a boss's blunder can hurt a business.",
+        "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
+      ],
+      "vocab": [
+        {
+          "w": "lululemon",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "blunder",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "company",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "leaders'",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "ill-judged",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-4",
+      "title": "Household energy bills forecast to fall …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Household energy bills forecast to fall in spring - but by just 1%.",
+        "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+      ],
+      "vocab": [
+        {
+          "w": "insight",
+          "cn": "洞见"
+        },
+        {
+          "w": "household",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forecast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "january",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consultancy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-5",
       "title": "Trump signs legislation to ban Chinese c…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,48 +202,32 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
-      "title": "Boss of Gucci owner apologises after say…",
+      "id": "rss-bbc-biz-6",
+      "title": "Bet365 boss gets £276m payout but profit…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
       "level": "6.5-7.5",
       "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
       "sentences": [
-        "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows.",
-        "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+        "Bet365 boss gets £276m payout but profits fall.",
+        "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
       ],
       "vocab": [
         {
-          "w": "apologises",
+          "w": "profits",
           "cn": "（查词典）"
         },
         {
-          "w": "spenders",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "outlets",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "comments",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reflect",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "substance",
+          "w": "founded",
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-7",
       "title": "Rising costs and fears of blackouts: Ins…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -128,48 +268,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-4",
-      "title": "Woolworths says cyber-attack cost the Au…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Woolworths says cyber-attack cost the Australian supermarket giant $647m.",
-        "The retailer shut down its website earlier this month after hackers gained access to its systems."
-      ],
-      "vocab": [
-        {
-          "w": "woolworths",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cyber-attack",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "australian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "supermarket",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retailer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "website",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-5",
+      "id": "rss-bbc-biz-8",
       "title": "Meta AI boss apologises for using slur a…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -210,7 +309,89 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-6",
+      "id": "rss-bbc-biz-9",
+      "title": "Woolworths says cyber-attack cost the Au…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Woolworths says cyber-attack cost the Australian supermarket giant $647m.",
+        "The retailer shut down its website earlier this month after hackers gained access to its systems."
+      ],
+      "vocab": [
+        {
+          "w": "woolworths",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "cyber-attack",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "australian",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "supermarket",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "retailer",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "website",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-10",
+      "title": "Boss of Gucci owner apologises after say…",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows.",
+        "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+      ],
+      "vocab": [
+        {
+          "w": "apologises",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "spenders",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "outlets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "comments",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "reflect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "substance",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-11",
       "title": "Google says cutting-edge AI code stolen …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -247,7 +428,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-7",
+      "id": "rss-bbc-biz-12",
       "title": "The end of the world? Why some experts a…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -273,203 +454,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-8",
-      "title": "Discount retailer Poundstretcher on brin…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Discount retailer Poundstretcher on brink of administration.",
-        "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
-      ],
-      "vocab": [
-        {
-          "w": "discount",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "retailer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "poundstretcher",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "administration",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "business",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "breathing",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-9",
-      "title": "India's biggest corporate feuds that wen…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "India's biggest corporate feuds that went public in 2026.",
-        "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
-      ],
-      "vocab": [
-        {
-          "w": "india's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biggest",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "corporate",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "respected",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conglomerates",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "navigating",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-10",
-      "title": "'I'm not a size 10!' - Your rights to re…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "'I'm not a size 10!' - Your rights to return Christmas presents.",
-        "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
-      ],
-      "vocab": [
-        {
-          "w": "christmas",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "presents",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "consumers",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "various",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "returns",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "exchanges",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-11",
-      "title": "Trump says he will not sign bill that pu…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Trump says he will not sign bill that puts tight limits on AI chip exports.",
-        "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-      ],
-      "vocab": [
-        {
-          "w": "exports",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "relationship",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forward",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "signature",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "Singapore becomes first country to charg…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal.",
-        "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-      ],
-      "vocab": [
-        {
-          "w": "singapore",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "becomes",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "country",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "megaspeed",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scandal",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "scrutiny",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]

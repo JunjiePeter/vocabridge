@@ -1,127 +1,209 @@
 {
   "id": "rss-ted",
-  "name": "TED Talks · Daily · 2026-12-31",
+  "name": "TED Talks · Daily · 2027-01-01",
   "type": "passage",
-  "generatedAt": "2026-12-31T08:04:56.138Z",
+  "generatedAt": "2027-01-01T08:35:13.853Z",
   "items": [
     {
       "id": "rss-ted-1",
-      "title": "Can you picture things in your mind? I c…",
+      "title": "Sitting all day is killing you — here's …",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
       "level": "6.5-8.0",
       "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/alexrosenthal26",
+      "intro": "原文：http://go.ted.com/manoushzomorodi26",
       "sentences": [
-        "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft.",
-        "What do you see in your mind when you visualize this scene?",
-        "For Alex Rosenthal (and many others), the answer is: absolutely nothing.",
-        "Exploring the fascinating science of aphantasia, or the inability to generate mental images, he shows why our minds are much more different than we think.",
+        "You've heard that too much time online is bad for your mental health, but what is it doing to your body?",
+        "In this energizing talk, journalist and author Manoush Zomorodi explains how tech habits (including sitting all day) affect your physical health, from making you feel exhausted to raising rates of chronic illness.",
+        "With early results from a 20,000-person experiment, she shares a practical solution to go from \"wired and tired\" to feeling healthier and more productive.",
         "(This episode originally aired in January 2026.) Hosted on Acast.",
         "See acast.com/privacy for more information."
       ],
       "vocab": [
         {
-          "w": "generate",
-          "cn": "产生"
-        },
-        {
-          "w": "picture",
+          "w": "energizing",
           "cn": "（查词典）"
         },
         {
-          "w": "crash-lands",
+          "w": "journalist",
           "cn": "（查词典）"
         },
         {
-          "w": "approaches",
+          "w": "manoush",
           "cn": "（查词典）"
         },
         {
-          "w": "spacecraft",
+          "w": "zomorodi",
           "cn": "（查词典）"
         },
         {
-          "w": "visualize",
+          "w": "explains",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "sitting",
           "cn": "（查词典）"
         }
       ],
-      "link": "http://go.ted.com/alexrosenthal26",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3"
+      "link": "http://go.ted.com/manoushzomorodi26",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f527a69a9a3f69cd1ed/media.mp3"
     },
     {
       "id": "rss-ted-2",
-      "title": "The rising cost of dissent in America | …",
+      "title": "Stress resets, the ultimate mental healt…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
       "level": "6.5-8.0",
       "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/milestaylor",
+      "intro": "原文：http://ted.com/podcasts",
       "sentences": [
-        "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life.",
-        "(This talk contains mature language.) (This episode originally aired in May 2026.) Hosted on Acast.",
+        "Stress is contagious — but so is calm.",
+        "Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can practice anywhere to break the spiral before it starts.",
+        "(This episode originally aired in March 2026.) Hosted on Acast.",
         "See acast.com/privacy for more information."
       ],
       "vocab": [
         {
-          "w": "national",
+          "w": "contagious",
           "cn": "（查词典）"
         },
         {
-          "w": "security",
+          "w": "psychologist",
           "cn": "（查词典）"
         },
         {
-          "w": "official",
+          "w": "explains",
           "cn": "（查词典）"
         },
         {
-          "w": "personal",
+          "w": "stressful",
           "cn": "（查词典）"
         },
         {
-          "w": "account",
+          "w": "snowball",
           "cn": "（查词典）"
         },
         {
-          "w": "broader",
+          "w": "immediate",
           "cn": "（查词典）"
         }
       ],
-      "link": "http://go.ted.com/milestaylor",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3"
+      "link": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f2c7a69a9a3f69cd1ec/media.mp3"
     },
     {
       "id": "rss-ted-3",
-      "title": "Is AI turning us all into the same perso…",
+      "title": "I taught rats to drive. They taught me t…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
       "level": "6.5-8.0",
       "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/sandramatz",
+      "intro": "原文：http://go.ted.com/kellylambert",
       "sentences": [
-        "When you need to make a decision, you might turn to AI for advice.",
-        "But what happens when you let algorithms decide more and more things for you?",
-        "Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly flattening what makes you unique.",
-        "Hear her tips for how to use AI to fuel your curiosity and expand your world instead.",
-        "(This episode originally aired in August 2026.) Hosted on Acast.",
+        "What can happy rats teach us about human joy?",
+        "Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something surprising about how effort and anticipation affect the brain.",
+        "The experiment opens new questions about how reward, agency and \"behaviorceuticals\" might help build resilience and support mental health.",
+        "(This episode originally aired in March 2026.) Hosted on Acast.",
         "See acast.com/privacy for more information."
       ],
       "vocab": [
         {
-          "w": "decision",
+          "w": "resilience",
+          "cn": "抗压与复原力"
+        },
+        {
+          "w": "behavioral",
           "cn": "（查词典）"
         },
         {
-          "w": "happens",
+          "w": "neuroscientist",
           "cn": "（查词典）"
         },
         {
-          "w": "algorithms",
+          "w": "lambert",
           "cn": "（查词典）"
         },
         {
-          "w": "computational",
+          "w": "describes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "trained",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://go.ted.com/kellylambert",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f017a69a9a3f69cd1eb/media.mp3"
+    },
+    {
+      "id": "rss-ted-4",
+      "title": "Why I’m obsessed with health wearables (…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://ted.com/podcasts",
+      "sentences": [
+        "Genome researcher Michael Snyder believes health wearables, such as smart watches and glucose monitors, can transform medicine, shifting from reactive to predictive.",
+        "And stick around after his talk for a deep dive conversation with our guest host for the week, author and podcaster Manoush Zomorodi, into the ideas he shared on stage and beyond.",
+        "To hear more from Manoush, listen to TED Radio Hour wherever you get your podcasts.",
+        "Check out her new book, Body Electric , to learn more about the hidden health costs of the digital age.",
+        "(This episode originally aired in June 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "researcher",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "michael",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "believes",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "wearables",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "watches",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "glucose",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258ed27a69a9a3f69cd1ea/media.mp3"
+    },
+    {
+      "id": "rss-ted-5",
+      "title": "The simple habit for a happier social li…",
+      "source": "TED Talks · Daily · 个人学习用",
+      "accent": "en-US",
+      "level": "6.5-8.0",
+      "topic": "演讲与观点",
+      "intro": "原文：http://go.ted.com/nicholasepley",
+      "sentences": [
+        "We are wired for connection, and yet many of us spend most of our lives avoiding it, says behavioral scientist Nicholas Epley.",
+        "(This episode originally aired in May 2026.) Hosted on Acast.",
+        "See acast.com/privacy for more information."
+      ],
+      "vocab": [
+        {
+          "w": "connection",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "avoiding",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "behavioral",
           "cn": "（查词典）"
         },
         {
@@ -129,146 +211,60 @@
           "cn": "（查词典）"
         },
         {
-          "w": "reveals",
+          "w": "nicholas",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "episode",
           "cn": "（查词典）"
         }
       ],
-      "link": "http://go.ted.com/sandramatz",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3"
-    },
-    {
-      "id": "rss-ted-4",
-      "title": "Our last, best chance to cool the Earth …",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/billmckibben",
-      "sentences": [
-        "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet.",
-        "But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world without burning fossil fuels.",
-        "He breaks down how energy from the sun became the best option on Earth — and why this narrow window of time may be our last real shot at a different future.",
-        "\"Energy from heaven, not from hell,\" he says.",
-        "(Following his talk, Elise Hu interviews McKibben on why the climate sector needs to stop calling affordable solutions as “alternative energy” and why he thinks recent wars have sped up the clean energy shift.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "wildfire",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "extreme",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "weather",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "warming",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "environmentalist",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "mckibben",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/billmckibben",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3"
-    },
-    {
-      "id": "rss-ted-5",
-      "title": "The award for best comedy wildlife photo…",
-      "source": "TED Talks · Daily · 个人学习用",
-      "accent": "en-US",
-      "level": "6.5-8.0",
-      "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/tomsullam",
-      "sentences": [
-        "Where's the best free comedy show in town?",
-        "Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature.",
-        "A joyful case for caring about what we're at risk of losing.",
-        "(This episode originally aired in March 2026.) Hosted on Acast.",
-        "See acast.com/privacy for more information."
-      ],
-      "vocab": [
-        {
-          "w": "where's",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "cofounder",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "wildlife",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "photography",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "hilarious",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dissolve",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "http://go.ted.com/tomsullam",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3"
+      "link": "http://go.ted.com/nicholasepley",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258e867a69a9a3f69cd1e9/media.mp3"
     },
     {
       "id": "rss-ted-6",
-      "title": "You know this song (but the orchestra do…",
+      "title": "How play boosts your creativity and resi…",
       "source": "TED Talks · Daily · 个人学习用",
       "accent": "en-US",
       "level": "6.5-8.0",
       "topic": "演讲与观点",
-      "intro": "原文：http://go.ted.com/allyouneedislove",
+      "intro": "原文：http://ted.com/podcasts",
       "sentences": [
-        "Jacob Collier walks onstage to conduct an orchestra ...",
-        "but none of the musicians know what song they're about to play.",
-        "In a joyful experiment in live music-making, Collier pieces together an iconic song with the VSO School of Music Orchestra (and a little help from the audience in the TED Theater).",
-        "Turns out, all you need is some improvisational magic.",
+        "When was the last time you just ...",
+        "Creative health scientist Katina Bajaj thinks adults are in a \"play deprivation crisis,\" where we've replaced our fun-loving human nature with optimization and efficiency.",
+        "She makes the case that play isn't a reward for productivity but rather a survival skill — and invites you to rediscover the freedom of not knowing where something will end up.",
         "(This episode originally aired in June 2026.) Hosted on Acast.",
         "See acast.com/privacy for more information."
       ],
       "vocab": [
         {
-          "w": "collier",
+          "w": "creative",
           "cn": "（查词典）"
         },
         {
-          "w": "onstage",
+          "w": "scientist",
           "cn": "（查词典）"
         },
         {
-          "w": "conduct",
+          "w": "deprivation",
           "cn": "（查词典）"
         },
         {
-          "w": "orchestra",
+          "w": "replaced",
           "cn": "（查词典）"
         },
         {
-          "w": "musicians",
+          "w": "fun-loving",
           "cn": "（查词典）"
         },
         {
-          "w": "they're",
+          "w": "optimization",
           "cn": "（查词典）"
         }
       ],
-      "link": "http://go.ted.com/allyouneedislove",
-      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3"
+      "link": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258e687a69a9a3f69cd1e8/media.mp3"
     }
   ]
 }

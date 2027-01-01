@@ -1,11 +1,225 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2026-12-31",
+  "name": "The Economist · Latest · 2027-01-01",
   "type": "passage",
-  "generatedAt": "2026-12-31T08:04:55.717Z",
+  "generatedAt": "2027-01-01T08:35:13.326Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "A joke on Vladimir Putin’s Russia is the…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/europe/2026/12/31/a-joke-on-vladimir-putins-russia-is-the-funniest-new-year-meme",
+      "sentences": [
+        "A joke on Vladimir Putin’s Russia is the funniest New Year meme.",
+        "Please line up to be killed"
+      ],
+      "vocab": [
+        {
+          "w": "vladimir",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "funniest",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/europe/2026/12/31/a-joke-on-vladimir-putins-russia-is-the-funniest-new-year-meme",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Seven self-help books that are actually …",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/culture/2026/12/31/seven-self-help-books-that-are-actually-helpful",
+      "sentences": [
+        "Seven self-help books that are actually helpful.",
+        "Lessons on life, death, career development and how to achieve happiness"
+      ],
+      "vocab": [
+        {
+          "w": "self-help",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "actually",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "helpful",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "lessons",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "development",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "achieve",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/culture/2026/12/31/seven-self-help-books-that-are-actually-helpful",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Reinventing a trillion-dollar drugmaker:…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/31/reinventing-a-trillion-dollar-drugmaker-a-2026-highlight",
+      "sentences": [
+        "Our podcast on markets, the economy and business.",
+        "This week, revisit an interview from our archive with David Ricks, CEO of Eli Lilly"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "markets",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economy",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "business",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "revisit",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "interview",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/31/reinventing-a-trillion-dollar-drugmaker-a-2026-highlight",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "How to keep your new-year resolutions",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/science-and-technology/2026/12/31/how-to-keep-your-new-year-resolutions",
+      "sentences": [
+        "How to keep your new-year resolutions.",
+        "Count repetitions, forget about perfect streaks and try to enjoy yourself"
+      ],
+      "vocab": [
+        {
+          "w": "new-year",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "resolutions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "repetitions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "perfect",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "streaks",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "yourself",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/science-and-technology/2026/12/31/how-to-keep-your-new-year-resolutions",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
+      "title": "State of repair: our country of the year",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/31/state-of-repair-our-country-of-the-year",
+      "sentences": [
+        "State of repair: our country of the year.",
+        "Also on the daily podcast: a holiday dinner at the end of the Earth and our night-sky-wonderment series continues"
+      ],
+      "vocab": [
+        {
+          "w": "country",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "holiday",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "night-sky-wonderment",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "continues",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/31/state-of-repair-our-country-of-the-year",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-6",
+      "title": "Going out with a bang",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2026/12/31/going-out-with-a-bang",
+      "sentences": [
+        "Going out with a bang.",
+        "A handpicked article read aloud from the latest issue of The Economist"
+      ],
+      "vocab": [
+        {
+          "w": "handpicked",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "article",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "economist",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2026/12/31/going-out-with-a-bang",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-7",
       "title": "What was the biggest news of 2026?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -30,7 +244,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-8",
       "title": "2026 in covers",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -50,7 +264,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-9",
       "title": "The real Stephen Hawking",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -91,13 +305,13 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-10",
       "title": "The UN’s inability to pick a leader show…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
       "level": "7.0-8.5",
       "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+      "intro": "原文：https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
       "sentences": [
         "The UN’s inability to pick a leader shows a deeper malaise.",
         "Division among its members is accelerating its descent into irrelevance"
@@ -128,11 +342,11 @@
           "cn": "（查词典）"
         }
       ],
-      "link": "https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
+      "link": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-11",
       "title": "What to watch this week",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -153,7 +367,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-12",
       "title": "“Artificial” and the trouble with big te…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -183,193 +397,6 @@
         }
       ],
       "link": "https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-7",
-      "title": "Raoni was the voice of all indigenous Am…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians",
-      "sentences": [
-        "Raoni was the voice of all indigenous Amazonians.",
-        "The tireless campaigner for conservation died on December 14th, aged around 94"
-      ],
-      "vocab": [
-        {
-          "w": "indigenous",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "amazonians",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "tireless",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "campaigner",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "conservation",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "december",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-8",
-      "title": "Think the Supreme Court is too political…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
-      "sentences": [
-        "Think the Supreme Court is too political?",
-        "It used to be more so.",
-        "A justice and a historian grapple with the role of America’s highest court"
-      ],
-      "vocab": [
-        {
-          "w": "supreme",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "political",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "justice",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "historian",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "grapple",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "america",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/30/think-the-supreme-court-is-too-political-it-used-to-be-more-so",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "Battle of the theatrelands: Broadway v t…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
-      "sentences": [
-        "Battle of the theatrelands: Broadway v the West End.",
-        "But one is in better shape than the other"
-      ],
-      "vocab": [
-        {
-          "w": "theatrelands",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "broadway",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/30/battle-of-the-theatrelands-broadway-v-the-west-end",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "A New Year message from the CEO",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
-      "sentences": [
-        "A New Year message from the CEO.",
-        "Stew Pidd reflects on the future of AI"
-      ],
-      "vocab": [
-        {
-          "w": "message",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "reflects",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "More companies are inventing characters …",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
-      "sentences": [
-        "More companies are inventing characters to boost their brand.",
-        "Some can even boost sales too"
-      ],
-      "vocab": [
-        {
-          "w": "companies",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "inventing",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "characters",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "Big tobacco’s last big deal",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
-      "sentences": [
-        "Big tobacco’s last big deal.",
-        "Japan Tobacco and Altria bid for Imperial Brands"
-      ],
-      "vocab": [
-        {
-          "w": "tobacco",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "imperial",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
       "audio": ""
     }
   ]
