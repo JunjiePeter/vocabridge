@@ -1,11 +1,155 @@
 {
   "id": "rss-economist",
-  "name": "The Economist · Latest · 2027-01-01",
+  "name": "The Economist · Latest · 2027-01-02",
   "type": "passage",
-  "generatedAt": "2027-01-01T08:35:13.326Z",
+  "generatedAt": "2027-01-02T07:54:59.582Z",
   "items": [
     {
       "id": "rss-economist-1",
+      "title": "The “Checks and Balance” mailbag",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2027/01/01/the-checks-and-balance-mailbag",
+      "sentences": [
+        "Our weekly podcast on America.",
+        "This week, we kick off 2027 by answering your questions"
+      ],
+      "vocab": [
+        {
+          "w": "podcast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "america",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "answering",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "questions",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2027/01/01/the-checks-and-balance-mailbag",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-2",
+      "title": "Cover Story newsletter: Change in Cuba r…",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
+      "sentences": [
+        "Cover Story newsletter: Change in Cuba requires patience.",
+        "An exclusive look at how we designed our cover"
+      ],
+      "vocab": [
+        {
+          "w": "newsletter",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "requires",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "patience",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "exclusive",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "designed",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-3",
+      "title": "Future-grazing: our predictions for 2027",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/podcasts/2027/01/01/future-grazing-our-predictions-for-2027",
+      "sentences": [
+        "Future-grazing: our predictions for 2027.",
+        "Our “World Ahead” analysis, and the conclusion of our night-sky-wonderment series"
+      ],
+      "vocab": [
+        {
+          "w": "future-grazing",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "predictions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "analysis",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "conclusion",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "night-sky-wonderment",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/podcasts/2027/01/01/future-grazing-our-predictions-for-2027",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-4",
+      "title": "Dating with autism: a parents’ guide",
+      "source": "The Economist · Latest · 个人学习用",
+      "accent": "en-GB",
+      "level": "7.0-8.5",
+      "topic": "商业与时事",
+      "intro": "原文：https://www.economist.com/interactive/1843/2027/01/01/dating-with-autism-a-parents-guide",
+      "sentences": [
+        "Dating with autism: a parents’ guide.",
+        "For families of autistic adults, the hardest question is when to let go"
+      ],
+      "vocab": [
+        {
+          "w": "parents",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "families",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "autistic",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "hardest",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "question",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.economist.com/interactive/1843/2027/01/01/dating-with-autism-a-parents-guide",
+      "audio": ""
+    },
+    {
+      "id": "rss-economist-5",
       "title": "A joke on Vladimir Putin’s Russia is the…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -30,7 +174,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-2",
+      "id": "rss-economist-6",
       "title": "Seven self-help books that are actually …",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -71,7 +215,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-3",
+      "id": "rss-economist-7",
       "title": "Reinventing a trillion-dollar drugmaker:…",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -112,7 +256,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-4",
+      "id": "rss-economist-8",
       "title": "How to keep your new-year resolutions",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -153,7 +297,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-5",
+      "id": "rss-economist-9",
       "title": "State of repair: our country of the year",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -190,7 +334,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-6",
+      "id": "rss-economist-10",
       "title": "Going out with a bang",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -219,7 +363,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-7",
+      "id": "rss-economist-11",
       "title": "What was the biggest news of 2026?",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -244,7 +388,7 @@
       "audio": ""
     },
     {
-      "id": "rss-economist-8",
+      "id": "rss-economist-12",
       "title": "2026 in covers",
       "source": "The Economist · Latest · 个人学习用",
       "accent": "en-GB",
@@ -261,142 +405,6 @@
         }
       ],
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/30/the-year-in-covers",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-9",
-      "title": "The real Stephen Hawking",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/podcasts/2026/12/30/the-real-stephen-hawking",
-      "sentences": [
-        "Our podcast on science and technology.",
-        "This week, biographer Graham Farmelo pulls back the curtain on the legendary physicist"
-      ],
-      "vocab": [
-        {
-          "w": "podcast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "science",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "technology",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "biographer",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "farmelo",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "curtain",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/podcasts/2026/12/30/the-real-stephen-hawking",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-10",
-      "title": "The UN’s inability to pick a leader show…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
-      "sentences": [
-        "The UN’s inability to pick a leader shows a deeper malaise.",
-        "Division among its members is accelerating its descent into irrelevance"
-      ],
-      "vocab": [
-        {
-          "w": "inability",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "malaise",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "division",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "members",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "accelerating",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "descent",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-11",
-      "title": "What to watch this week",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
-      "sentences": [
-        "What to watch this week.",
-        "Three retellings that work—and one that doesn’t"
-      ],
-      "vocab": [
-        {
-          "w": "retellings",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/30/what-to-watch-this-week",
-      "audio": ""
-    },
-    {
-      "id": "rss-economist-12",
-      "title": "“Artificial” and the trouble with big te…",
-      "source": "The Economist · Latest · 个人学习用",
-      "accent": "en-GB",
-      "level": "7.0-8.5",
-      "topic": "商业与时事",
-      "intro": "原文：https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
-      "sentences": [
-        "“Artificial” and the trouble with big tech on screen.",
-        "What makes AI important in real life also makes it hard to dramatise"
-      ],
-      "vocab": [
-        {
-          "w": "artificial",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "trouble",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "important",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "dramatise",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.economist.com/culture/2026/12/30/artificial-and-the-trouble-with-big-tech-on-screen",
       "audio": ""
     }
   ]

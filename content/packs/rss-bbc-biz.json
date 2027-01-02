@@ -1,11 +1,48 @@
 {
   "id": "rss-bbc-biz",
-  "name": "BBC News · Business · 2027-01-01",
+  "name": "BBC News · Business · 2027-01-02",
   "type": "passage",
-  "generatedAt": "2027-01-01T08:35:13.260Z",
+  "generatedAt": "2027-01-02T07:54:59.461Z",
   "items": [
     {
       "id": "rss-bbc-biz-1",
+      "title": "Energy bills rise for millions as price …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Energy bills rise for millions as price cap jumps by 26%.",
+        "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
+      ],
+      "vocab": [
+        {
+          "w": "millions",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "electricity",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "weather",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "million",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "payment",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-2",
       "title": "Trump raises US auto tariffs on Canada i…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -46,7 +83,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-2",
+      "id": "rss-bbc-biz-3",
       "title": "Why has the US banned Chinese cars?",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -79,7 +116,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-3",
+      "id": "rss-bbc-biz-4",
       "title": "From Gucci to Lululemon: How a boss's bl…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -117,47 +154,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-4",
-      "title": "Household energy bills forecast to fall …",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "Household energy bills forecast to fall in spring - but by just 1%.",
-        "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
-      ],
-      "vocab": [
-        {
-          "w": "insight",
-          "cn": "洞见"
-        },
-        {
-          "w": "household",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "forecast",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "following",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "january",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "consultancy",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     },
     {
@@ -269,6 +265,47 @@
     },
     {
       "id": "rss-bbc-biz-8",
+      "title": "Household energy bills forecast to fall …",
+      "source": "BBC News · Business · 个人学习用",
+      "accent": "en-GB",
+      "level": "6.5-7.5",
+      "topic": "商业",
+      "intro": "原文：https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        "Household energy bills forecast to fall in spring - but by just 1%.",
+        "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+      ],
+      "vocab": [
+        {
+          "w": "insight",
+          "cn": "洞见"
+        },
+        {
+          "w": "household",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "forecast",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "following",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "january",
+          "cn": "（查词典）"
+        },
+        {
+          "w": "consultancy",
+          "cn": "（查词典）"
+        }
+      ],
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "audio": ""
+    },
+    {
+      "id": "rss-bbc-biz-9",
       "title": "Meta AI boss apologises for using slur a…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -309,7 +346,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-9",
+      "id": "rss-bbc-biz-10",
       "title": "Woolworths says cyber-attack cost the Au…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -350,7 +387,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-10",
+      "id": "rss-bbc-biz-11",
       "title": "Boss of Gucci owner apologises after say…",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -391,7 +428,7 @@
       "audio": ""
     },
     {
-      "id": "rss-bbc-biz-11",
+      "id": "rss-bbc-biz-12",
       "title": "Google says cutting-edge AI code stolen …",
       "source": "BBC News · Business · 个人学习用",
       "accent": "en-GB",
@@ -425,35 +462,6 @@
         }
       ],
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "audio": ""
-    },
-    {
-      "id": "rss-bbc-biz-12",
-      "title": "The end of the world? Why some experts a…",
-      "source": "BBC News · Business · 个人学习用",
-      "accent": "en-GB",
-      "level": "6.5-7.5",
-      "topic": "商业",
-      "intro": "原文：https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        "2026 saw apocalyptic predictions about the end of the world.",
-        "What are the real threats?"
-      ],
-      "vocab": [
-        {
-          "w": "apocalyptic",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "predictions",
-          "cn": "（查词典）"
-        },
-        {
-          "w": "threats",
-          "cn": "（查词典）"
-        }
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "audio": ""
     }
   ]
